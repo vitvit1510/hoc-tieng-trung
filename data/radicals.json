@@ -1,0 +1,750 @@
+[
+  {
+    "id": 1,
+    "radical": "一",
+    "pinyin": "yī",
+    "hanviet": "Nhất",
+    "meaning": "Số một, khởi nguyên, đường chân trời hoặc mái che",
+    "strokes": 1,
+    "shapeDesc": "Giống hình một ngón tay đặt ngang hoặc một vạch kẻ ngang trên mặt đất biểu thị số 1.",
+    "examples": ["一", "三", "不", "下"],
+    "vocabExamples": [
+      { "word": "一", "pinyin": "yī", "meaning": "Số 1" },
+      { "word": "一下", "pinyin": "yíxià", "meaning": "Một chút" },
+      { "word": "不", "pinyin": "bù", "meaning": "Không" },
+      { "word": "三", "pinyin": "sān", "meaning": "Số 3" }
+    ]
+  },
+  {
+    "id": 2,
+    "radical": "丨",
+    "pinyin": "gǔn",
+    "hanviet": "Cổn",
+    "meaning": "Nét sổ thẳng đứng, xuyên suốt từ trên xuống dưới",
+    "strokes": 1,
+    "shapeDesc": "Giống hình một cây cột trụ chống thẳng đứng hoặc chiếc que cắm thẳng xuống đất.",
+    "examples": ["十", "中", "串"],
+    "vocabExamples": [
+      { "word": "中", "pinyin": "zhōng", "meaning": "Ở giữa / Trung Quốc" },
+      { "word": "十", "pinyin": "shí", "meaning": "Số 10" },
+      { "word": "串", "pinyin": "chuàn", "meaning": "Xâu chuỗi" }
+    ]
+  },
+  {
+    "id": 3,
+    "radical": "丿",
+    "pinyin": "piě",
+    "hanviet": "Phiệt",
+    "meaning": "Nét phẩy nghiêng sang bên trái",
+    "strokes": 1,
+    "shapeDesc": "Giống hình một nhát chém nghiêng từ phải qua trái hoặc chiếc lá cỏ uốn cong.",
+    "examples": ["八", "人", "千", "久"],
+    "vocabExamples": [
+      { "word": "人", "pinyin": "rén", "meaning": "Con người" },
+      { "word": "八", "pinyin": "bā", "meaning": "Số 8" },
+      { "word": "千", "pinyin": "qiān", "meaning": "Một nghìn" }
+    ]
+  },
+  {
+    "id": 4,
+    "radical": "丶",
+    "pinyin": "diǎn",
+    "hanviet": "Điểm",
+    "meaning": "Nét chấm nhỏ, ngọn đèn, giọt nước",
+    "strokes": 1,
+    "shapeDesc": "Giống hình một giọt mưa rơi xuống hoặc ngọn bấc đèn dầu đang cháy sáng.",
+    "examples": ["主", "太", "丸"],
+    "vocabExamples": [
+      { "word": "太", "pinyin": "tài", "meaning": "Quá, lắm" },
+      { "word": "主", "pinyin": "zhǔ", "meaning": "Chủ nhân" },
+      { "word": "一点儿", "pinyin": "yìdiǎnr", "meaning": "Một chút" }
+    ]
+  },
+  {
+    "id": 5,
+    "radical": "乙",
+    "pinyin": "yǐ",
+    "hanviet": "Ất",
+    "meaning": "Vật uốn cong, mầm cây vươn lên",
+    "strokes": 1,
+    "shapeDesc": "Giống hình một mầm cây non đang uốn mình vươn lên khỏi mặt đất hoặc con rắn nhỏ.",
+    "examples": ["也", "九", "乞"],
+    "vocabExamples": [
+      { "word": "也", "pinyin": "yě", "meaning": "Cũng" },
+      { "word": "九", "pinyin": "jiǔ", "meaning": "Số 9" },
+      { "word": "书", "pinyin": "shū", "meaning": "Sách vở" }
+    ]
+  },
+  {
+    "id": 6,
+    "radical": "亻",
+    "pinyin": "rén",
+    "hanviet": "Nhân đứng",
+    "meaning": "Con người, các hoạt động và tính cách của con người",
+    "strokes": 2,
+    "shapeDesc": "Giống hình một người nhìn nghiêng đang đứng thẳng: nét phẩy là đầu và cánh tay, nét sổ là thân và chân.",
+    "examples": ["你", "他", "们", "休"],
+    "vocabExamples": [
+      { "word": "你", "pinyin": "nǐ", "meaning": "Bạn, anh, chị" },
+      { "word": "他", "pinyin": "tā", "meaning": "Anh ấy" },
+      { "word": "我们", "pinyin": "wǒmen", "meaning": "Chúng tôi" },
+      { "word": "休息", "pinyin": "xiūxi", "meaning": "Nghỉ ngơi" }
+    ]
+  },
+  {
+    "id": 7,
+    "radical": "儿",
+    "pinyin": "ér",
+    "hanviet": "Nhi",
+    "meaning": "Đứa trẻ, đôi chân người đang bước đi",
+    "strokes": 2,
+    "shapeDesc": "Giống hình hai cái chân của một em bé đang chập chững bước đi.",
+    "examples": ["儿", "元", "先", "兄"],
+    "vocabExamples": [
+      { "word": "儿子", "pinyin": "érzi", "meaning": "Con trai" },
+      { "word": "先生", "pinyin": "xiānsheng", "meaning": "Ông, ngài" },
+      { "word": "块钱", "pinyin": "kuài qián", "meaning": "Đồng tiền" }
+    ]
+  },
+  {
+    "id": 8,
+    "radical": "入",
+    "pinyin": "rù",
+    "hanviet": "Nhập",
+    "meaning": "Đi vào trong, thu nạp vào",
+    "strokes": 2,
+    "shapeDesc": "Giống hình chiếc rễ cây đâm sâu vào lòng đất hoặc lối cổng dẫn vào trong nhà.",
+    "examples": ["入", "全", "内"],
+    "vocabExamples": [
+      { "word": "入口", "pinyin": "rùkǒu", "meaning": "Lối vào" },
+      { "word": "全部", "pinyin": "quánbù", "meaning": "Toàn bộ" },
+      { "word": "内容", "pinyin": "nèiróng", "meaning": "Nội dung" }
+    ]
+  },
+  {
+    "id": 9,
+    "radical": "八",
+    "pinyin": "bā",
+    "hanviet": "Bát",
+    "meaning": "Số tám, sự phân chia tách ra hai phía",
+    "strokes": 2,
+    "shapeDesc": "Giống hình bộ ria mép xòe ra hai bên hoặc một vật được bổ đôi sang trái và phải.",
+    "examples": ["八", "六", "公", "分"],
+    "vocabExamples": [
+      { "word": "八", "pinyin": "bā", "meaning": "Số 8" },
+      { "word": "六", "pinyin": "liù", "meaning": "Số 6" },
+      { "word": "公司", "pinyin": "gōngsī", "meaning": "Công ty" }
+    ]
+  },
+  {
+    "id": 10,
+    "radical": "冖",
+    "pinyin": "mì",
+    "hanviet": "Mịch",
+    "meaning": "Khăn trùm, tấm vải phủ kín đồ vật",
+    "strokes": 2,
+    "shapeDesc": "Giống hình một chiếc khăn trải bàn hoặc nắp lồng bàn úp phủ lên đồ vật bên dưới.",
+    "examples": ["写", "军", "冠"],
+    "vocabExamples": [
+      { "word": "写字", "pinyin": "xiězì", "meaning": "Viết chữ" },
+      { "word": "冠军", "pinyin": "guànjūn", "meaning": "Quán quân" },
+      { "word": "军人", "pinyin": "jūnrén", "meaning": "Quân nhân" }
+    ]
+  },
+  {
+    "id": 11,
+    "radical": "冫",
+    "pinyin": "bīng",
+    "hanviet": "Băng (Hai chấm băng)",
+    "meaning": "Nước đá, băng giá, sự lạnh lẽo",
+    "strokes": 2,
+    "shapeDesc": "Giống hình 2 tinh thể băng hoặc nhũ đá sắc nhọn đóng băng vào mùa đông.",
+    "examples": ["冷", "凉", "冬", "冰"],
+    "vocabExamples": [
+      { "word": "冷", "pinyin": "lěng", "meaning": "Lạnh" },
+      { "word": "冬天", "pinyin": "dōngtiān", "meaning": "Mùa đông" },
+      { "word": "冰水", "pinyin": "bīngshuǐ", "meaning": "Nước đá" }
+    ]
+  },
+  {
+    "id": 12,
+    "radical": "几",
+    "pinyin": "jī",
+    "hanviet": "Kỷ",
+    "meaning": "Cái bàn nhỏ, mấy (hỏi số lượng ít)",
+    "strokes": 2,
+    "shapeDesc": "Giống hình một chiếc bàn trà nhỏ thấp có 2 chân cong thanh mảnh.",
+    "examples": ["几", "风", "凡"],
+    "vocabExamples": [
+      { "word": "几个", "pinyin": "jǐ gè", "meaning": "Mấy cái" },
+      { "word": "大风", "pinyin": "dà fēng", "meaning": "Gió lớn" },
+      { "word": "茶几", "pinyin": "chájī", "meaning": "Bàn trà" }
+    ]
+  },
+  {
+    "id": 13,
+    "radical": "力",
+    "pinyin": "lì",
+    "hanviet": "Lực",
+    "meaning": "Sức mạnh, cơ bắp, nỗ lực làm việc",
+    "strokes": 2,
+    "shapeDesc": "Giống hình cánh tay đang gồng cơ bắp cuồn cuộn hoặc chiếc cày ruộng thời xưa.",
+    "examples": ["力", "男", "办", "动"],
+    "vocabExamples": [
+      { "word": "男人", "pinyin": "nánrén", "meaning": "Đàn ông" },
+      { "word": "努力", "pinyin": "nǔlì", "meaning": "Nỗ lực, cố gắng" },
+      { "word": "运动", "pinyin": "yùndòng", "meaning": "Vận động, thể thao" }
+    ]
+  },
+  {
+    "id": 14,
+    "radical": "勹",
+    "pinyin": "bāo",
+    "hanviet": "Bao",
+    "meaning": "Bao bọc, ôm trọn lấy ở bên trong",
+    "strokes": 2,
+    "shapeDesc": "Giống hình một người đang khom lưng vòng tay ôm bọc lấy một vật vào lòng.",
+    "examples": ["包", "句", "勺"],
+    "vocabExamples": [
+      { "word": "包子", "pinyin": "bāozi", "meaning": "Bánh bao" },
+      { "word": "面包", "pinyin": "miànbāo", "meaning": "Bánh mì" },
+      { "word": "句子", "pinyin": "jùzi", "meaning": "Câu văn" }
+    ]
+  },
+  {
+    "id": 15,
+    "radical": "匕",
+    "pinyin": "bǐ",
+    "hanviet": "Chủy",
+    "meaning": "Cái thìa, cái muỗng, con dao găm",
+    "strokes": 2,
+    "shapeDesc": "Giống hình một chiếc thìa múc canh có cán cong lên.",
+    "examples": ["北", "比", "化"],
+    "vocabExamples": [
+      { "word": "北京", "pinyin": "Běijīng", "meaning": "Bắc Kinh" },
+      { "word": "比较", "pinyin": "bǐjiào", "meaning": "So sánh / Khá là" },
+      { "word": "文化", "pinyin": "wénhuà", "meaning": "Văn hóa" }
+    ]
+  },
+  {
+    "id": 16,
+    "radical": "十",
+    "pinyin": "shí",
+    "hanviet": "Thập",
+    "meaning": "Số mười, sự giao nhau bốn phương Đông Tây Nam Bắc",
+    "strokes": 2,
+    "shapeDesc": "Giống hình dấu cộng (+) hoặc ngã tư đường giao nhau giữa trục ngang và trục dọc.",
+    "examples": ["十", "午", "半", "南"],
+    "vocabExamples": [
+      { "word": "十", "pinyin": "shí", "meaning": "Số 10" },
+      { "word": "上午", "pinyin": "shàngwǔ", "meaning": "Buổi sáng" },
+      { "word": "一半", "pinyin": "yíbàn", "meaning": "Một nửa" }
+    ]
+  },
+  {
+    "id": 17,
+    "radical": "卜",
+    "pinyin": "bǔ",
+    "hanviet": "Bốc (Bói)",
+    "meaning": "Xem bói, vết nứt trên mai rùa khi nướng lửa",
+    "strokes": 2,
+    "shapeDesc": "Giống hình vết nứt dọc kèm nhánh nhỏ trên mai rùa khi người xưa đốt lửa xem bói.",
+    "examples": ["占", "卡", "外"],
+    "vocabExamples": [
+      { "word": "外边", "pinyin": "wàibian", "meaning": "Bên ngoài" },
+      { "word": "卡片", "pinyin": "kǎpiàn", "meaning": "Thẻ, card" },
+      { "word": "萝卜", "pinyin": "luóbo", "meaning": "Củ cải" }
+    ]
+  },
+  {
+    "id": 18,
+    "radical": "卩",
+    "pinyin": "jié",
+    "hanviet": "Tiết",
+    "meaning": "Đốt tre, con dấu hoặc người đang quỳ gối",
+    "strokes": 2,
+    "shapeDesc": "Giống hình một người đang quỳ gối cúi đầu nhận mệnh lệnh hoặc nửa con dấu tín phù.",
+    "examples": ["卫", "印", "却"],
+    "vocabExamples": [
+      { "word": "卫生间", "pinyin": "wèishēngjiān", "meaning": "Nhà vệ sinh" },
+      { "word": "印象", "pinyin": "yìnxiàng", "meaning": "Ấn tượng" }
+    ]
+  },
+  {
+    "id": 19,
+    "radical": "厂",
+    "pinyin": "hǎn",
+    "hanviet": "Hán",
+    "meaning": "Sườn núi đá nhô ra, nhà xưởng rộng",
+    "strokes": 2,
+    "shapeDesc": "Giống hình vách đá dựng đứng có mái đá nhô ra che mưa nắng.",
+    "examples": ["厅", "历", "原", "厚"],
+    "vocabExamples": [
+      { "word": "客厅", "pinyin": "kètīng", "meaning": "Phòng khách" },
+      { "word": "历史", "pinyin": "lìshǐ", "meaning": "Lịch sử" },
+      { "word": "原来", "pinyin": "yuánlái", "meaning": "Hóa ra, ban đầu" }
+    ]
+  },
+  {
+    "id": 20,
+    "radical": "又",
+    "pinyin": "yòu",
+    "hanviet": "Hựu",
+    "meaning": "Bàn tay phải, lặp lại một lần nữa",
+    "strokes": 2,
+    "shapeDesc": "Giống hình bàn tay đang xòe các ngón để nắm bắt vật gì đó.",
+    "examples": ["又", "友", "双", "对"],
+    "vocabExamples": [
+      { "word": "朋友", "pinyin": "péngyou", "meaning": "Bạn bè" },
+      { "word": "对不起", "pinyin": "duìbuqǐ", "meaning": "Xin lỗi" },
+      { "word": "一双", "pinyin": "yì shuāng", "meaning": "Một đôi" }
+    ]
+  },
+  {
+    "id": 21,
+    "radical": "口",
+    "pinyin": "kǒu",
+    "hanviet": "Khẩu",
+    "meaning": "Cái miệng, lời nói, ăn uống, lối ra vào",
+    "strokes": 3,
+    "shapeDesc": "Giống y hệt hình cái miệng đang há to hình vuông!",
+    "examples": ["口", "叫", "吃", "喝", "听"],
+    "vocabExamples": [
+      { "word": "口", "pinyin": "kǒu", "meaning": "Miệng, nhân khẩu" },
+      { "word": "叫", "pinyin": "jiào", "meaning": "Tên là, gọi là" },
+      { "word": "吃饭", "pinyin": "chīfàn", "meaning": "Ăn cơm" },
+      { "word": "喝水", "pinyin": "hē shuǐ", "meaning": "Uống nước" }
+    ]
+  },
+  {
+    "id": 22,
+    "radical": "囗",
+    "pinyin": "wéi",
+    "hanviet": "Vi",
+    "meaning": "Vòng vây quanh, bức tường thành bao bọc bốn phía",
+    "strokes": 3,
+    "shapeDesc": "Giống hình bức tường thành kiên cố bao quanh cả một vùng đất hoặc khu vườn (viết to hơn bộ Khẩu 口 và luôn chứa chữ khác bên trong).",
+    "examples": ["国", "回", "四", "园"],
+    "vocabExamples": [
+      { "word": "中国", "pinyin": "Zhōngguó", "meaning": "Trung Quốc" },
+      { "word": "回家", "pinyin": "huí jiā", "meaning": "Về nhà" },
+      { "word": "四", "pinyin": "sì", "meaning": "Số 4" }
+    ]
+  },
+  {
+    "id": 23,
+    "radical": "土",
+    "pinyin": "tǔ",
+    "hanviet": "Thổ",
+    "meaning": "Đất đai, bùn đất, địa điểm",
+    "strokes": 3,
+    "shapeDesc": "Giống hình một mầm cây chữ thập (+) đang mọc trồi lên từ mặt đất nằm ngang (一) ở dưới.",
+    "examples": ["土", "在", "地", "坐"],
+    "vocabExamples": [
+      { "word": "在", "pinyin": "zài", "meaning": "Ở tại, đang" },
+      { "word": "地方", "pinyin": "dìfang", "meaning": "Địa phương, nơi chốn" },
+      { "word": "请坐", "pinyin": "qǐng zuò", "meaning": "Mời ngồi" }
+    ]
+  },
+  {
+    "id": 24,
+    "radical": "大",
+    "pinyin": "dà",
+    "hanviet": "Đại",
+    "meaning": "To lớn, rộng lớn, người trưởng thành",
+    "strokes": 3,
+    "shapeDesc": "Giống hình một người đang đứng dang rộng cả hai tay và hai chân hết cỡ để tả sự to lớn.",
+    "examples": ["大", "太", "天", "夫"],
+    "vocabExamples": [
+      { "word": "大家", "pinyin": "dàjiā", "meaning": "Mọi người" },
+      { "word": "大马", "pinyin": "dà mǎ", "meaning": "Con ngựa to" },
+      { "word": "今天", "pinyin": "jīntiān", "meaning": "Hôm nay" }
+    ]
+  },
+  {
+    "id": 25,
+    "radical": "女",
+    "pinyin": "nǚ",
+    "hanviet": "Nữ",
+    "meaning": "Người phụ nữ, phái nữ, sự dịu dàng",
+    "strokes": 3,
+    "shapeDesc": "Giống hình một người phụ nữ đang ngồi khép chân đoan trang, hai tay đan trước ngực múa mềm mại.",
+    "examples": ["女", "好", "她", "妈", "姐"],
+    "vocabExamples": [
+      { "word": "好", "pinyin": "hǎo", "meaning": "Tốt đẹp" },
+      { "word": "她", "pinyin": "tā", "meaning": "Cô ấy" },
+      { "word": "妈妈", "pinyin": "māma", "meaning": "Mẹ" },
+      { "word": "姐姐", "pinyin": "jiějie", "meaning": "Chị gái" }
+    ]
+  },
+  {
+    "id": 26,
+    "radical": "子",
+    "pinyin": "zǐ",
+    "hanviet": "Tử",
+    "meaning": "Con cái, đứa trẻ sơ sinh, hạt giống",
+    "strokes": 3,
+    "shapeDesc": "Giống hình một em bé sơ sinh có cái đầu tròn ở trên, hai cánh tay dang ngang và phần chân quấn trong tã.",
+    "examples": ["子", "好", "学", "字", "孩"],
+    "vocabExamples": [
+      { "word": "同学", "pinyin": "tóngxué", "meaning": "Bạn học" },
+      { "word": "汉字", "pinyin": "Hànzì", "meaning": "Chữ Hán" },
+      { "word": "孩子", "pinyin": "háizi", "meaning": "Đứa trẻ, con cái" }
+    ]
+  },
+  {
+    "id": 27,
+    "radical": "宀",
+    "pinyin": "mián",
+    "hanviet": "Miên",
+    "meaning": "Mái nhà, ngôi nhà che chở",
+    "strokes": 3,
+    "shapeDesc": "Giống y hệt hình mái ngói ngôi nhà có ống khói nhỏ ở chính giữa đỉnh mái!",
+    "examples": ["家", "客", "字", "安", "室"],
+    "vocabExamples": [
+      { "word": "大家", "pinyin": "dàjiā", "meaning": "Mọi người / Cả nhà" },
+      { "word": "不客气", "pinyin": "bú kèqi", "meaning": "Đừng khách sáo" },
+      { "word": "安全", "pinyin": "ānquán", "meaning": "An toàn" }
+    ]
+  },
+  {
+    "id": 28,
+    "radical": "寸",
+    "pinyin": "cùn",
+    "hanviet": "Thốn",
+    "meaning": "Đơn vị đo một tấc, quy tắc, phép tắc",
+    "strokes": 3,
+    "shapeDesc": "Giống hình bàn tay có một dấu chấm chỉ vào vị trí bắt mạch ở cổ tay (cách bàn tay 1 tấc).",
+    "examples": ["对", "谢", "时", "封"],
+    "vocabExamples": [
+      { "word": "对不起", "pinyin": "duìbuqǐ", "meaning": "Xin lỗi" },
+      { "word": "谢谢", "pinyin": "xièxie", "meaning": "Cảm ơn" },
+      { "word": "时间", "pinyin": "shíjiān", "meaning": "Thời gian" }
+    ]
+  },
+  {
+    "id": 29,
+    "radical": "小",
+    "pinyin": "xiǎo",
+    "hanviet": "Tiểu",
+    "meaning": "Nhỏ bé, ít ỏi, hạt cát nhỏ",
+    "strokes": 3,
+    "shapeDesc": "Giống hình một vật ở giữa được gọt bớt hai mảnh vụn nhỏ sang hai bên.",
+    "examples": ["小", "少", "尖"],
+    "vocabExamples": [
+      { "word": "小丽", "pinyin": "Xiǎolì", "meaning": "Tiểu Lệ (tên người)" },
+      { "word": "小姐", "pinyin": "xiǎojiě", "meaning": "Cô, tiểu thư" },
+      { "word": "多少", "pinyin": "duōshao", "meaning": "Bao nhiêu" }
+    ]
+  },
+  {
+    "id": 30,
+    "radical": "工",
+    "pinyin": "gōng",
+    "hanviet": "Công",
+    "meaning": "Công việc, người thợ, thước đo chữ T",
+    "strokes": 3,
+    "shapeDesc": "Giống hình chiếc thước ê-ke hoặc đầm nện đất của người thợ xây dựng.",
+    "examples": ["工", "左", "功", "差"],
+    "vocabExamples": [
+      { "word": "工作", "pinyin": "gōngzuò", "meaning": "Công việc, làm việc" },
+      { "word": "左边", "pinyin": "zuǒbiān", "meaning": "Bên trái" }
+    ]
+  },
+  {
+    "id": 31,
+    "radical": "广",
+    "pinyin": "guǎng",
+    "hanviet": "Quảng",
+    "meaning": "Mái hiên rộng lớn, tòa nhà, cửa tiệm",
+    "strokes": 3,
+    "shapeDesc": "Giống hình một ngôi nhà lớn có mái che và một bức tường tựa vào sườn núi.",
+    "examples": ["店", "床", "度", "座"],
+    "vocabExamples": [
+      { "word": "商店", "pinyin": "shāngdiàn", "meaning": "Cửa hàng" },
+      { "word": "起床", "pinyin": "qǐchuáng", "meaning": "Thức dậy" }
+    ]
+  },
+  {
+    "id": 32,
+    "radical": "弓",
+    "pinyin": "gōng",
+    "hanviet": "Cung",
+    "meaning": "Cây cung bắn tên, vật uốn cong",
+    "strokes": 3,
+    "shapeDesc": "Giống y hệt hình cánh cung đang uốn cong mềm mại để lắp tên bắn.",
+    "examples": ["张", "弟", "强"],
+    "vocabExamples": [
+      { "word": "弟弟", "pinyin": "dìdi", "meaning": "Em trai" },
+      { "word": "一张纸", "pinyin": "yì zhāng zhǐ", "meaning": "Một tờ giấy" }
+    ]
+  },
+  {
+    "id": 33,
+    "radical": "忄",
+    "pinyin": "xīn",
+    "hanviet": "Tâm đứng (biến thể của 心)",
+    "meaning": "Trái tim, tâm tư, tình cảm, cảm xúc",
+    "strokes": 3,
+    "shapeDesc": "Giống hình trái tim đang đập với mạch máu chính ở giữa và hai tâm thất hai bên.",
+    "examples": ["忙", "快", "慢", "懂", "情"],
+    "vocabExamples": [
+      { "word": "很忙", "pinyin": "hěn máng", "meaning": "Rất bận" },
+      { "word": "快乐", "pinyin": "kuàilè", "meaning": "Vui vẻ, hạnh phúc" },
+      { "word": "心情", "pinyin": "xīnqíng", "meaning": "Tâm trạng" }
+    ]
+  },
+  {
+    "id": 34,
+    "radical": "扌",
+    "pinyin": "shǒu",
+    "hanviet": "Thủ gảy (biến thể của 手)",
+    "meaning": "Bàn tay, các động tác cầm, nắm, đánh, vẫy tay",
+    "strokes": 3,
+    "shapeDesc": "Giống hình bàn tay có các ngón tay xòe ngang đang vươn ra gảy hoặc nắm lấy đồ vật.",
+    "examples": ["打", "找", "拿", "提", "拉"],
+    "vocabExamples": [
+      { "word": "打电话", "pinyin": "dǎ diànhuà", "meaning": "Gọi điện thoại" },
+      { "word": "找", "pinyin": "zhǎo", "meaning": "Tìm kiếm" },
+      { "word": "拿", "pinyin": "ná", "meaning": "Cầm, lấy" }
+    ]
+  },
+  {
+    "id": 35,
+    "radical": "氵",
+    "pinyin": "shuǐ",
+    "hanviet": "Ba chấm thủy (biến thể của 水)",
+    "meaning": "Nước, sông hồ, chất lỏng, việc giặt rửa",
+    "strokes": 3,
+    "shapeDesc": "Giống y hệt hình 3 giọt nước đang bắn tung tóe lên!",
+    "examples": ["没", "洗", "河", "海", "汉"],
+    "vocabExamples": [
+      { "word": "没关系", "pinyin": "méi guānxi", "meaning": "Không sao đâu" },
+      { "word": "汉语", "pinyin": "Hànyǔ", "meaning": "Tiếng Hán" },
+      { "word": "洗手", "pinyin": "xǐshǒu", "meaning": "Rửa tay" }
+    ]
+  },
+  {
+    "id": 36,
+    "radical": "犭",
+    "pinyin": "quǎn",
+    "hanviet": "Khuyển",
+    "meaning": "Con chó, các loài động vật bốn chân có lông",
+    "strokes": 3,
+    "shapeDesc": "Giống hình một chú chó hoặc mèo đang cong lưng, giơ hai chân trước lên.",
+    "examples": ["狗", "猫", "猪", "猴"],
+    "vocabExamples": [
+      { "word": "小狗", "pinyin": "xiǎogǒu", "meaning": "Chú chó nhỏ" },
+      { "word": "小猫", "pinyin": "xiǎomāo", "meaning": "Chú mèo nhỏ" }
+    ]
+  },
+  {
+    "id": 37,
+    "radical": "日",
+    "pinyin": "rì",
+    "hanviet": "Nhật",
+    "meaning": "Mặt trời, ban ngày, ánh sáng, thời gian",
+    "strokes": 4,
+    "shapeDesc": "Giống hình mặt trời tỏa sáng trên bầu trời (hoặc khung cửa sổ đón ánh nắng ban ngày).",
+    "examples": ["日", "明", "早", "是", "星"],
+    "vocabExamples": [
+      { "word": "明天", "pinyin": "míngtiān", "meaning": "Ngày mai" },
+      { "word": "早上", "pinyin": "zǎoshang", "meaning": "Buổi sáng sớm" },
+      { "word": "星期", "pinyin": "xīngqī", "meaning": "Tuần lễ, thứ" }
+    ]
+  },
+  {
+    "id": 38,
+    "radical": "月",
+    "pinyin": "yuè",
+    "hanviet": "Nguyệt (hoặc Nhục)",
+    "meaning": "Mặt trăng, tháng trong năm; hoặc bộ phận cơ thể",
+    "strokes": 4,
+    "shapeDesc": "Giống hình vầng trăng khuyết cong cong có những đám mây mỏng vắt ngang.",
+    "examples": ["月", "明", "朋", "期", "服"],
+    "vocabExamples": [
+      { "word": "五月", "pinyin": "wǔ yuè", "meaning": "Tháng 5" },
+      { "word": "朋友", "pinyin": "péngyou", "meaning": "Bạn bè" },
+      { "word": "衣服", "pinyin": "yīfu", "meaning": "Quần áo" }
+    ]
+  },
+  {
+    "id": 39,
+    "radical": "木",
+    "pinyin": "mù",
+    "hanviet": "Mộc",
+    "meaning": "Cây cối, gỗ, đồ vật làm bằng gỗ",
+    "strokes": 4,
+    "shapeDesc": "Giống y hệt một cái cây: nét ngang là cành cây, nét sổ là thân cây, hai nét phẩy - mác dưới là bộ rễ bám đất!",
+    "examples": ["木", "李", "本", "桌", "椅"],
+    "vocabExamples": [
+      { "word": "李文", "pinyin": "Lǐ Wén", "meaning": "Lý Văn (họ Lý)" },
+      { "word": "桌子", "pinyin": "zhuōzi", "meaning": "Cái bàn" },
+      { "word": "椅子", "pinyin": "yǐzi", "meaning": "Cái ghế" }
+    ]
+  },
+  {
+    "id": 40,
+    "radical": "火",
+    "pinyin": "huǒ",
+    "hanviet": "Hỏa",
+    "meaning": "Ngọn lửa, sức nóng, việc đun nấu",
+    "strokes": 4,
+    "shapeDesc": "Giống hình một đống củi đang bốc cháy với ngọn lửa lớn ở giữa và hai tia lửa bắn ra hai bên.",
+    "examples": ["火", "灯", "烧", "烤"],
+    "vocabExamples": [
+      { "word": "火车", "pinyin": "huǒchē", "meaning": "Tàu hỏa" },
+      { "word": "开灯", "pinyin": "kāi dēng", "meaning": "Bật đèn" }
+    ]
+  },
+  {
+    "id": 41,
+    "radical": "灬",
+    "pinyin": "huǒ",
+    "hanviet": "Bốn chấm hỏa",
+    "meaning": "Ngọn lửa than hồng đun ở dưới đáy nồi",
+    "strokes": 4,
+    "shapeDesc": "Giống hình 4 ngọn lửa bếp ga hoặc 4 cục than hồng rực cháy ở dưới đáy nồi.",
+    "examples": ["热", "点", "照", "黑"],
+    "vocabExamples": [
+      { "word": "很热", "pinyin": "hěn rè", "meaning": "Rất nóng" },
+      { "word": "一点", "pinyin": "yìdiǎn", "meaning": "Một giờ / Một chút" }
+    ]
+  },
+  {
+    "id": 42,
+    "radical": "父",
+    "pinyin": "fù",
+    "hanviet": "Phụ",
+    "meaning": "Người cha, người đàn ông trụ cột gia đình",
+    "strokes": 4,
+    "shapeDesc": "Giống hình người cha vạm vỡ tay cầm rìu đá đi săn bắn, lao động nuôi gia đình.",
+    "examples": ["父", "爸", "爷"],
+    "vocabExamples": [
+      { "word": "爸爸", "pinyin": "bàba", "meaning": "Bố, ba" },
+      { "word": "父母", "pinyin": "fùmǔ", "meaning": "Cha mẹ" },
+      { "word": "爷爷", "pinyin": "yéye", "meaning": "Ông nội" }
+    ]
+  },
+  {
+    "id": 43,
+    "radical": "牛",
+    "pinyin": "niú",
+    "hanviet": "Ngưu",
+    "meaning": "Con trâu, con bò",
+    "strokes": 4,
+    "shapeDesc": "Giống hình đầu một con bò nhìn thẳng có chiếc sừng cong vểnh lên ở bên trái.",
+    "examples": ["牛", "物", "特", "件"],
+    "vocabExamples": [
+      { "word": "牛奶", "pinyin": "niúnǎi", "meaning": "Sữa bò" },
+      { "word": "牛肉", "pinyin": "niúròu", "meaning": "Thịt bò" },
+      { "word": "一件", "pinyin": "yí jiàn", "meaning": "Một chiếc (áo)" }
+    ]
+  },
+  {
+    "id": 44,
+    "radical": "白",
+    "pinyin": "bái",
+    "hanviet": "Bạch",
+    "meaning": "Màu trắng, trong sáng, rõ ràng",
+    "strokes": 5,
+    "shapeDesc": "Giống hình ngọn nến trắng đang cháy có đầu bấc nhọn ở trên, hoặc mặt trời (日) ló tia nắng đầu tiên.",
+    "examples": ["白", "百", "的"],
+    "vocabExamples": [
+      { "word": "白马", "pinyin": "bái mǎ", "meaning": "Ngựa trắng" },
+      { "word": "明白", "pinyin": "míngbai", "meaning": "Hiểu rõ" },
+      { "word": "一百", "pinyin": "yìbǎi", "meaning": "Một trăm" }
+    ]
+  },
+  {
+    "id": 45,
+    "radical": "目",
+    "pinyin": "mù",
+    "hanviet": "Mục",
+    "meaning": "Con mắt, cái nhìn, quan sát",
+    "strokes": 5,
+    "shapeDesc": "Giống hình con mắt người dựng dọc lên, hai vạch ngang ở giữa chính là con ngươi (tròng đen) của mắt.",
+    "examples": ["目", "看", "眼", "睛", "睡"],
+    "vocabExamples": [
+      { "word": "看书", "pinyin": "kàn shū", "meaning": "Đọc sách / Xem sách" },
+      { "word": "眼睛", "pinyin": "yǎnjing", "meaning": "Đôi mắt" },
+      { "word": "睡觉", "pinyin": "shuìjiào", "meaning": "Đi ngủ" }
+    ]
+  },
+  {
+    "id": 46,
+    "radical": "讠",
+    "pinyin": "yán",
+    "hanviet": "Ngôn (biến thể của 言)",
+    "meaning": "Lời nói, ngôn ngữ, việc hỏi han, cảm ơn, trò chuyện",
+    "strokes": 2,
+    "shapeDesc": "Giống hình một người đang nghiêng đầu phát ra làn sóng âm thanh từ miệng khi nói chuyện.",
+    "examples": ["谢", "认", "识", "请", "说", "语"],
+    "vocabExamples": [
+      { "word": "谢谢", "pinyin": "xièxie", "meaning": "Cảm ơn" },
+      { "word": "认识", "pinyin": "rènshi", "meaning": "Quen biết" },
+      { "word": "请问", "pinyin": "qǐngwèn", "meaning": "Xin hỏi" },
+      { "word": "说话", "pinyin": "shuōhuà", "meaning": "Nói chuyện" }
+    ]
+  },
+  {
+    "id": 47,
+    "radical": "禾",
+    "pinyin": "hé",
+    "hanviet": "Hòa",
+    "meaning": "Cây lúa, ngũ cốc, mùa màng",
+    "strokes": 5,
+    "shapeDesc": "Giống hình một cây lúa (木) có bông lúa chín nặng trĩu uốn cong gục đầu (丿) ở trên đỉnh!",
+    "examples": ["禾", "和", "秋", "科"],
+    "vocabExamples": [
+      { "word": "我和你", "pinyin": "wǒ hé nǐ", "meaning": "Tôi và bạn" },
+      { "word": "秋天", "pinyin": "qiūtiān", "meaning": "Mùa thu" }
+    ]
+  },
+  {
+    "id": 48,
+    "radical": "辶",
+    "pinyin": "chuò",
+    "hanviet": "Sước (Quai xước)",
+    "meaning": "Bước chân đi trên đường, sự di chuyển, khoảng cách xa gần",
+    "strokes": 3,
+    "shapeDesc": "Giống hình một con đường ngoằn ngoèo hoặc chiếc thuyền lướt đi trên đường.",
+    "examples": ["这", "那", "远", "近", "进", "送"],
+    "vocabExamples": [
+      { "word": "这个", "pinyin": "zhège", "meaning": "Cái này" },
+      { "word": "很远", "pinyin": "hěn yuǎn", "meaning": "Rất xa" },
+      { "word": "请进", "pinyin": "qǐng jìn", "meaning": "Mời vào" }
+    ]
+  },
+  {
+    "id": 49,
+    "radical": "门",
+    "pinyin": "mén",
+    "hanviet": "Môn",
+    "meaning": "Cánh cửa ra vào, cổng nhà",
+    "strokes": 3,
+    "shapeDesc": "Giống y hệt hình khung cửa ra vào có hai cánh cửa hai bên và chốt cửa ở trên góc trái!",
+    "examples": ["门", "们", "问", "间"],
+    "vocabExamples": [
+      { "word": "我们", "pinyin": "wǒmen", "meaning": "Chúng tôi" },
+      { "word": "你们", "pinyin": "nǐmen", "meaning": "Các bạn" },
+      { "word": "门口", "pinyin": "ménkǒu", "meaning": "Cổng, cửa ra vào" },
+      { "word": "房间", "pinyin": "fángjiān", "meaning": "Căn phòng" }
+    ]
+  },
+  {
+    "id": 50,
+    "radical": "马",
+    "pinyin": "mǎ",
+    "hanviet": "Mã",
+    "meaning": "Con ngựa, chạy nhanh",
+    "strokes": 3,
+    "shapeDesc": "Giống hình một con ngựa nhìn nghiêng có đầu, bờm tung bay, lưng cong và vó ngựa đang phi.",
+    "examples": ["马", "妈", "吗", "骂", "骑"],
+    "vocabExamples": [
+      { "word": "白马", "pinyin": "bái mǎ", "meaning": "Ngựa trắng" },
+      { "word": "好吗", "pinyin": "hǎo ma", "meaning": "Được không? / Khỏe không?" },
+      { "word": "妈妈", "pinyin": "māma", "meaning": "Mẹ" }
+    ]
+  }
+]
