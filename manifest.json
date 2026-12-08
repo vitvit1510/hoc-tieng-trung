@@ -1,0 +1,18 @@
+{
+  "name": "Học Tiếng Trung 55 Buổi - HSK 1-6",
+  "short_name": "Tiếng Trung 55",
+  "description": "Hệ thống ôn luyện Từ vựng, Pinyin, 50 Bộ thủ, Luyện viết cảm ứng & Kiểm tra toàn diện 55 buổi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fdfaf6",
+  "theme_color": "#c0392b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
