@@ -15941,5 +15941,1093 @@
         "explanation": "Vế 1 biểu thị đang học bài dùng 正在; vế 2 rủ đi chỗ kia chơi dùng 那里 (câu trần thuật đề nghị, không phải câu hỏi vị trí)."
       }
     ]
+  },
+  {
+    "id": 12,
+    "wordFamilySorted": true,
+    "title": "Bài 12: Hôm qua tuyết rơi rồi (第十二课 昨天下雪了)",
+    "subtitle": "Thời tiết mưa tuyết, Trợ từ ngữ khí 了, Câu khuyết chủ ngữ, Phân biệt 有点儿 vs 一点儿 & 再 vs 又",
+    "theme": "Hỏi thăm thời tiết (mưa, tuyết, nóng, lạnh), Đi khám bệnh & Kê đơn thuốc (Đông y / Tây y), Dặn dò nghỉ ngơi",
+    "phonetics": {
+      "summary": "Luyện âm uốn lưỡi 儿 hóa (有点儿 yǒudiǎnr, 一点儿 yìdiǎnr, 一会儿 yíhuìr), phân biệt từ đa âm 觉 (jué trong 觉得 vs jiào trong 睡觉), biến điệu của 一 (一点儿 yìdiǎnr, 一会儿 yíhuìr) và phân biệt phát âm 再 (zài - thanh 4) với 在 (zài).",
+      "initials": [
+        "x",
+        "q",
+        "j",
+        "z",
+        "c",
+        "s",
+        "zh",
+        "ch",
+        "sh",
+        "h"
+      ],
+      "finals": [
+        "ue",
+        "ian",
+        "eng",
+        "ao",
+        "ui",
+        "ai",
+        "ou",
+        "ang",
+        "ei"
+      ],
+      "rules": [
+        {
+          "name": "Âm uốn lưỡi 儿 hóa trong Bài 12",
+          "rule": "有点儿 (yǒudiǎnr), 一点儿 (yìdiǎnr), 一会儿 (yíhuìr) đều có âm uốn lưỡi 儿 hòa vào vần trước (đọc liền 1 âm tiết, không tách rời er)."
+        },
+        {
+          "name": "Biến điệu của 一 trong 一点儿 và 一会儿",
+          "rule": "一点儿 (yìdiǎnr): 一 đứng trước thanh 3 (diǎn) biến thành thanh 4 (yì). 一会儿 (yíhuìr): 一 đứng trước thanh 4 (huì) biến thành thanh 2 (yí)."
+        },
+        {
+          "name": "Phân biệt từ đa âm 觉 (jué vs jiào) và đồng âm 药 / 要 (yào)",
+          "rule": "Trong 觉得 (juéde - cảm thấy), 觉 đọc là jué (thanh 2) + thanh nhẹ de (khác với 睡觉 shuìjiào thanh 4). 药 (thuốc) và 要 (muốn/phải) đồng âm yào (thanh 4), phân biệt qua mặt chữ và ngữ cảnh."
+        },
+        {
+          "name": "Thanh nhẹ ở trợ từ 了 (le) và 得 (de)",
+          "rule": "Trợ từ ngữ khí 了 (le) cuối câu và trợ từ 得 (de) trong 觉得 (juéde) đọc nhẹ, ngắn và rõ nhịp ngắt câu."
+        }
+      ]
+    },
+    "strokeRules": [
+      {
+        "id": 1,
+        "rule": "Bộ Vũ (雨) — Hiện tượng thời tiết",
+        "char": "雪 (xuě - tuyết = 雨 + 彐), 雨 (yǔ)",
+        "desc": "Các hiện tượng thời tiết từ bầu trời rơi xuống đều có bộ Vũ (雨) ở trên đầu; viết bộ 雨 trước rồi viết phần dưới sau."
+      },
+      {
+        "id": 2,
+        "rule": "Bộ Băng (冫 — 2 chấm băng)",
+        "char": "冷 (lěng - lạnh = 冫 + 令)",
+        "desc": "Phân biệt bộ Băng 2 chấm (冫 - lạnh lẽo, băng giá) với bộ Thủy 3 chấm (氵 - nước). Nét 1 chấm xuống, nét 2 hất lên."
+      },
+      {
+        "id": 3,
+        "rule": "Bộ Thảo đầu (艹) — Dược thảo, thuốc men",
+        "char": "药 (yào - thuốc = 艹 + 约)",
+        "desc": "Thuốc ngày xưa bào chế từ cây cỏ thảo mộc nên mang bộ Thảo đầu (艹) ở phía trên."
+      },
+      {
+        "id": 4,
+        "rule": "Bộ Khí (气) & Bộ Thổ (土)",
+        "char": "气 (qì - khí, thời tiết), 坏 (huài - xấu = 土 + 不)",
+        "desc": "Chữ 气 viết từ trên xuống dưới, nét cuối ngang gập cong móc uốn mềm mại; chữ 坏 gồm bộ Thổ (土) bên trái và chữ 不 bên phải."
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v12_1",
+        "word": "天气",
+        "pinyin": "tiānqì",
+        "hanviet": "Thiên khí",
+        "pos": "danh từ",
+        "meaning": "Thời tiết (thời tiết đẹp: 好天气)",
+        "radical": "气 (Khí)",
+        "radicalMeaning": "Khí trời, mây gió",
+        "strokeCount": 8,
+        "mnemonic": "Thiên (天 - bầu trời) + Khí (气 - không khí, khí hậu) -> Khí hậu trên trời: thời tiết.",
+        "example": "今天天气怎么样？今天天气很好。",
+        "examplePinyin": "Jīntiān tiānqì zěnmeyàng? Jīntiān tiānqì hěn hǎo.",
+        "exampleMeaning": "Thời tiết hôm nay thế nào? Thời tiết hôm nay rất đẹp."
+      },
+      {
+        "id": "v12_2",
+        "word": "坏天气",
+        "pinyin": "huài tiānqì",
+        "hanviet": "Hoại thiên khí",
+        "pos": "cụm danh từ",
+        "meaning": "Thời tiết xấu",
+        "radical": "土 (Thổ)",
+        "radicalMeaning": "Hư hại, không tốt",
+        "strokeCount": 15,
+        "mnemonic": "Hoại (坏 - xấu, hỏng) + Thiên khí (天气 - thời tiết) -> Thời tiết xấu (mưa gió, bão bùng).",
+        "example": "今天是坏天气，我们不去公园玩了。",
+        "examplePinyin": "Jīntiān shì huài tiānqì, wǒmen bú qù gōngyuán wán le.",
+        "exampleMeaning": "Hôm nay thời tiết xấu, chúng mình không đi công viên chơi nữa."
+      },
+      {
+        "id": "v12_3",
+        "word": "坏",
+        "pinyin": "huài",
+        "hanviet": "Hoại",
+        "pos": "tính từ",
+        "meaning": "Xấu, hỏng, tồi tệ (trái nghĩa với 好 hǎo)",
+        "radical": "土 (Thổ)",
+        "radicalMeaning": "Đất đổ nát, hư hỏng",
+        "strokeCount": 7,
+        "mnemonic": "Chiết tự: Đất (土) + Không (不) -> Đất không còn lành lặn -> Hỏng, xấu.",
+        "example": "我的旧电脑坏了，想买一台新的。",
+        "examplePinyin": "Wǒ de jiù diànnǎo huài le, xiǎng mǎi yì tái xīn de.",
+        "exampleMeaning": "Máy tính cũ của tôi hỏng rồi, muốn mua một chiếc mới."
+      },
+      {
+        "id": "v12_4",
+        "word": "雪",
+        "pinyin": "xuě",
+        "hanviet": "Tuyết",
+        "pos": "danh từ",
+        "meaning": "Tuyết (tuyết rơi: 下雪)",
+        "radical": "雨 (Vũ)",
+        "radicalMeaning": "Mưa tuyết từ trời rơi xuống",
+        "strokeCount": 11,
+        "mnemonic": "Chiết tự: Trên là bộ Vũ (雨 - mưa), dưới là bàn tay quét (彐) -> Thứ mưa trắng đóng băng có thể dùng tay quét dọn được -> Tuyết.",
+        "example": "外面雪下得有点儿大。",
+        "examplePinyin": "Wàimiàn xuě xià de yǒudiǎnr dà.",
+        "exampleMeaning": "Bên ngoài tuyết rơi hơi dày/to."
+      },
+      {
+        "id": "v12_5",
+        "word": "下雪",
+        "pinyin": "xià xuě",
+        "hanviet": "Hạ tuyết",
+        "pos": "động từ ly hợp",
+        "meaning": "Tuyết rơi, trời đổ tuyết",
+        "radical": "雨 (Vũ)",
+        "radicalMeaning": "Tuyết rơi xuống đất",
+        "strokeCount": 14,
+        "mnemonic": "Hạ (下 - rơi xuống) + Tuyết (雪 - bông tuyết) -> Trời có tuyết rơi.",
+        "example": "昨天下雪了，太冷了！",
+        "examplePinyin": "Zuótiān xià xuě le, tài lěng le!",
+        "exampleMeaning": "Hôm qua tuyết rơi rồi, lạnh quá!"
+      },
+      {
+        "id": "v12_6",
+        "word": "冷",
+        "pinyin": "lěng",
+        "hanviet": "Lãnh",
+        "pos": "tính từ",
+        "meaning": "Lạnh, lạnh lẽo (trái nghĩa với 热 rè)",
+        "radical": "冫 (Băng)",
+        "radicalMeaning": "Hai chấm băng giá lạnh",
+        "strokeCount": 7,
+        "mnemonic": "Chiết tự: Hai chấm Băng (冫 - nước đá) + Lệnh (令 - âm đọc lěng) -> Lạnh buốt.",
+        "example": "雨有点儿大，我觉得很冷。",
+        "examplePinyin": "Yǔ yǒudiǎnr dà, wǒ juéde hěn lěng.",
+        "exampleMeaning": "Mưa hơi to, tôi cảm thấy rất lạnh."
+      },
+      {
+        "id": "v12_7",
+        "word": "雨衣",
+        "pinyin": "yǔyī",
+        "hanviet": "Vũ y",
+        "pos": "danh từ",
+        "meaning": "Áo mưa (lượng từ: 件 -> 一件雨衣)",
+        "radical": "雨 (Vũ)",
+        "radicalMeaning": "Đồ che mưa",
+        "strokeCount": 14,
+        "mnemonic": "Vũ (雨 - mưa) + Y (衣 - áo) -> Áo mặc khi trời mưa: áo mưa.",
+        "example": "外面下雨了，你穿雨衣再去吧。",
+        "examplePinyin": "Wàimiàn xià yǔ le, nǐ chuān yǔyī zài qù ba.",
+        "exampleMeaning": "Bên ngoài trời mưa rồi, bạn mặc áo mưa rồi hãy đi nhé."
+      },
+      {
+        "id": "v12_8",
+        "word": "雨水",
+        "pinyin": "yǔshuǐ",
+        "hanviet": "Vũ thủy",
+        "pos": "danh từ",
+        "meaning": "Nước mưa",
+        "radical": "雨 (Vũ)",
+        "radicalMeaning": "Nước từ cơn mưa",
+        "strokeCount": 12,
+        "mnemonic": "Vũ (雨 - mưa) + Thủy (水 - nước) -> Nước mưa.",
+        "example": "今年的雨水很多。",
+        "examplePinyin": "Jīnnián de yǔshuǐ hěn duō.",
+        "exampleMeaning": "Lượng nước mưa năm nay rất nhiều."
+      },
+      {
+        "id": "v12_9",
+        "word": "觉得",
+        "pinyin": "juéde",
+        "hanviet": "Giác đắc",
+        "pos": "động từ",
+        "meaning": "Cảm thấy, thấy rằng (lưu ý đọc juéde, khác với 睡觉 shuìjiào)",
+        "radical": "见 (Kiến)",
+        "radicalMeaning": "Cảm nhận bằng giác quan",
+        "strokeCount": 20,
+        "mnemonic": "Giác (觉 jué - cảm giác) + Đắc (得 de - thu nhận được) -> Cảm nhận, cảm thấy.",
+        "example": "我觉得今天的天气很好，我们去玩吧。",
+        "examplePinyin": "Wǒ juéde jīntiān de tiānqì hěn hǎo, wǒmen qù wán ba.",
+        "exampleMeaning": "Tôi cảm thấy thời tiết hôm nay rất đẹp, chúng mình đi chơi đi."
+      },
+      {
+        "id": "v12_10",
+        "word": "生气",
+        "pinyin": "shēngqì",
+        "hanviet": "Sinh khí",
+        "pos": "động từ ly hợp / tính từ",
+        "meaning": "Giận, tức giận, nổi giận",
+        "radical": "气 (Khí)",
+        "radicalMeaning": "Cơn nóng giận bốc lên",
+        "strokeCount": 9,
+        "mnemonic": "Sinh (生 - nảy sinh) + Khí (气 - luồng khí nóng) -> Nổi cơn giận trong người.",
+        "example": "对不起，我来晚了，你别生气。",
+        "examplePinyin": "Duìbuqǐ, wǒ lái wǎn le, nǐ bié shēngqì.",
+        "exampleMeaning": "Xin lỗi, tôi đến muộn rồi, bạn đừng giận nhé."
+      },
+      {
+        "id": "v12_11",
+        "word": "来",
+        "pinyin": "lái",
+        "hanviet": "Lai",
+        "pos": "động từ",
+        "meaning": "Đến, tới (di chuyển tiến lại GẦN chỗ người nói; trái chiều với 去 qù)",
+        "radical": "木 (Mộc)",
+        "radicalMeaning": "Cây lúa mang tới, bước lại gần",
+        "strokeCount": 7,
+        "mnemonic": "Từ biểu thị hướng di chuyển về phía người nói: 老师来了 (Cô giáo đến rồi), 来我家 (đến nhà tôi).",
+        "example": "你昨天没来公司，生病了？",
+        "examplePinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?",
+        "exampleMeaning": "Hôm qua bạn không đến công ty, bị ốm à?"
+      },
+      {
+        "id": "v12_12",
+        "word": "回",
+        "pinyin": "huí",
+        "hanviet": "Hồi",
+        "pos": "động từ",
+        "meaning": "Về, trở về, quay lại (回学校 về trường, 回越南 về Việt Nam, 回家 về nhà)",
+        "radical": "囗 (Vi)",
+        "radicalMeaning": "Vòng xoáy quay trở về điểm xuất phát",
+        "strokeCount": 6,
+        "mnemonic": "Hai khung vuông lồng nhau giống vòng nước xoáy quay trở lại -> Trở về.",
+        "example": "在中国读大学，我很想回越南。",
+        "examplePinyin": "Zài Zhōngguó dú dàxué, wǒ hěn xiǎng huí Yuènán.",
+        "exampleMeaning": "Học đại học ở Trung Quốc, tôi rất nhớ muốn về Việt Nam."
+      },
+      {
+        "id": "v12_13",
+        "word": "再",
+        "pinyin": "zài",
+        "hanviet": "Tái",
+        "pos": "phó từ",
+        "meaning": "Sau đó, rồi hãy; lại (dùng cho hành động CHƯA xảy ra trong tương lai; khác với 又 đã xảy ra)",
+        "radical": "冂 (Quynh)",
+        "radicalMeaning": "Lặp lại lần nữa",
+        "strokeCount": 6,
+        "mnemonic": "Chữ Tái biểu thị sự lặp lại hoặc thứ tự sau đó cho việc CHƯA làm (明天再来, 回家后再喝热水).",
+        "example": "回家后再喝些热水。外面太冷了，你一会儿再去。",
+        "examplePinyin": "Huí jiā hòu zài hē xiē rèshuǐ. Wàimiàn tài lěng le, nǐ yíhuìr zài qù.",
+        "exampleMeaning": "Về nhà rồi hãy uống thêm ít nước nóng. Ngoài trời lạnh quá, lát nữa bạn hãy đi."
+      },
+      {
+        "id": "v12_14",
+        "word": "半天",
+        "pinyin": "bàntiān",
+        "hanviet": "Bán thiên",
+        "pos": "danh từ chỉ thời gian",
+        "meaning": "Nửa ngày; (khẩu ngữ) một hồi lâu",
+        "radical": "十 (Thập)",
+        "radicalMeaning": "Một nửa ngày",
+        "strokeCount": 9,
+        "mnemonic": "Bán (半 - một nửa) + Thiên (天 - một ngày) -> Nửa ngày (sáng hoặc chiều).",
+        "example": "好的，吃一点儿药，今天休息半天吧。",
+        "examplePinyin": "Hǎo de, chī yìdiǎnr yào, jīntiān xiūxi bàntiān ba.",
+        "exampleMeaning": "Được rồi, uống một chút thuốc, hôm nay nghỉ ngơi nửa ngày nhé."
+      },
+      {
+        "id": "v12_15",
+        "word": "一会儿",
+        "pinyin": "yíhuìr",
+        "hanviet": "Nhất hội nhi",
+        "pos": "danh từ chỉ thời gian",
+        "meaning": "Một lát, một chốc, lát nữa (lưu ý biến điệu 一 thành yí)",
+        "radical": "人 (Nhân)",
+        "radicalMeaning": "Khoảnh khắc ngắn ngủi",
+        "strokeCount": 9,
+        "mnemonic": "Một (一) + Chốc/Hội (会) + 儿 hóa -> Một khoảng thời gian ngắn ngủi.",
+        "example": "外面太冷了，你一会儿再去吧。",
+        "examplePinyin": "Wàimiàn tài lěng le, nǐ yíhuìr zài qù ba.",
+        "exampleMeaning": "Bên ngoài lạnh quá, lát nữa bạn hãy đi nhé."
+      },
+      {
+        "id": "v12_16",
+        "word": "有点儿",
+        "pinyin": "yǒudiǎnr",
+        "hanviet": "Hữu điểm nhi",
+        "pos": "phó từ",
+        "meaning": "Hơi, có chút (đứng TRƯỚC Adj/V, thường dùng cho điều không như ý: 有点儿冷, 有点儿大)",
+        "radical": "月 (Nguyệt)",
+        "radicalMeaning": "Có một chút mức độ",
+        "strokeCount": 17,
+        "mnemonic": "Hữu (有 - có) + Điểm (点 - chút) + 儿 -> Đứng TRƯỚC tính từ/động từ biểu thị sự không hài lòng nhẹ.",
+        "example": "今天的雨有点儿大，我今天有点儿不高兴。",
+        "examplePinyin": "Jīntiān de yǔ yǒudiǎnr dà, wǒ jīntiān yǒudiǎnr bù gāoxìng.",
+        "exampleMeaning": "Mưa hôm nay hơi to, hôm nay tôi hơi không vui."
+      },
+      {
+        "id": "v12_17",
+        "word": "一点儿",
+        "pinyin": "yìdiǎnr",
+        "hanviet": "Nhất điểm nhi",
+        "pos": "số lượng từ / phó từ",
+        "meaning": "Một chút, một ít (đứng SAU Adj/V chỉ mức độ/nguyện vọng: 大一点儿; hoặc TRƯỚC N không đếm được: 一点儿药)",
+        "radical": "一 (Nhất)",
+        "radicalMeaning": "Lượng nhỏ một chút",
+        "strokeCount": 12,
+        "mnemonic": "Nhất (一) + Điểm (点) + 儿 -> Khác vị trí với 有点儿: Adj + 一点儿 (đứng sau) hoặc V + 一点儿 + N không đếm được.",
+        "example": "这件衣服有点儿小，你有大一点儿的吗？",
+        "examplePinyin": "Zhè jiàn yīfu yǒudiǎnr xiǎo, nǐ yǒu dà yìdiǎnr de ma?",
+        "exampleMeaning": "Chiếc áo này hơi nhỏ, bạn có cái nào to hơn một chút không?"
+      },
+      {
+        "id": "v12_18",
+        "word": "药",
+        "pinyin": "yào",
+        "hanviet": "Dược",
+        "pos": "danh từ",
+        "meaning": "Thuốc (thuốc uống, dược phẩm; đồng âm với 要 yào)",
+        "radical": "艹 (Thảo)",
+        "radicalMeaning": "Cây cỏ thảo dược làm thuốc",
+        "strokeCount": 9,
+        "mnemonic": "Chiết tự: Phía trên là bộ Thảo đầu (艹 - thảo mộc), phía dưới là chữ Ước (约 - gói buộc lại). Thảo mộc gói lại để chữa bệnh -> Thuốc.",
+        "example": "你生病了，吃一点儿药吧。",
+        "examplePinyin": "Nǐ shēngbìng le, chī yìdiǎnr yào ba.",
+        "exampleMeaning": "Bạn bị ốm rồi, uống một chút thuốc đi."
+      },
+      {
+        "id": "v12_19",
+        "word": "开药",
+        "pinyin": "kāiyào",
+        "hanviet": "Khai dược",
+        "pos": "động từ ly hợp",
+        "meaning": "Kê thuốc, kê đơn thuốc (bác sĩ kê đơn)",
+        "radical": "艹 (Thảo)",
+        "radicalMeaning": "Kê đơn dược phẩm",
+        "strokeCount": 13,
+        "mnemonic": "Khai (开 - mở, viết đơn) + Dược (药 - thuốc) -> Bác sĩ kê đơn thuốc.",
+        "example": "胡医生给杨同乐开药了。",
+        "examplePinyin": "Hú yīshēng gěi Yáng Tónglè kāiyào le.",
+        "exampleMeaning": "Bác sĩ Hồ đã kê thuốc cho Dương Đồng Lạc rồi."
+      },
+      {
+        "id": "v12_20",
+        "word": "药店",
+        "pinyin": "yàodiàn",
+        "hanviet": "Dược điếm",
+        "pos": "danh từ",
+        "meaning": "Tiệm thuốc, hiệu thuốc, nhà thuốc",
+        "radical": "艹 (Thảo)",
+        "radicalMeaning": "Cửa hàng bán thuốc",
+        "strokeCount": 17,
+        "mnemonic": "Dược (药 - thuốc) + Điếm (店 - cửa tiệm) -> Tiệm bán thuốc.",
+        "example": "医院前边有一家大药店。",
+        "examplePinyin": "Yīyuàn qiánbian yǒu yì jiā dà yàodiàn.",
+        "exampleMeaning": "Phía trước bệnh viện có một hiệu thuốc lớn."
+      },
+      {
+        "id": "v12_21",
+        "word": "中药",
+        "pinyin": "Zhōngyào",
+        "hanviet": "Trung dược",
+        "pos": "danh từ",
+        "meaning": "Thuốc Đông y, thuốc Bắc, thuốc cổ truyền Trung Quốc",
+        "radical": "艹 (Thảo)",
+        "radicalMeaning": "Thảo dược cổ truyền",
+        "strokeCount": 13,
+        "mnemonic": "Trung (中 - Trung Hoa) + Dược (药 - thuốc) -> Thuốc Đông y.",
+        "example": "爷爷觉得中药对身体很好。",
+        "examplePinyin": "Yéye juéde Zhōngyào duì shēntǐ hěn hǎo.",
+        "exampleMeaning": "Ông nội cảm thấy thuốc Đông y rất tốt cho sức khỏe."
+      },
+      {
+        "id": "v12_22",
+        "word": "西药",
+        "pinyin": "xīyào",
+        "hanviet": "Tây dược",
+        "pos": "danh từ",
+        "meaning": "Thuốc Tây y, thuốc hiện đại",
+        "radical": "艹 (Thảo)",
+        "radicalMeaning": "Thuốc tân dược",
+        "strokeCount": 15,
+        "mnemonic": "Tây (西 - phương Tây) + Dược (药 - thuốc) -> Thuốc Tây y.",
+        "example": "我想买一些西药。",
+        "examplePinyin": "Wǒ xiǎng mǎi yìxiē xīyào.",
+        "exampleMeaning": "Tôi muốn mua một ít thuốc Tây."
+      },
+      {
+        "id": "v12_23",
+        "word": "吃药",
+        "pinyin": "chī yào",
+        "hanviet": "Ngật dược",
+        "pos": "cụm động từ",
+        "meaning": "Uống thuốc (dùng cho thuốc viên, thuốc bột nói chung — tiếng Trung nói là \"ăn thuốc\")",
+        "radical": "口 (Khẩu)",
+        "radicalMeaning": "Đưa vào miệng uống",
+        "strokeCount": 15,
+        "mnemonic": "Lưu ý khác tiếng Việt: Uống thuốc viên trong tiếng Trung dùng động từ 吃 (chī - ăn) -> 吃药.",
+        "example": "你每天早上、晚上都要吃药。",
+        "examplePinyin": "Nǐ měitiān zǎoshang, wǎnshang dōu yào chī yào.",
+        "exampleMeaning": "Mỗi ngày sáng và tối bạn đều phải uống thuốc."
+      },
+      {
+        "id": "v12_24",
+        "word": "喝药",
+        "pinyin": "hē yào",
+        "hanviet": "Hát dược",
+        "pos": "cụm động từ",
+        "meaning": "Uống thuốc nước (dùng cho thuốc dạng lỏng, si-rô trẻ con hoặc thuốc sắc Đông y)",
+        "radical": "口 (Khẩu)",
+        "radicalMeaning": "Uống chất lỏng",
+        "strokeCount": 21,
+        "mnemonic": "Hát (喝 - uống chất lỏng) + Dược (药 - thuốc) -> Uống thuốc dạng nước/thuốc sắc.",
+        "example": "小朋友生病了，妈妈让他喝药。",
+        "examplePinyin": "Xiǎo péngyou shēngbìng le, māma ràng tā hē yào.",
+        "exampleMeaning": "Bạn nhỏ bị ốm rồi, mẹ bảo bé uống thuốc nước."
+      },
+      {
+        "id": "v12_25",
+        "word": "热水",
+        "pinyin": "rèshuǐ",
+        "hanviet": "Nhiệt thủy",
+        "pos": "danh từ",
+        "meaning": "Nước nóng, nước ấm",
+        "radical": "水 (Thủy)",
+        "radicalMeaning": "Nước ấm nóng",
+        "strokeCount": 14,
+        "mnemonic": "Nhiệt (热 - nóng) + Thủy (水 - nước) -> Nước nóng (người Trung Quốc rất coi trọng thói quen 多喝热水).",
+        "example": "医生对我说要多喝热水，热水对身体很好。",
+        "examplePinyin": "Yīshēng duì wǒ shuō yào duō hē rèshuǐ, rèshuǐ duì shēntǐ hěn hǎo.",
+        "exampleMeaning": "Bác sĩ nói với tôi phải uống nhiều nước nóng, nước nóng rất tốt cho sức khỏe."
+      }
+    ],
+    "grammarRules": [
+      {
+        "id": "g12_1",
+        "title": "Trợ từ ngữ khí 了 (le) biểu thị sự thay đổi / trạng thái mới",
+        "rule": "1. Vị trí & Ý nghĩa: Đặt ở CUỐI CÂU (hoặc chỗ ngắt câu) để biểu thị sự thay đổi hoặc xuất hiện một tình huống/trạng thái mới:\n   - 昨天天气很好，今天下雪了。 (Hôm qua trời đẹp, hôm nay tuyết rơi rồi.)\n   - 十二点了，吃午饭吧。 (12 giờ rồi, ăn trưa thôi.)\n   - 我生病了，不去上班了。 (Tôi bị ốm rồi, không đi làm nữa.)\n2. Thể phủ định (QUAN TRỌNG): Dùng phó từ 没 (méi) và BỎ 了 ở cuối câu!\n   - ĐÚNG: 弟弟起床了吗？— 没起床呢 / 昨天没来公司.\n   - SAI: 昨天没来公司了.",
+        "examples": [
+          {
+            "chinese": "这里的天不太好，下雨了。",
+            "pinyin": "Zhèlǐ de tiān bú tài hǎo, xià yǔ le.",
+            "meaning": "Trời ở đây không đẹp lắm, mưa rồi."
+          },
+          {
+            "chinese": "昨天下雪了，太冷了！",
+            "pinyin": "Zuótiān xià xuě le, tài lěng le!",
+            "meaning": "Hôm qua tuyết rơi rồi, lạnh quá!"
+          },
+          {
+            "chinese": "你昨天没来公司，生病了？",
+            "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?",
+            "meaning": "Hôm qua bạn không đến công ty, bị ốm à?"
+          }
+        ]
+      },
+      {
+        "id": "g12_2",
+        "title": "Phân biệt 有点儿 (yǒudiǎnr) và 一点儿 (yìdiǎnr) — Trọng tâm HSK",
+        "rule": "1. [有点儿 + Adj / V] (Đứng TRƯỚC tính từ/động từ): Mang nghĩa \"hơi...\", thường biểu thị sự việc KHÔNG VỪA Ý hoặc vượt mức mong muốn:\n   - 今天的雨有点儿大 (Mưa hôm nay hơi to), 这件衣服有点儿小 (Chiếc áo này hơi nhỏ).\n2. [Adj / V + 一点儿] (Đứng SAU tính từ/động từ): Biểu thị mức độ hơn một chút, so sánh hoặc mong muốn:\n   - 你有大一点儿的吗？ (Bạn có cái nào to hơn một chút không?), 小心一点儿 (Cẩn thận một chút).\n3. [一点儿 + Danh từ KHÔNG đếm được] (vs 一些 đi với danh từ đếm được):\n   - 吃一点儿药 (uống một chút thuốc), 喝一点儿热水 (uống một chút nước nóng).",
+        "examples": [
+          {
+            "chinese": "雨有点儿大，我觉得很冷。",
+            "pinyin": "Yǔ yǒudiǎnr dà, wǒ juéde hěn lěng.",
+            "meaning": "Mưa hơi to, tôi cảm thấy rất lạnh."
+          },
+          {
+            "chinese": "这件衣服有点儿小，你有大一点儿的吗？",
+            "pinyin": "Zhè jiàn yīfu yǒudiǎnr xiǎo, nǐ yǒu dà yìdiǎnr de ma?",
+            "meaning": "Chiếc áo này hơi nhỏ, bạn có cái to hơn một chút không?"
+          },
+          {
+            "chinese": "你生病了，吃一点儿药吧。",
+            "pinyin": "Nǐ shēngbìng le, chī yìdiǎnr yào ba.",
+            "meaning": "Bạn bị ốm rồi, uống một chút thuốc đi."
+          }
+        ]
+      },
+      {
+        "id": "g12_3",
+        "title": "Câu khuyết chủ ngữ (非主谓句) trong khẩu ngữ",
+        "rule": "Câu khuyết chủ ngữ là câu không có chủ ngữ (chỉ do cụm động từ hoặc cụm danh từ tạo thành), cực kỳ phổ biến trong văn nói tiếng Trung khi miêu tả thời tiết, thông báo ngắn gọn hoặc cảm thán:\n   - Thời tiết: 下雨了。(Trời mưa rồi.), 下雪了。(Tuyết rơi rồi.)\n   - Thông báo/cảm thán: 上课了。(Vào học rồi.), 真漂亮。(Đẹp thật!), 对不起！(Xin lỗi!).",
+        "examples": [
+          {
+            "chinese": "下雨了。/ 下雪了。",
+            "pinyin": "Xià yǔ le. / Xià xuě le.",
+            "meaning": "Trời mưa rồi. / Tuyết rơi rồi."
+          },
+          {
+            "chinese": "上课了，我们进教室吧！",
+            "pinyin": "Shàngkè le, wǒmen jìn jiàoshì ba!",
+            "meaning": "Vào học rồi, chúng mình vào lớp đi!"
+          },
+          {
+            "chinese": "太冷了！",
+            "pinyin": "Tài lěng le!",
+            "meaning": "Lạnh quá!"
+          }
+        ]
+      },
+      {
+        "id": "g12_4",
+        "title": "Phân biệt phó từ 再 (zài) và 又 (yòu) + Cấu trúc Adj + 的",
+        "rule": "1. Phó từ 再 (zài) vs 又 (yòu):\n   - 再 + V: \"Lại / Sau đó hãy...\" — dùng cho hành động CHƯA XẢY RA (tương lai, kế hoạch, dặn dò): 回家后再喝些热水 (Về nhà rồi hãy uống thêm nước nóng), 你明天再来吧 (Ngày mai bạn lại đến nhé).\n   - 又 + V: \"Lại...\" — dùng cho hành động ĐÃ XẢY RA / lặp lại trong thực tế: 昨天又下雨了 (Hôm qua trời lại mưa rồi).\n2. Cấu trúc [Adj + 的 -> Danh từ]: Lược bỏ danh từ đã rõ ngữ cảnh -> 白的 (cái màu trắng), 大一点儿的 (cái lớn hơn một chút).",
+        "examples": [
+          {
+            "chinese": "回家后再喝些热水。",
+            "pinyin": "Huí jiā hòu zài hē xiē rèshuǐ.",
+            "meaning": "Sau khi về nhà rồi hãy uống thêm ít nước nóng."
+          },
+          {
+            "chinese": "他不在这儿，你明天再来吧。",
+            "pinyin": "Tā bú zài zhèr, nǐ míngtiān zài lái ba.",
+            "meaning": "Anh ấy không ở đây, ngày mai bạn lại đến nhé."
+          },
+          {
+            "chinese": "我要买白的，不要黑的。",
+            "pinyin": "Wǒ yào mǎi bái de, bú yào hēi de.",
+            "meaning": "Tôi muốn mua cái màu trắng, không mua cái màu đen."
+          }
+        ]
+      },
+      {
+        "id": "g12_5",
+        "title": "Phân biệt 来 vs 去, 吃药 vs 喝药 & 吃好了 vs 吃得好",
+        "rule": "1. Hướng di chuyển: 来 (lái) tiến LẠI GẦN phía người nói (老师来了, 你昨天没来公司) ≠ 去 (qù) đi RA XA phía người nói (去医院看病).\n2. Uống thuốc: Thuốc viên/thuốc bột dùng 吃药 (chī yào); thuốc nước/thuốc sắc Đông y dùng 喝药 (hē yào).\n3. Bổ ngữ kết quả vs Bổ ngữ trình độ:\n   - 我吃好了 (Wǒ chī hǎo le): Tôi ăn xong rồi.\n   - 我吃得好 (Wǒ chī de hǎo): Sức ăn của tôi tốt / ăn ngon miệng.",
+        "examples": [
+          {
+            "chinese": "我朋友今天来我家吃晚饭。",
+            "pinyin": "Wǒ péngyou jīntiān lái wǒ jiā chī wǎnfàn.",
+            "meaning": "Hôm nay bạn tôi đến nhà tôi ăn cơm tối."
+          },
+          {
+            "chinese": "医生给我开了中药和西药。",
+            "pinyin": "Yīshēng gěi wǒ kāi le Zhōngyào hé xīyào.",
+            "meaning": "Bác sĩ đã kê cho tôi thuốc Đông y và thuốc Tây y."
+          },
+          {
+            "chinese": "我吃好了，我们走吧！",
+            "pinyin": "Wǒ chī hǎo le, wǒmen zǒu ba!",
+            "meaning": "Tôi ăn xong rồi, chúng mình đi thôi!"
+          }
+        ]
+      }
+    ],
+    "dialogueSections": [
+      {
+        "id": 1,
+        "title": "Bài khóa 1: Thời tiết hôm nay thế nào? (课文一 今天天气怎么样？)",
+        "context": "Vương Nhất Tuyết gọi điện thoại cho Vương Nhất Phi, hỏi thăm thời tiết và tình hình chỗ của Vương Nhất Phi.",
+        "lines": [
+          {
+            "speaker": "王一雪",
+            "role": "王一雪",
+            "chinese": "今天天气怎么样？",
+            "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+            "meaning": "Thời tiết hôm nay thế nào?",
+            "vietnamese": "Thời tiết hôm nay thế nào?"
+          },
+          {
+            "speaker": "王一飞",
+            "role": "王一飞",
+            "chinese": "这里的天不太好，下雨了。",
+            "pinyin": "Zhèlǐ de tiān bú tài hǎo, xià yǔ le.",
+            "meaning": "Trời ở đây không đẹp lắm, mưa rồi.",
+            "vietnamese": "Trời ở đây không đẹp lắm, mưa rồi."
+          },
+          {
+            "speaker": "王一雪",
+            "role": "王一雪",
+            "chinese": "雨大吗？",
+            "pinyin": "Yǔ dà ma?",
+            "meaning": "Mưa có to không?",
+            "vietnamese": "Mưa có to không?"
+          },
+          {
+            "speaker": "王一飞",
+            "role": "王一飞",
+            "chinese": "有点儿大，我觉得很冷。",
+            "pinyin": "Yǒudiǎnr dà, wǒ juéde hěn lěng.",
+            "meaning": "Hơi to, mình cảm thấy rất lạnh.",
+            "vietnamese": "Hơi to, mình cảm thấy rất lạnh."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Bài khóa 2: Hôm qua tuyết rơi rồi (课文二 昨天下雪了)",
+        "context": "Trong thang máy công ty, Vương Nhất Tuyết và Dương Đồng Lạc trò chuyện về thời tiết lạnh và việc bị ốm.",
+        "lines": [
+          {
+            "speaker": "王一雪",
+            "role": "王一雪",
+            "chinese": "昨天下雪了。",
+            "pinyin": "Zuótiān xià xuě le.",
+            "meaning": "Hôm qua tuyết rơi rồi.",
+            "vietnamese": "Hôm qua tuyết rơi rồi."
+          },
+          {
+            "speaker": "杨同乐",
+            "role": "杨同乐",
+            "chinese": "是的，太冷了。",
+            "pinyin": "Shì de, tài lěng le.",
+            "meaning": "Đúng vậy, lạnh quá.",
+            "vietnamese": "Đúng vậy, lạnh quá."
+          },
+          {
+            "speaker": "王一雪",
+            "role": "王一雪",
+            "chinese": "你昨天没来公司，生病了？",
+            "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?",
+            "meaning": "Hôm qua bạn không đến công ty, bị ốm à?",
+            "vietnamese": "Hôm qua bạn không đến công ty, bị ốm à?"
+          },
+          {
+            "speaker": "杨同乐",
+            "role": "杨同乐",
+            "chinese": "对，我昨天去医院看病了。",
+            "pinyin": "Duì, wǒ zuótiān qù yīyuàn kànbìng le.",
+            "meaning": "Đúng, hôm qua tôi đến bệnh viện khám bệnh rồi.",
+            "vietnamese": "Đúng, hôm qua tôi đến bệnh viện khám bệnh rồi."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Bài khóa 3: Bác sĩ ơi, tôi bị ốm rồi (课文三 医生，我病了)",
+        "context": "Trong bệnh viện, Dương Đồng Lạc đi khám bệnh và nghe bác sĩ Hồ dặn uống thuốc, nghỉ ngơi.",
+        "lines": [
+          {
+            "speaker": "杨同乐",
+            "role": "杨同乐",
+            "chinese": "医生，我病了。",
+            "pinyin": "Yīshēng, wǒ bìng le.",
+            "meaning": "Bác sĩ ơi, tôi bị ốm rồi.",
+            "vietnamese": "Bác sĩ ơi, tôi bị ốm rồi."
+          },
+          {
+            "speaker": "胡医生",
+            "role": "胡医生",
+            "chinese": "我看看，你觉得怎么样？",
+            "pinyin": "Wǒ kànkan, nǐ juéde zěnmeyàng?",
+            "meaning": "Để tôi xem nào, bạn cảm thấy trong người thế nào?",
+            "vietnamese": "Để tôi xem nào, bạn cảm thấy trong người thế nào?"
+          },
+          {
+            "speaker": "杨同乐",
+            "role": "杨同乐",
+            "chinese": "我很冷。",
+            "pinyin": "Wǒ hěn lěng.",
+            "meaning": "Tôi thấy rất lạnh.",
+            "vietnamese": "Tôi thấy rất lạnh."
+          },
+          {
+            "speaker": "胡医生",
+            "role": "胡医生",
+            "chinese": "好的，吃一点儿药，今天休息半天吧。",
+            "pinyin": "Hǎo de, chī yìdiǎnr yào, jīntiān xiūxi bàntiān ba.",
+            "meaning": "Được rồi, uống một chút thuốc, hôm nay nghỉ ngơi nửa ngày nhé.",
+            "vietnamese": "Được rồi, uống một chút thuốc, hôm nay nghỉ ngơi nửa ngày nhé."
+          },
+          {
+            "speaker": "杨同乐",
+            "role": "杨同乐",
+            "chinese": "好的。",
+            "pinyin": "Hǎo de.",
+            "meaning": "Vâng ạ.",
+            "vietnamese": "Vâng ạ."
+          },
+          {
+            "speaker": "胡医生",
+            "role": "胡医生",
+            "chinese": "回家后再喝些热水。",
+            "pinyin": "Huí jiā hòu zài hē xiē rèshuǐ.",
+            "meaning": "Về nhà rồi hãy uống thêm ít nước nóng.",
+            "vietnamese": "Về nhà rồi hãy uống thêm ít nước nóng."
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "王一雪",
+        "chinese": "今天天气怎么样？",
+        "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+        "meaning": "Thời tiết hôm nay thế nào?",
+        "vietnamese": "Thời tiết hôm nay thế nào?",
+        "sectionId": 1,
+        "sectionTitle": "Bài khóa 1: Thời tiết hôm nay thế nào? (课文一 今天天气怎么样？)"
+      },
+      {
+        "speaker": "王一飞",
+        "chinese": "这里的天不太好，下雨了。",
+        "pinyin": "Zhèlǐ de tiān bú tài hǎo, xià yǔ le.",
+        "meaning": "Trời ở đây không đẹp lắm, mưa rồi.",
+        "vietnamese": "Trời ở đây không đẹp lắm, mưa rồi.",
+        "sectionId": 1,
+        "sectionTitle": "Bài khóa 1: Thời tiết hôm nay thế nào? (课文一 今天天气怎么样？)"
+      },
+      {
+        "speaker": "王一雪",
+        "chinese": "雨大吗？",
+        "pinyin": "Yǔ dà ma?",
+        "meaning": "Mưa có to không?",
+        "vietnamese": "Mưa có to không?",
+        "sectionId": 1,
+        "sectionTitle": "Bài khóa 1: Thời tiết hôm nay thế nào? (课文一 今天天气怎么样？)"
+      },
+      {
+        "speaker": "王一飞",
+        "chinese": "有点儿大，我觉得很冷。",
+        "pinyin": "Yǒudiǎnr dà, wǒ juéde hěn lěng.",
+        "meaning": "Hơi to, mình cảm thấy rất lạnh.",
+        "vietnamese": "Hơi to, mình cảm thấy rất lạnh.",
+        "sectionId": 1,
+        "sectionTitle": "Bài khóa 1: Thời tiết hôm nay thế nào? (课文一 今天天气怎么样？)"
+      },
+      {
+        "speaker": "王一雪",
+        "chinese": "昨天下雪了。",
+        "pinyin": "Zuótiān xià xuě le.",
+        "meaning": "Hôm qua tuyết rơi rồi.",
+        "vietnamese": "Hôm qua tuyết rơi rồi.",
+        "sectionId": 2,
+        "sectionTitle": "Bài khóa 2: Hôm qua tuyết rơi rồi (课文二 昨天下雪了)"
+      },
+      {
+        "speaker": "杨同乐",
+        "chinese": "是的，太冷了。",
+        "pinyin": "Shì de, tài lěng le.",
+        "meaning": "Đúng vậy, lạnh quá.",
+        "vietnamese": "Đúng vậy, lạnh quá.",
+        "sectionId": 2,
+        "sectionTitle": "Bài khóa 2: Hôm qua tuyết rơi rồi (课文二 昨天下雪了)"
+      },
+      {
+        "speaker": "王一雪",
+        "chinese": "你昨天没来公司，生病了？",
+        "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?",
+        "meaning": "Hôm qua bạn không đến công ty, bị ốm à?",
+        "vietnamese": "Hôm qua bạn không đến công ty, bị ốm à?",
+        "sectionId": 2,
+        "sectionTitle": "Bài khóa 2: Hôm qua tuyết rơi rồi (课文二 昨天下雪了)"
+      },
+      {
+        "speaker": "杨同乐",
+        "chinese": "对，我昨天去医院看病了。",
+        "pinyin": "Duì, wǒ zuótiān qù yīyuàn kànbìng le.",
+        "meaning": "Đúng, hôm qua tôi đến bệnh viện khám bệnh rồi.",
+        "vietnamese": "Đúng, hôm qua tôi đến bệnh viện khám bệnh rồi.",
+        "sectionId": 2,
+        "sectionTitle": "Bài khóa 2: Hôm qua tuyết rơi rồi (课文二 昨天下雪了)"
+      },
+      {
+        "speaker": "杨同乐",
+        "chinese": "医生，我病了。",
+        "pinyin": "Yīshēng, wǒ bìng le.",
+        "meaning": "Bác sĩ ơi, tôi bị ốm rồi.",
+        "vietnamese": "Bác sĩ ơi, tôi bị ốm rồi.",
+        "sectionId": 3,
+        "sectionTitle": "Bài khóa 3: Bác sĩ ơi, tôi bị ốm rồi (课文三 医生，我病了)"
+      },
+      {
+        "speaker": "胡医生",
+        "chinese": "我看看，你觉得怎么样？",
+        "pinyin": "Wǒ kànkan, nǐ juéde zěnmeyàng?",
+        "meaning": "Để tôi xem nào, bạn cảm thấy trong người thế nào?",
+        "vietnamese": "Để tôi xem nào, bạn cảm thấy trong người thế nào?",
+        "sectionId": 3,
+        "sectionTitle": "Bài khóa 3: Bác sĩ ơi, tôi bị ốm rồi (课文三 医生，我病了)"
+      },
+      {
+        "speaker": "杨同乐",
+        "chinese": "我很冷。",
+        "pinyin": "Wǒ hěn lěng.",
+        "meaning": "Tôi thấy rất lạnh.",
+        "vietnamese": "Tôi thấy rất lạnh.",
+        "sectionId": 3,
+        "sectionTitle": "Bài khóa 3: Bác sĩ ơi, tôi bị ốm rồi (课文三 医生，我病了)"
+      },
+      {
+        "speaker": "胡医生",
+        "chinese": "好的，吃一点儿药，今天休息半天吧。",
+        "pinyin": "Hǎo de, chī yìdiǎnr yào, jīntiān xiūxi bàntiān ba.",
+        "meaning": "Được rồi, uống một chút thuốc, hôm nay nghỉ ngơi nửa ngày nhé.",
+        "vietnamese": "Được rồi, uống một chút thuốc, hôm nay nghỉ ngơi nửa ngày nhé.",
+        "sectionId": 3,
+        "sectionTitle": "Bài khóa 3: Bác sĩ ơi, tôi bị ốm rồi (课文三 医生，我病了)"
+      },
+      {
+        "speaker": "杨同乐",
+        "chinese": "好的。",
+        "pinyin": "Hǎo de.",
+        "meaning": "Vâng ạ.",
+        "vietnamese": "Vâng ạ.",
+        "sectionId": 3,
+        "sectionTitle": "Bài khóa 3: Bác sĩ ơi, tôi bị ốm rồi (课文三 医生，我病了)"
+      },
+      {
+        "speaker": "胡医生",
+        "chinese": "回家后再喝些热水。",
+        "pinyin": "Huí jiā hòu zài hē xiē rèshuǐ.",
+        "meaning": "Về nhà rồi hãy uống thêm ít nước nóng.",
+        "vietnamese": "Về nhà rồi hãy uống thêm ít nước nóng.",
+        "sectionId": 3,
+        "sectionTitle": "Bài khóa 3: Bác sĩ ơi, tôi bị ốm rồi (课文三 医生，我病了)"
+      }
+    ],
+    "sentenceBank": [
+      {
+        "id": "s12_1",
+        "hanzi": "今天天气怎么样？这里的天不太好，下雨了。",
+        "chinese": "今天天气怎么样？这里的天不太好，下雨了。",
+        "pinyin": "Jīntiān tiānqì zěnmeyàng? Zhèlǐ de tiān bú tài hǎo, xià yǔ le.",
+        "vietnamese": "Thời tiết hôm nay thế nào? Trời ở đây không đẹp lắm, mưa rồi.",
+        "meaning": "Thời tiết hôm nay thế nào? Trời ở đây không đẹp lắm, mưa rồi.",
+        "hint": "Hỏi thời tiết + trợ từ 了"
+      },
+      {
+        "id": "s12_2",
+        "hanzi": "今天的雨有点儿大，我觉得很冷。",
+        "chinese": "今天的雨有点儿大，我觉得很冷。",
+        "pinyin": "Jīntiān de yǔ yǒudiǎnr dà, wǒ juéde hěn lěng.",
+        "vietnamese": "Mưa hôm nay hơi to, tôi cảm thấy rất lạnh.",
+        "meaning": "Mưa hôm nay hơi to, tôi cảm thấy rất lạnh.",
+        "hint": "有点儿 + Adj & 觉得"
+      },
+      {
+        "id": "s12_3",
+        "hanzi": "昨天下雪了，外面太冷了！",
+        "chinese": "昨天下雪了，外面太冷了！",
+        "pinyin": "Zuótiān xià xuě le, wàimiàn tài lěng le!",
+        "vietnamese": "Hôm qua tuyết rơi rồi, bên ngoài lạnh quá!",
+        "meaning": "Hôm qua tuyết rơi rồi, bên ngoài lạnh quá!",
+        "hint": "下雪了 + 太...了"
+      },
+      {
+        "id": "s12_4",
+        "hanzi": "你昨天没来公司，生病了吗？",
+        "chinese": "你昨天没来公司，生病了吗？",
+        "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le ma?",
+        "vietnamese": "Hôm qua bạn không đến công ty, bị ốm rồi à?",
+        "meaning": "Hôm qua bạn không đến công ty, bị ốm rồi à?",
+        "hint": "Phủ định 没 + 来 (không dùng 了)"
+      },
+      {
+        "id": "s12_5",
+        "hanzi": "我生病了，昨天去医院看病了。",
+        "chinese": "我生病了，昨天去医院看病了。",
+        "pinyin": "Wǒ shēngbìng le, zuótiān qù yīyuàn kànbìng le.",
+        "vietnamese": "Tôi bị ốm rồi, hôm qua đã đi bệnh viện khám bệnh.",
+        "meaning": "Tôi bị ốm rồi, hôm qua đã đi bệnh viện khám bệnh.",
+        "hint": "生病了 + 看病了"
+      },
+      {
+        "id": "s12_6",
+        "hanzi": "你吃一点儿药，今天休息半天吧。",
+        "chinese": "你吃一点儿药，今天休息半天吧。",
+        "pinyin": "Nǐ chī yìdiǎnr yào, jīntiān xiūxi bàntiān ba.",
+        "vietnamese": "Bạn uống một chút thuốc, hôm nay nghỉ ngơi nửa ngày nhé.",
+        "meaning": "Bạn uống một chút thuốc, hôm nay nghỉ ngơi nửa ngày nhé.",
+        "hint": "吃一点儿药 + 休息半天"
+      },
+      {
+        "id": "s12_7",
+        "hanzi": "医生对我说要多喝热水，热水对身体很好。",
+        "chinese": "医生对我说要多喝热水，热水对身体很好。",
+        "pinyin": "Yīshēng duì wǒ shuō yào duō hē rèshuǐ, rèshuǐ duì shēntǐ hěn hǎo.",
+        "vietnamese": "Bác sĩ nói với tôi phải uống nhiều nước nóng, nước nóng rất tốt cho sức khỏe.",
+        "meaning": "Bác sĩ nói với tôi phải uống nhiều nước nóng, nước nóng rất tốt cho sức khỏe.",
+        "hint": "多喝热水 + 对身体很好"
+      },
+      {
+        "id": "s12_8",
+        "hanzi": "回家后再喝些热水，早点儿睡觉吧。",
+        "chinese": "回家后再喝些热水，早点儿睡觉吧。",
+        "pinyin": "Huí jiā hòu zài hē xiē rèshuǐ, zǎodiǎnr shuìjiào ba.",
+        "vietnamese": "Về nhà rồi hãy uống thêm ít nước nóng, đi ngủ sớm chút nhé.",
+        "meaning": "Về nhà rồi hãy uống thêm ít nước nóng, đi ngủ sớm chút nhé.",
+        "hint": "再 + V (sau đó hãy...)"
+      },
+      {
+        "id": "s12_9",
+        "hanzi": "这件衣服有点儿小，你有大一点儿的吗？",
+        "chinese": "这件衣服有点儿小，你有大一点儿的吗？",
+        "pinyin": "Zhè jiàn yīfu yǒudiǎnr xiǎo, nǐ yǒu dà yìdiǎnr de ma?",
+        "vietnamese": "Chiếc áo này hơi nhỏ, bạn có cái nào to hơn một chút không?",
+        "meaning": "Chiếc áo này hơi nhỏ, bạn có cái nào to hơn một chút không?",
+        "hint": "Đối chiếu 有点儿小 vs 大一点儿的"
+      },
+      {
+        "id": "s12_10",
+        "hanzi": "外面太冷了，你一会儿再去药店买药吧。",
+        "chinese": "外面太冷了，你一会儿再去药店买药吧。",
+        "pinyin": "Wàimiàn tài lěng le, nǐ yíhuìr zài qù yàodiàn mǎi yào ba.",
+        "vietnamese": "Bên ngoài lạnh quá, lát nữa bạn hãy ra tiệm thuốc mua thuốc nhé.",
+        "meaning": "Bên ngoài lạnh quá, lát nữa bạn hãy ra tiệm thuốc mua thuốc nhé.",
+        "hint": "一会儿再去 + 药店"
+      },
+      {
+        "id": "s12_11",
+        "hanzi": "他不在这儿，你明天再来吧。",
+        "chinese": "他不在这儿，你明天再来吧。",
+        "pinyin": "Tā bú zài zhèr, nǐ míngtiān zài lái ba.",
+        "vietnamese": "Anh ấy không ở đây, ngày mai bạn lại đến nhé.",
+        "meaning": "Anh ấy không ở đây, ngày mai bạn lại đến nhé.",
+        "hint": "明天再来 (lại đến - tương lai)"
+      },
+      {
+        "id": "s12_12",
+        "hanzi": "在中国读大学，我很想回越南看爸爸妈妈。",
+        "chinese": "在中国读大学，我很想回越南看爸爸妈妈。",
+        "pinyin": "Zài Zhōngguó dú dàxué, wǒ hěn xiǎng huí Yuènán kàn bàba māma.",
+        "vietnamese": "Học đại học ở Trung Quốc, tôi rất muốn về Việt Nam thăm bố mẹ.",
+        "meaning": "Học đại học ở Trung Quốc, tôi rất muốn về Việt Nam thăm bố mẹ.",
+        "hint": "回 + địa điểm"
+      },
+      {
+        "id": "s12_13",
+        "hanzi": "今天是坏天气，出门要穿雨衣。",
+        "chinese": "今天是坏天气，出门要穿雨衣。",
+        "pinyin": "Jīntiān shì huài tiānqì, chūmén yào chuān yǔyī.",
+        "vietnamese": "Hôm nay thời tiết xấu, ra ngoài phải mặc áo mưa.",
+        "meaning": "Hôm nay thời tiết xấu, ra ngoài phải mặc áo mưa.",
+        "hint": "坏天气 + 雨衣"
+      },
+      {
+        "id": "s12_14",
+        "hanzi": "胡医生给我开了中药和西药。",
+        "chinese": "胡医生给我开了中药和西药。",
+        "pinyin": "Hú yīshēng gěi wǒ kāi le Zhōngyào hé xīyào.",
+        "vietnamese": "Bác sĩ Hồ đã kê cho tôi thuốc Đông y và thuốc Tây y.",
+        "meaning": "Bác sĩ Hồ đã kê cho tôi thuốc Đông y và thuốc Tây y.",
+        "hint": "开药 + 中药 + 西药"
+      },
+      {
+        "id": "s12_15",
+        "hanzi": "我今天有点儿不高兴，但是没有生气。",
+        "chinese": "我今天有点儿不高兴，但是没有生气。",
+        "pinyin": "Wǒ jīntiān yǒudiǎnr bù gāoxìng, dànshì méiyǒu shēngqì.",
+        "vietnamese": "Hôm nay tôi hơi không vui, nhưng không có tức giận.",
+        "meaning": "Hôm nay tôi hơi không vui, nhưng không có tức giận.",
+        "hint": "有点儿 + 生气"
+      }
+    ],
+    "quiz": [
+      {
+        "id": "q12_1",
+        "question": "Chọn cặp từ ĐÚNG điền vào 2 chỗ trống: \"这件衣服______小，你有大______的吗？\"",
+        "options": [
+          "一点儿 / 有点儿",
+          "有点儿 / 一点儿",
+          "有点儿 / 有点儿",
+          "一点儿 / 一点儿"
+        ],
+        "answerIndex": 1,
+        "explanation": "有点儿 đứng TRƯỚC tính từ chỉ sự không vừa ý (有点儿小); 一点儿 đứng SAU tính từ biểu thị mức độ hơn một chút (大一点儿)."
+      },
+      {
+        "id": "q12_2",
+        "question": "Câu phủ định nào sau đây ĐÚNG ngữ pháp khi phủ định câu \"他昨天来公司了\"?",
+        "options": [
+          "他昨天没来公司了。",
+          "他昨天没来公司。",
+          "他昨天不来公司了。",
+          "他昨天没有来了公司。"
+        ],
+        "answerIndex": 1,
+        "explanation": "Khi phủ định hành động quá khứ bằng phó từ 没 (méi), BẮT BUỘC phải bỏ trợ từ 了 ở cuối câu: \"他昨天没来公司。\""
+      },
+      {
+        "id": "q12_3",
+        "question": "Điền phó từ thích hợp cho hành động CHƯA xảy ra: \"他不在这儿，你明天____来吧。\"",
+        "options": [
+          "又",
+          "再",
+          "在",
+          "了"
+        ],
+        "answerIndex": 1,
+        "explanation": "再 (zài) dùng cho hành động lặp lại hoặc xảy ra sau đó ở tương lai (chưa xảy ra); còn 又 (yòu) dùng cho hành động đã xảy ra."
+      },
+      {
+        "id": "q12_4",
+        "question": "Phân biệt chính xác cách đọc chữ \"觉\" trong \"觉得\" (cảm thấy) và \"睡觉\" (ngủ):",
+        "options": [
+          "jiàode / shuìjué",
+          "juéde / shuìjiào",
+          "juéde / shuìjué",
+          "jiàode / shuìjiào"
+        ],
+        "answerIndex": 1,
+        "explanation": "觉得 đọc là juéde (thanh 2 + thanh nhẹ); 睡觉 đọc là shuìjiào (thanh 4)."
+      },
+      {
+        "id": "q12_5",
+        "question": "Trong tiếng Trung, câu nào sau đây là \"Câu khuyết chủ ngữ\" (非主谓句)?",
+        "options": [
+          "我昨天去医院看病了。",
+          "昨天下雪了。",
+          "下雪了。",
+          "今天天气很好。"
+        ],
+        "answerIndex": 2,
+        "explanation": "\"下雪了。\" (Tuyết rơi rồi.) không có chủ ngữ, chỉ do cụm động từ tạo thành — điển hình của câu khuyết chủ ngữ trong văn nói."
+      },
+      {
+        "id": "q12_6",
+        "question": "Theo Bài khóa 3, bác sĩ Hồ dặn Dương Đồng Lạc làm gì sau khi khám?",
+        "options": [
+          "Đi làm tăng ca ở công ty.",
+          "Uống một chút thuốc, hôm nay nghỉ nửa ngày, về nhà uống thêm nước nóng.",
+          "Đi mua quần áo ấm ở trung tâm thương mại.",
+          "Ở lại bệnh viện 3 ngày."
+        ],
+        "answerIndex": 1,
+        "explanation": "Bác sĩ Hồ nói: \"好的，吃一点儿药，今天休息半天吧。回家后再喝些热水。\""
+      },
+      {
+        "id": "q12_7",
+        "question": "Nghĩa của các cụm từ \"开药 - 药店 - 中药 - 西药\" theo đúng thứ tự là gì?",
+        "options": [
+          "Uống thuốc - Bệnh viện - Thuốc Tây - Thuốc Đông",
+          "Kê thuốc - Tiệm thuốc - Thuốc Đông y - Thuốc Tây y",
+          "Mua thuốc - Phòng bệnh - Bác sĩ - Y tá",
+          "Kê thuốc - Quán ăn - Thuốc Tây y - Thuốc Đông y"
+        ],
+        "answerIndex": 1,
+        "explanation": "开药 (kê thuốc), 药店 (tiệm thuốc), 中药 (thuốc Đông y), 西药 (thuốc Tây y)."
+      },
+      {
+        "id": "q12_8",
+        "question": "Khi muốn khuyên bạn uống thuốc viên bằng tiếng Trung, cách nói chuẩn tự nhiên là gì?",
+        "options": [
+          "喝一点儿药吧 (cho thuốc viên)",
+          "吃一点儿药吧",
+          "看一点儿药吧",
+          "穿一点儿药吧"
+        ],
+        "answerIndex": 1,
+        "explanation": "Thuốc viên/thuốc nói chung trong tiếng Trung dùng động từ 吃 (吃药); chỉ thuốc dạng nước/thuốc sắc mới dùng 喝药."
+      },
+      {
+        "id": "q12_9",
+        "question": "Sự khác nhau giữa \"我吃好了\" và \"我吃得好\" là gì?",
+        "options": [
+          "Hai câu hoàn toàn giống nghĩa nhau.",
+          "\"我吃好了\" = Tôi ăn xong rồi; \"我吃得好\" = Sức ăn của tôi tốt / ăn ngon.",
+          "\"我吃好了\" = Tôi chưa ăn; \"我吃得好\" = Tôi muốn ăn.",
+          "\"我吃好了\" = Tôi ăn ít; \"我吃得好\" = Tôi ăn nhiều."
+        ],
+        "answerIndex": 1,
+        "explanation": "吃好了 dùng bổ ngữ kết quả 好 (hoàn thành: ăn xong rồi); 吃得好 dùng bổ ngữ trình độ 得 (đánh giá khả năng/mức độ: ăn tốt, sức ăn tốt)."
+      },
+      {
+        "id": "q12_10",
+        "question": "Bộ thủ nào ở bên trái chữ \"冷\" (lěng - lạnh) biểu thị băng giá, lạnh lẽo?",
+        "options": [
+          "Bộ Thủy 3 chấm (氵)",
+          "Bộ Băng 2 chấm (冫)",
+          "Bộ Vũ (雨)",
+          "Bộ Hỏa (灬)"
+        ],
+        "answerIndex": 1,
+        "explanation": "Chữ 冷 (lạnh) có bộ Băng 2 chấm (冫) ở bên trái biểu thị băng giá, lạnh lẽo."
+      }
+    ]
   }
 ]
