@@ -17997,5 +17997,1080 @@
         "explanation": "Xin phép ngồi dùng \"我可以坐这儿吗？\", đáp lại lịch sự dùng \"没问题，请坐！\""
       }
     ]
+  },
+  {
+    "id": 14,
+    "wordFamilySorted": true,
+    "title": "Bài 14: Tôi đã xem một bộ phim (第十四课 我看了一个电影)",
+    "subtitle": "Trợ từ động thái 了 · Động từ ly hợp (离合词) · 都不是 vs 不都是 · 有的 vs 有些 · 听见 / 没听见 / 听不见",
+    "theme": "Hành trình tàu hỏa, kỹ năng học tiếng Hán & Đời sống gia đình",
+    "phonetics": {
+      "initials": [
+        "zh",
+        "ch",
+        "sh",
+        "x",
+        "t",
+        "k",
+        "g",
+        "z"
+      ],
+      "finals": [
+        "uo",
+        "ie",
+        "an",
+        "ao",
+        "ing",
+        "ong",
+        "e"
+      ],
+      "toneRules": [
+        {
+          "badge": "Trọng tâm 1",
+          "name": "Biến điệu của 不 trong 听不见, 不都是 & 不要",
+          "formula": "听不见 (tīng bu jiàn — thanh nhẹ) | 不都是 (bù dōu shì) | 都不是 (dōu bú shì)",
+          "rule": "Khi đứng giữa bổ ngữ khả năng (听不见, 看不见), chữ 不 thường đọc thanh nhẹ (bu). Trước 都 (thanh 1) đọc nguyên thanh 4 (bù dōu); trước 是 (thanh 4) đổi thành thanh 2 (bú shì).",
+          "examples": [
+            {
+              "char": "听不见",
+              "written": "tīng bù jiàn",
+              "spoken": "tīng bu jiàn",
+              "meaning": "không nghe rõ"
+            },
+            {
+              "char": "都不是",
+              "written": "dōu bù shì",
+              "spoken": "dōu bú shì",
+              "meaning": "đều không phải"
+            },
+            {
+              "char": "不都是",
+              "written": "bù dōu shì",
+              "spoken": "bù dōu shì",
+              "meaning": "không phải tất cả đều là"
+            }
+          ]
+        },
+        {
+          "badge": "Trọng tâm 2",
+          "name": "Ba trợ từ động thái thanh nhẹ: 了 (le) · 着 (zhe) · 过 (guo)",
+          "formula": "V + 了 (hoàn thành) | V + 着 (tiếp diễn/duy trì) | V + 过 (đã từng trải qua)",
+          "rule": "Cả 3 trợ từ động thái 了 (le), 着 (zhe), 过 (guo) khi gắn ngay sau động từ đều đọc thanh nhẹ, ngắn gọn, không nhấn trọng âm.",
+          "examples": [
+            {
+              "char": "看了",
+              "written": "kàn le",
+              "spoken": "kàn le",
+              "meaning": "đã xem"
+            },
+            {
+              "char": "看着",
+              "written": "kàn zhe",
+              "spoken": "kàn zhe",
+              "meaning": "đang nhìn / giữ trạng thái nhìn"
+            },
+            {
+              "char": "看过",
+              "written": "kàn guo",
+              "spoken": "kàn guo",
+              "meaning": "đã từng xem"
+            }
+          ]
+        }
+      ]
+    },
+    "strokeRules": [
+      {
+        "id": "sr14_1",
+        "rule": "Chữ 写 (xiě - viết): Trên trước dưới sau, nét ngang đóng cuối",
+        "char": "写",
+        "desc": "Viết bộ Mịch (冖) ở trên trước (2 nét: chấm trái, ngang móc), sau đó viết chữ 与 bên dưới: ngang → sổ gập móc → ngang dài cắt ngang (tổng 5 nét)."
+      },
+      {
+        "id": "sr14_2",
+        "rule": "Chữ 火 (huǒ - lửa): Hai bên trước, nhân ở giữa sau",
+        "char": "火",
+        "desc": "Viết chấm trái, phẩy ngắn phải trước rồi mới viết phẩy dài và mác ở giữa tạo thành chữ 人 (tổng 4 nét)."
+      },
+      {
+        "id": "sr14_3",
+        "rule": "Chữ 过 (guò - từng/qua): Phần trong trước, bộ Quai xước 辶 sau cùng",
+        "char": "过",
+        "desc": "Viết chữ 寸 (thốn: ngang → sổ móc → chấm) ở trong trước, sau cùng mới viết bộ Quai xước 辶 bao bên trái và dưới (tổng 6 nét)."
+      },
+      {
+        "id": "sr14_4",
+        "rule": "Chữ 已 (yǐ - đã) vs 己 (jǐ - bản thân): Phân biệt nét sổ cong móc",
+        "char": "已",
+        "desc": "Cả hai đều có 3 nét: ngang gập → ngang → sổ cong móc. Chữ 已 (đã) nét sổ cong móc nhô lên NỬA đầu; chữ 己 (bản thân) đóng kín không nhô lên."
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v14_1",
+        "word": "火车",
+        "pinyin": "huǒchē",
+        "hanviet": "Hỏa xa",
+        "pos": "danh từ",
+        "meaning": "Tàu hỏa, xe lửa (lượng từ: 列 liè / 趟 tàng)",
+        "radical": "火 (Hỏa)",
+        "radicalMeaning": "Lửa, năng lượng đốt lò của đầu máy tàu",
+        "strokeCount": 8,
+        "mnemonic": "Hỏa (火 - lửa) + Xa (车 - xe) -> Xe chạy bằng lửa (đầu máy hơi nước) = Tàu hỏa.",
+        "example": "你们上火车后看见王老师了吗？",
+        "examplePinyin": "Nǐmen shàng huǒchē hòu kànjiàn Wáng lǎoshī le ma?",
+        "exampleMeaning": "Sau khi lên tàu hỏa các bạn có nhìn thấy thầy Vương không?"
+      },
+      {
+        "id": "v14_2",
+        "word": "有些",
+        "pinyin": "yǒuxiē",
+        "hanviet": "Hữu ta",
+        "pos": "đại từ / phó từ",
+        "meaning": "1. Một vài, một số (+ Danh từ: số lượng không nhiều).\n2. Hơi, có chút (+ Tính từ: 有些难).",
+        "radical": "月 (Nguyệt) / 二 (Nhị)",
+        "radicalMeaning": "Có một ít, một phần",
+        "strokeCount": 14,
+        "mnemonic": "Hữu (有 - có) + Ta (些 - một ít/vài) -> Có một vài, một số; đứng trước tính từ nghĩa là \"hơi hơi\".",
+        "example": "中午车开后，有些人在看书，有些人睡觉了。",
+        "examplePinyin": "Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kànshū, yǒuxiē rén shuìjiào le.",
+        "exampleMeaning": "Buổi trưa sau khi tàu chạy, một số người đang đọc sách, một số người đã đi ngủ rồi."
+      },
+      {
+        "id": "v14_3",
+        "word": "有的",
+        "pinyin": "yǒu de",
+        "hanviet": "Hữu đích",
+        "pos": "đại từ",
+        "meaning": "Một số, có cái/người thì... (thường dùng cặp 有的……，有的…… để chia thành các nhóm khác nhau trong tổng thể)",
+        "radical": "月 (Nguyệt) / 白 (Bạch)",
+        "radicalMeaning": "Bộ phận thuộc về tổng thể",
+        "strokeCount": 14,
+        "mnemonic": "Hữu (有 - có) + Đích (的) -> Có những người/cái thì... Dùng để phân nhóm đối lập hoặc song song.",
+        "example": "这家商店的衣服有的贵，有的便宜。",
+        "examplePinyin": "Zhè jiā shāngdiàn de yīfu yǒu de guì, yǒu de piányi.",
+        "exampleMeaning": "Quần áo ở cửa hàng này cái thì đắt, cái thì rẻ."
+      },
+      {
+        "id": "v14_4",
+        "word": "写",
+        "pinyin": "xiě",
+        "hanviet": "Tả",
+        "pos": "động từ",
+        "meaning": "Viết, chép (写汉字 viết chữ Hán, 写作业 làm/viết bài tập)",
+        "radical": "冖 (Mịch)",
+        "radicalMeaning": "Che phủ, mặt bàn viết chữ",
+        "strokeCount": 5,
+        "mnemonic": "Dưới mái che/bàn (冖) cầm bút viết nét chữ (与) -> Viết (写).",
+        "example": "你们会说汉语了，也会写汉字了吗？",
+        "examplePinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?",
+        "exampleMeaning": "Các em đã biết nói tiếng Hán rồi, cũng đã biết viết chữ Hán chưa?"
+      },
+      {
+        "id": "v14_5",
+        "word": "字",
+        "pinyin": "zì",
+        "hanviet": "Tự",
+        "pos": "danh từ",
+        "meaning": "Chữ, chữ viết, ký tự (汉字 chữ Hán, 写字 viết chữ, 名字 tên)",
+        "radical": "宀 (Miên) / 子 (Tử)",
+        "radicalMeaning": "Đứa trẻ ngồi dưới mái nhà học chữ",
+        "strokeCount": 6,
+        "mnemonic": "Trên là mái nhà (宀), dưới là đứa trẻ (子) ngồi học viết -> Chữ (字).",
+        "example": "我会写这些字了，您看！",
+        "examplePinyin": "Wǒ huì xiě zhèxiē zì le, nín kàn!",
+        "exampleMeaning": "Em đã biết viết những chữ này rồi, thầy xem ạ!"
+      },
+      {
+        "id": "v14_6",
+        "word": "哪些",
+        "pinyin": "nǎxiē",
+        "hanviet": "Na ta",
+        "pos": "đại từ nghi vấn",
+        "meaning": "Những ... nào (số nhiều của 哪个; hỏi lựa chọn nhiều đối tượng)",
+        "radical": "口 (Khẩu)",
+        "radicalMeaning": "Dùng miệng để đặt câu hỏi",
+        "strokeCount": 17,
+        "mnemonic": "哪 (nǎ - nào, có bộ Khẩu để hỏi) + 些 (xiē - những/vài) -> Những cái nào (phân biệt với 那些 nàxiē - những cái kia).",
+        "example": "你们都会写哪些汉字了？",
+        "examplePinyin": "Nǐmen dōu huì xiě nǎxiē Hànzì le?",
+        "exampleMeaning": "Các em đều biết viết những chữ Hán nào rồi?"
+      },
+      {
+        "id": "v14_7",
+        "word": "听见",
+        "pinyin": "tīngjiàn",
+        "hanviet": "Thính kiến",
+        "pos": "động từ (V + bổ ngữ kết quả)",
+        "meaning": "Nghe thấy (biểu thị kết quả của việc nghe)",
+        "radical": "口 (Khẩu) / 见 (Kiến)",
+        "radicalMeaning": "Tai tiếp nhận âm thanh thành công",
+        "strokeCount": 11,
+        "mnemonic": "Thính (听 - nghe) + Kiến (见 - thấy/nhận ra) -> Nghe thấy (tương tự 看见 nhìn thấy).",
+        "example": "昨天晚上我听见有人唱歌。",
+        "examplePinyin": "Zuótiān wǎnshang wǒ tīngjiàn yǒu rén chànggē.",
+        "exampleMeaning": "Tối hôm qua tôi nghe thấy có người hát."
+      },
+      {
+        "id": "v14_8",
+        "word": "没听见",
+        "pinyin": "méi tīngjiàn",
+        "hanviet": "Một thính kiến",
+        "pos": "cụm động từ",
+        "meaning": "Đã không nghe thấy (phủ định kết quả hành động trong quá khứ)",
+        "radical": "氵 (Thủy) / 口 (Khẩu)",
+        "radicalMeaning": "Chưa tiếp nhận được âm thanh lúc đó",
+        "strokeCount": 18,
+        "mnemonic": "没 (đã không) + 听见 (nghe thấy) -> Lúc nãy không nghe thấy (khác với 听不见 là không đủ khả năng nghe rõ).",
+        "example": "对不起，我没听见你说什么。",
+        "examplePinyin": "Duìbuqǐ, wǒ méi tīngjiàn nǐ shuō shénme.",
+        "exampleMeaning": "Xin lỗi, tôi đã không nghe thấy bạn nói gì."
+      },
+      {
+        "id": "v14_9",
+        "word": "听不见",
+        "pinyin": "tīng bu jiàn",
+        "hanviet": "Thính bất kiến",
+        "pos": "cụm động từ (bổ ngữ khả năng)",
+        "meaning": "Không nghe thấy được, nghe không rõ (phủ định khả năng do ồn/xa/nhỏ)",
+        "radical": "口 (Khẩu) / 见 (Kiến)",
+        "radicalMeaning": "Không có khả năng nghe rõ âm thanh",
+        "strokeCount": 15,
+        "mnemonic": "Chèn 不 vào giữa 听 và 见 -> Không thể nghe thấy được (bổ ngữ khả năng dạng phủ định).",
+        "example": "老师，我听不见你在说什么。",
+        "examplePinyin": "Lǎoshī, wǒ tīng bu jiàn nǐ zài shuō shénme.",
+        "exampleMeaning": "Thưa thầy, em không nghe rõ thầy đang nói gì ạ."
+      },
+      {
+        "id": "v14_10",
+        "word": "中学",
+        "pinyin": "zhōngxué",
+        "hanviet": "Trung học",
+        "pos": "danh từ",
+        "meaning": "Trường trung học, bậc trung học (bao gồm THCS 初中 và THPT 高中)",
+        "radical": "丨 (Cổn) / 子 (Tử)",
+        "radicalMeaning": "Bậc học ở giữa tiểu học và đại học",
+        "strokeCount": 12,
+        "mnemonic": "Trung (中 - ở giữa) + Học (学 - học) -> Trung học (上中学 đi học trung học).",
+        "example": "明年女儿上中学。",
+        "examplePinyin": "Míngnián nǚ'ér shàng zhōngxué.",
+        "exampleMeaning": "Sang năm con gái lên trung học."
+      },
+      {
+        "id": "v14_11",
+        "word": "中学生",
+        "pinyin": "zhōngxuéshēng",
+        "hanviet": "Trung học sinh",
+        "pos": "danh từ",
+        "meaning": "Học sinh trung học",
+        "radical": "生 (Sinh)",
+        "radicalMeaning": "Người học bậc trung học",
+        "strokeCount": 17,
+        "mnemonic": "Trung học (中学) + Sinh (生 - học sinh) -> Học sinh trung học.",
+        "example": "我们家有了一个中学生。",
+        "examplePinyin": "Wǒmen jiā yǒu le yí gè zhōngxuéshēng.",
+        "exampleMeaning": "Nhà chúng ta có một học sinh trung học rồi."
+      },
+      {
+        "id": "v14_12",
+        "word": "小学生",
+        "pinyin": "xiǎoxuéshēng",
+        "hanviet": "Tiểu học sinh",
+        "pos": "danh từ",
+        "meaning": "Học sinh tiểu học (học sinh cấp 1)",
+        "radical": "小 (Tiểu) / 生 (Sinh)",
+        "radicalMeaning": "Người học bậc tiểu học",
+        "strokeCount": 16,
+        "mnemonic": "Tiểu học (小学) + Sinh (生 - học sinh) -> Học sinh tiểu học.",
+        "example": "你孩子上中学了吗？— 还没，他还是小学生。",
+        "examplePinyin": "Nǐ háizi shàng zhōngxué le ma? — Hái méi, tā hái shì xiǎoxuéshēng.",
+        "exampleMeaning": "Con bạn lên trung học chưa? — Vẫn chưa, cháu vẫn là học sinh tiểu học."
+      },
+      {
+        "id": "v14_13",
+        "word": "上学",
+        "pinyin": "shàngxué",
+        "hanviet": "Thượng học",
+        "pos": "động từ ly hợp",
+        "meaning": "Đi học, đến trường, bắt đầu đi học",
+        "radical": "一 (Nhất) / 子 (Tử)",
+        "radicalMeaning": "Bước lên con đường học tập",
+        "strokeCount": 11,
+        "mnemonic": "Thượng (上 - lên/đi) + Học (学 - học) -> Đi học (tương tự 上班 đi làm, 上课 lên lớp).",
+        "example": "上学后，他们都忙了。",
+        "examplePinyin": "Shàngxué hòu, tāmen dōu máng le.",
+        "exampleMeaning": "Sau khi đi học rồi, bọn trẻ đều bận rộn cả."
+      },
+      {
+        "id": "v14_14",
+        "word": "他们",
+        "pinyin": "tāmen",
+        "hanviet": "Tha môn",
+        "pos": "đại từ nhân xưng",
+        "meaning": "Họ, bọn họ, các anh ấy (chỉ nhóm nam giới hoặc nhóm có cả nam và nữ)",
+        "radical": "亻 (Nhân đứng)",
+        "radicalMeaning": "Đại từ chỉ nhiều người (nam hoặc chung)",
+        "strokeCount": 10,
+        "mnemonic": "他 (anh ấy, bộ Nhân đứng) + 们 (số nhiều) -> Họ, bọn họ.",
+        "example": "上学后，他们都忙了。",
+        "examplePinyin": "Shàngxué hòu, tāmen dōu máng le.",
+        "exampleMeaning": "Sau khi đi học rồi, họ đều bận cả."
+      },
+      {
+        "id": "v14_15",
+        "word": "她们",
+        "pinyin": "tāmen",
+        "hanviet": "Tha môn",
+        "pos": "đại từ nhân xưng",
+        "meaning": "Họ, các cô ấy, các chị ấy (chỉ nhóm toàn nữ giới)",
+        "radical": "女 (Nữ)",
+        "radicalMeaning": "Đại từ chỉ nhiều phụ nữ/con gái",
+        "strokeCount": 11,
+        "mnemonic": "她 (cô ấy, bộ Nữ) + 们 (số nhiều) -> Các cô ấy, họ (nữ).",
+        "example": "她们都是我的好朋友。",
+        "examplePinyin": "Tāmen dōu shì wǒ de hǎo péngyou.",
+        "exampleMeaning": "Các cô ấy đều là bạn thân của tôi."
+      },
+      {
+        "id": "v14_16",
+        "word": "它们",
+        "pinyin": "tāmen",
+        "hanviet": "Tha môn",
+        "pos": "đại từ nhân xưng",
+        "meaning": "Chúng, chúng nó (chỉ nhiều con vật hoặc đồ vật)",
+        "radical": "宀 (Miên)",
+        "radicalMeaning": "Đại từ chỉ nhiều vật/động vật",
+        "strokeCount": 10,
+        "mnemonic": "它 (nó - đồ vật/con vật) + 们 (số nhiều) -> Chúng nó (vật/con vật).",
+        "example": "这两只小猫真可爱，它们都在桌子下呢。",
+        "examplePinyin": "Zhè liǎng zhī xiǎo māo zhēn kě'ài, tāmen dōu zài zhuōzi xià ne.",
+        "exampleMeaning": "Hai con mèo nhỏ này thật đáng yêu, chúng đều đang ở dưới bàn đấy."
+      },
+      {
+        "id": "v14_17",
+        "word": "开业",
+        "pinyin": "kāiyè",
+        "hanviet": "Khai nghiệp",
+        "pos": "động từ",
+        "meaning": "Khai trương, mở cửa kinh doanh (cửa hàng, công ty, quán ăn)",
+        "radical": "廾 (Củng) / 一 (Nhất)",
+        "radicalMeaning": "Bắt đầu mở sự nghiệp kinh doanh",
+        "strokeCount": 9,
+        "mnemonic": "Khai (开 - mở) + Nghiệp (业 - nghề nghiệp/kinh doanh) -> Khai trương (bổ sung từ vở ghi Buổi 14).",
+        "example": "这家新饭馆明天开业。",
+        "examplePinyin": "Zhè jiā xīn fànguǎn míngtiān kāiyè.",
+        "exampleMeaning": "Quán ăn mới này ngày mai khai trương."
+      },
+      {
+        "id": "v14_18",
+        "word": "早起",
+        "pinyin": "zǎoqǐ",
+        "hanviet": "Tảo khởi",
+        "pos": "động từ",
+        "meaning": "Dậy sớm, thức dậy sớm (cặp đối nghĩa với 晚睡 ngủ muộn)",
+        "radical": "日 (Nhật) / 走 (Tẩu)",
+        "radicalMeaning": "Mặt trời mọc sớm thì đứng dậy",
+        "strokeCount": 16,
+        "mnemonic": "Tảo (早 - sớm) + Khởi (起 - thức dậy) -> Dậy sớm (早睡早起 ngủ sớm dậy sớm).",
+        "example": "早睡早起对身体很好。",
+        "examplePinyin": "Zǎoshuì zǎoqǐ duì shēntǐ hěn hǎo.",
+        "exampleMeaning": "Ngủ sớm dậy sớm rất tốt cho sức khỏe."
+      },
+      {
+        "id": "v14_19",
+        "word": "晚睡",
+        "pinyin": "wǎnshuì",
+        "hanviet": "Vãn thụy",
+        "pos": "động từ",
+        "meaning": "Ngủ muộn, thức khuya (đối nghĩa với 早睡 ngủ sớm / 早起 dậy sớm)",
+        "radical": "日 (Nhật) / 目 (Mục)",
+        "radicalMeaning": "Trời muộn mới nhắm mắt đi ngủ",
+        "strokeCount": 24,
+        "mnemonic": "Vãn (晚 - muộn) + Thụy (睡 - ngủ) -> Ngủ muộn, thức khuya.",
+        "example": "不要每天晚睡，对身体不好。",
+        "examplePinyin": "Bú yào měitiān wǎnshuì, duì shēntǐ bù hǎo.",
+        "exampleMeaning": "Đừng ngày nào cũng ngủ muộn, không tốt cho sức khỏe đâu."
+      },
+      {
+        "id": "v14_20",
+        "word": "着",
+        "pinyin": "zhe",
+        "hanviet": "Trứ / Trước",
+        "pos": "trợ từ động thái",
+        "meaning": "Trợ từ động thái đặt ngay sau động từ (V + 着), biểu thị hành động hoặc trạng thái đang tiếp diễn, duy trì",
+        "radical": "目 (Mục)",
+        "radicalMeaning": "Giữ nguyên trạng thái đang diễn ra",
+        "strokeCount": 11,
+        "mnemonic": "Trên là bộ Dương (羊 nghiêng), dưới là bộ Mục (目 - mắt đang nhìn giữ nguyên) -> Đang duy trì trạng thái (门开着 cửa đang mở).",
+        "example": "门开着呢，请进吧！",
+        "examplePinyin": "Mén kāi zhe ne, qǐng jìn ba!",
+        "exampleMeaning": "Cửa đang mở đấy, mời vào đi!"
+      },
+      {
+        "id": "v14_21",
+        "word": "过",
+        "pinyin": "guò",
+        "hanviet": "Quá",
+        "pos": "trợ từ động thái",
+        "meaning": "Đã từng (V + 过: biểu thị trải nghiệm hành động đã từng làm và kết thúc trong quá khứ)",
+        "radical": "辶 (Quai xước)",
+        "radicalMeaning": "Bước qua, trải qua kinh nghiệm",
+        "strokeCount": 6,
+        "mnemonic": "Bên trong là chữ 寸 (thốn), bên ngoài là bộ Quai xước (辶 - bước đi) -> Đã đi qua, đã từng trải qua (phủ định: 没 + V + 过).",
+        "example": "我去过北京，没去过上海。",
+        "examplePinyin": "Wǒ qù guo Běijīng, méi qù guo Shànghǎi.",
+        "exampleMeaning": "Tôi đã từng đi Bắc Kinh, chưa từng đi Thượng Hải."
+      },
+      {
+        "id": "v14_22",
+        "word": "已经",
+        "pinyin": "yǐjīng",
+        "hanviet": "Dĩ kinh",
+        "pos": "phó từ",
+        "meaning": "Đã, đã ... rồi (thường phối hợp với 了 ở cuối câu: 已经 + V/Adj + 了)",
+        "radical": "己 (Kỷ) / 纟 (Mịch)",
+        "radicalMeaning": "Thời gian / việc đã đi qua",
+        "strokeCount": 11,
+        "mnemonic": "Dĩ (已 - đã xong) + Kinh (经 - trải qua) -> Đã rồi (已经很晚了 đã rất muộn rồi).",
+        "example": "已经很晚了，我们睡觉吧！",
+        "examplePinyin": "Yǐjīng hěn wǎn le, wǒmen shuìjiào ba!",
+        "exampleMeaning": "Đã rất muộn rồi, chúng ta đi ngủ thôi!"
+      }
+    ],
+    "grammarRules": [
+      {
+        "id": "g14_1",
+        "title": "Phó từ 都 (dōu) & Phân biệt phủ định toàn bộ (都不是) vs phủ định bộ phận (不都是)",
+        "rule": "1. Vị trí: Phó từ 都 luôn đứng trước Động từ / Tính từ, biểu thị \"đều, tất cả\" cho chủ ngữ số nhiều phía trước.\n2. Phân biệt vị trí của 不 và 都 (RẤT QUAN TRỌNG):\n   - [S + 都不 + V/Adj] (Phủ định toàn phần): Tất cả đều KHÔNG (100% không).\n   - [S + 不都 + V/Adj] (Phủ định một phần): KHÔNG PHẢI tất cả đều... (có người/cái phải, có người/cái không).",
+        "examples": [
+          {
+            "chinese": "三个人都不是学生。",
+            "pinyin": "Sān gè rén dōu bú shì xuésheng.",
+            "meaning": "Cả ba người đều không phải là học sinh. (0/3 là học sinh)"
+          },
+          {
+            "chinese": "三个人不都是学生。",
+            "pinyin": "Sān gè rén bù dōu shì xuésheng.",
+            "meaning": "Ba người đó không phải ai cũng là học sinh. (có người là, có người không)"
+          },
+          {
+            "chinese": "汉字都不是很难。",
+            "pinyin": "Hànzì dōu bú shì hěn nán.",
+            "meaning": "Chữ Hán đều không khó lắm."
+          },
+          {
+            "chinese": "汉字不都是很难。",
+            "pinyin": "Hànzì bù dōu shì hěn nán.",
+            "meaning": "Chữ Hán không phải chữ nào cũng rất khó."
+          }
+        ]
+      },
+      {
+        "id": "g14_2",
+        "title": "Trợ từ động thái 了 (S + V + 了 + O) & Phân biệt với Trợ từ ngữ khí 了 (S + V + O + 了)",
+        "rule": "1. Trợ từ động thái 了 [S + V + 了 + (Số lượng/Định ngữ) + O]: Đặt ngay sau động từ, biểu thị hành động đã HOÀN THÀNH (hoặc hoàn thành hành động 1 rồi mới làm hành động 2).\n2. Trợ từ ngữ khí 了 [S + V + O + 了]: Đặt ở cuối câu, biểu thị SỰ THAY ĐỔI hoặc tình huống mới xuất hiện.\n3. So sánh nhanh: \"我吃饭了\" (nhấn mạnh trước chưa ăn, giờ ăn rồi) vs \"我吃了饭\" (nhấn mạnh hành động ăn cơm đã xong).\n4. Thể phủ định: [S + 没(有) + V + O] — bắt buộc BỎ 了 (không nói 没看了).\n5. Mở rộng 3 trợ từ động thái: 了 (hoàn thành) · 着 (đang tiếp diễn/duy trì) · 过 (đã từng làm trong quá khứ).",
+        "examples": [
+          {
+            "chinese": "他买了一本英文书。",
+            "pinyin": "Tā mǎi le yì běn Yīngwén shū.",
+            "meaning": "Anh ấy đã mua một quyển sách tiếng Anh."
+          },
+          {
+            "chinese": "你喝了牛奶再睡觉。",
+            "pinyin": "Nǐ hē le niúnǎi zài shuìjiào.",
+            "meaning": "Em uống sữa bò xong rồi hãy đi ngủ."
+          },
+          {
+            "chinese": "我不想去了。/ 他现在很忙了。",
+            "pinyin": "Wǒ bù xiǎng qù le. / Tā xiànzài hěn máng le.",
+            "meaning": "Tôi không muốn đi nữa rồi. / Anh ấy bây giờ rất bận rồi."
+          },
+          {
+            "chinese": "我没去看电影。",
+            "pinyin": "Wǒ méi qù kàn diànyǐng.",
+            "meaning": "Tôi đã không đi xem phim. (phủ định bỏ 了)"
+          }
+        ]
+      },
+      {
+        "id": "g14_3",
+        "title": "Động từ ly hợp (离合词: 吃饭, 睡觉, 说话, 上班, 上课, 生病) & 3 Quy tắc tách",
+        "rule": "Động từ ly hợp được cấu tạo từ [Động từ + Tân ngữ cố định]. Khi viết liền là 1 từ (Hợp); khi chèn thành phần khác vào giữa thì tách thành cụm từ (Ly).\n1. KHÔNG thể trực tiếp mang tân ngữ phía sau (Sai: ×吃饭面包, ×见面李文 → Đúng: 吃面包, 和李文见面).\n2. Trợ từ động thái 了 đặt ngay sau Động từ (ở giữa 2 chữ): 吃了饭, 睡了觉.\n3. Khi có thành phần bổ sung ý nghĩa, số lượng hoặc thời lượng → PHẢI TÁCH ra chèn vào giữa: 上中文课 (bổ sung), 说很多话 (số lượng), 睡了二十分钟觉 (thời lượng).",
+        "examples": [
+          {
+            "chinese": "我吃了饭就去学校。",
+            "pinyin": "Wǒ chī le fàn jiù qù xuéxiào.",
+            "meaning": "Tôi ăn cơm xong là đi học ngay. (chèn 了 vào giữa)"
+          },
+          {
+            "chinese": "我们今天上中文课。",
+            "pinyin": "Wǒmen jīntiān shàng Zhōngwén kè.",
+            "meaning": "Hôm nay chúng tôi học môn tiếng Trung. (chèn định ngữ)"
+          },
+          {
+            "chinese": "他说了很多话。",
+            "pinyin": "Tā shuō le hěn duō huà.",
+            "meaning": "Anh ấy đã nói rất nhiều chuyện. (chèn số lượng)"
+          },
+          {
+            "chinese": "我中午睡了二十分钟觉。",
+            "pinyin": "Wǒ zhōngwǔ shuì le èrshí fēnzhōng jiào.",
+            "meaning": "Buổi trưa tôi đã ngủ 20 phút. (chèn thời lượng)"
+          }
+        ]
+      },
+      {
+        "id": "g14_4",
+        "title": "Phân biệt đại từ 有的 (yǒu de) và 有些 (yǒuxiē) — Một số, một vài",
+        "rule": "1. 有的 (một số): Thường đi theo cặp [有的……，有的……] để phân loại các nhóm khác nhau trong cùng một tổng thể; có thể đứng độc lập hoặc trước danh từ.\n2. 有些 (một vài, một số): Đứng trước danh từ chỉ số lượng không nhiều (有些人, 有些朋友); ngoài ra còn đứng trước tính từ mang nghĩa \"hơi...\" (有些难).",
+        "examples": [
+          {
+            "chinese": "这家商店的衣服有的贵，有的便宜。",
+            "pinyin": "Zhè jiā shāngdiàn de yīfu yǒu de guì, yǒu de piányi.",
+            "meaning": "Quần áo ở cửa hàng này cái thì đắt, cái thì rẻ."
+          },
+          {
+            "chinese": "学生很多，有的读书，有的听歌。",
+            "pinyin": "Xuésheng hěn duō, yǒu de dúshū, yǒu de tīng gē.",
+            "meaning": "Học sinh rất đông, người thì đọc sách, người thì nghe nhạc."
+          },
+          {
+            "chinese": "有些人喜欢去美国。",
+            "pinyin": "Yǒuxiē rén xǐhuan qù Měiguó.",
+            "meaning": "Một số người thích đi Mỹ."
+          }
+        ]
+      },
+      {
+        "id": "g14_5",
+        "title": "Phân biệt 听见 (nghe thấy) — 没听见 (đã không nghe thấy) — 听不见 (nghe không rõ)",
+        "rule": "1. 听见 (Bổ ngữ kết quả): Nghe và tiếp nhận được âm thanh.\n2. 没听见: Phủ định kết quả hành động đã xảy ra trong quá khứ (lúc đó không nghe thấy).\n3. 听不见 (Bổ ngữ khả năng): Do âm thanh nhỏ, ồn ào hoặc khoảng cách xa nên không thể nghe thấy / nghe không rõ.",
+        "examples": [
+          {
+            "chinese": "昨天晚上我听见有人唱歌。",
+            "pinyin": "Zuótiān wǎnshang wǒ tīngjiàn yǒu rén chànggē.",
+            "meaning": "Tối hôm qua tôi nghe thấy có người hát."
+          },
+          {
+            "chinese": "我没听见你说什么。",
+            "pinyin": "Wǒ méi tīngjiàn nǐ shuō shénme.",
+            "meaning": "Tôi đã không nghe thấy bạn nói gì. (quá khứ)"
+          },
+          {
+            "chinese": "老师，我听不见你在说什么。",
+            "pinyin": "Lǎoshī, wǒ tīng bu jiàn nǐ zài shuō shénme.",
+            "meaning": "Thưa thầy, em không nghe rõ thầy đang nói gì ạ. (khả năng)"
+          }
+        ]
+      }
+    ],
+    "dialogueSections": [
+      {
+        "title": "Bài khóa 1: Tôi đã xem một bộ phim (课文一 我看了一个电影)",
+        "lines": [
+          {
+            "speaker": "白家月",
+            "role": "白家月",
+            "chinese": "你们上火车后看见王老师了吗？",
+            "pinyin": "Nǐmen shàng huǒchē hòu kànjiàn Wáng lǎoshī le ma?",
+            "meaning": "Sau khi lên tàu hỏa các bạn có nhìn thấy thầy Vương không?",
+            "vietnamese": "Sau khi lên tàu hỏa các bạn có nhìn thấy thầy Vương không?"
+          },
+          {
+            "speaker": "陈天中",
+            "role": "陈天中",
+            "chinese": "没看见。中午车开后，有些人在看书，有些人睡觉了。",
+            "pinyin": "Méi kànjiàn. Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kànshū, yǒuxiē rén shuìjiào le.",
+            "meaning": "Không nhìn thấy. Buổi trưa sau khi tàu chạy, một số người đang đọc sách, một số người đã đi ngủ rồi.",
+            "vietnamese": "Không nhìn thấy. Buổi trưa sau khi tàu chạy, một số người đang đọc sách, một số người đã đi ngủ rồi."
+          },
+          {
+            "speaker": "白家月",
+            "role": "白家月",
+            "chinese": "你呢？",
+            "pinyin": "Nǐ ne?",
+            "meaning": "Còn bạn thì sao?",
+            "vietnamese": "Còn bạn thì sao?"
+          },
+          {
+            "speaker": "陈天中",
+            "role": "陈天中",
+            "chinese": "我看了一个电影。",
+            "pinyin": "Wǒ kàn le yí gè diànyǐng.",
+            "meaning": "Mình đã xem một bộ phim.",
+            "vietnamese": "Mình đã xem một bộ phim."
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 2: Các em đã biết viết những chữ Hán nào rồi? (课文二 你们都会写哪些汉字了？)",
+        "lines": [
+          {
+            "speaker": "王一飞",
+            "role": "王一飞",
+            "chinese": "你们会说汉语了，也会写汉字了吗？",
+            "pinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?",
+            "meaning": "Các em đã biết nói tiếng Hán rồi, cũng đã biết viết chữ Hán chưa?",
+            "vietnamese": "Các em đã biết nói tiếng Hán rồi, cũng đã biết viết chữ Hán chưa?"
+          },
+          {
+            "speaker": "白家月",
+            "role": "白家月",
+            "chinese": "我们都会写了。",
+            "pinyin": "Wǒmen dōu huì xiě le.",
+            "meaning": "Chúng em đều biết viết rồi ạ.",
+            "vietnamese": "Chúng em đều biết viết rồi ạ."
+          },
+          {
+            "speaker": "陈天中",
+            "role": "陈天中",
+            "chinese": "老师，我听不见。",
+            "pinyin": "Lǎoshī, wǒ tīng bu jiàn.",
+            "meaning": "Thưa thầy, em không nghe thấy (nghe không rõ) ạ.",
+            "vietnamese": "Thưa thầy, em không nghe thấy (nghe không rõ) ạ."
+          },
+          {
+            "speaker": "王一飞",
+            "role": "王一飞",
+            "chinese": "请大家不要说话！请听老师的问题。你们都会写哪些汉字了？",
+            "pinyin": "Qǐng dàjiā bú yào shuōhuà! Qǐng tīng lǎoshī de wèntí. Nǐmen dōu huì xiě nǎxiē Hànzì le?",
+            "meaning": "Xin mọi người đừng nói chuyện! Hãy nghe câu hỏi của thầy. Các em đều biết viết những chữ Hán nào rồi?",
+            "vietnamese": "Xin mọi người đừng nói chuyện! Hãy nghe câu hỏi của thầy. Các em đều biết viết những chữ Hán nào rồi?"
+          },
+          {
+            "speaker": "陈天中",
+            "role": "陈天中",
+            "chinese": "我会写这些字了，您看！",
+            "pinyin": "Wǒ huì xiě zhèxiē zì le, nín kàn!",
+            "meaning": "Em đã biết viết những chữ này rồi, thầy xem ạ!",
+            "vietnamese": "Em đã biết viết những chữ này rồi, thầy xem ạ!"
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 3: Sang năm con gái lên trung học (课文三 明年女儿上中学)",
+        "lines": [
+          {
+            "speaker": "刘明",
+            "role": "刘明",
+            "chinese": "明年女儿上中学。",
+            "pinyin": "Míngnián nǚ'ér shàng zhōngxué.",
+            "meaning": "Sang năm con gái lên trung học.",
+            "vietnamese": "Sang năm con gái lên trung học."
+          },
+          {
+            "speaker": "王一雪",
+            "role": "王一雪",
+            "chinese": "对。儿子也上小学了。",
+            "pinyin": "Duì. Érzi yě shàng xiǎoxué le.",
+            "meaning": "Đúng vậy. Con trai cũng đi học tiểu học rồi.",
+            "vietnamese": "Đúng vậy. Con trai cũng đi học tiểu học rồi."
+          },
+          {
+            "speaker": "刘明",
+            "role": "刘明",
+            "chinese": "我们家有了一个中学生。",
+            "pinyin": "Wǒmen jiā yǒu le yí gè zhōngxuéshēng.",
+            "meaning": "Nhà chúng ta có một học sinh trung học rồi.",
+            "vietnamese": "Nhà chúng ta có một học sinh trung học rồi."
+          },
+          {
+            "speaker": "王一雪",
+            "role": "王一雪",
+            "chinese": "还有了一个小学生。",
+            "pinyin": "Hái yǒu le yí gè xiǎoxuéshēng.",
+            "meaning": "Còn có thêm một học sinh tiểu học nữa.",
+            "vietnamese": "Còn có thêm một học sinh tiểu học nữa."
+          },
+          {
+            "speaker": "刘明",
+            "role": "刘明",
+            "chinese": "上学后，他们都忙了。",
+            "pinyin": "Shàngxué hòu, tāmen dōu máng le.",
+            "meaning": "Sau khi đi học rồi, bọn trẻ đều bận rộn cả.",
+            "vietnamese": "Sau khi đi học rồi, bọn trẻ đều bận rộn cả."
+          },
+          {
+            "speaker": "王一雪",
+            "role": "王一雪",
+            "chinese": "是的。太晚了，睡觉吧。",
+            "pinyin": "Shì de. Tài wǎn le, shuìjiào ba.",
+            "meaning": "Đúng thế. Muộn quá rồi, đi ngủ thôi.",
+            "vietnamese": "Đúng thế. Muộn quá rồi, đi ngủ thôi."
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "白家月",
+        "role": "白家月",
+        "chinese": "你们上火车后看见王老师了吗？",
+        "pinyin": "Nǐmen shàng huǒchē hòu kànjiàn Wáng lǎoshī le ma?",
+        "meaning": "Sau khi lên tàu hỏa các bạn có nhìn thấy thầy Vương không?",
+        "vietnamese": "Sau khi lên tàu hỏa các bạn có nhìn thấy thầy Vương không?"
+      },
+      {
+        "speaker": "陈天中",
+        "role": "陈天中",
+        "chinese": "没看见。中午车开后，有些人在看书，有些人睡觉了。",
+        "pinyin": "Méi kànjiàn. Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kànshū, yǒuxiē rén shuìjiào le.",
+        "meaning": "Không nhìn thấy. Buổi trưa sau khi tàu chạy, một số người đang đọc sách, một số người đã đi ngủ rồi.",
+        "vietnamese": "Không nhìn thấy. Buổi trưa sau khi tàu chạy, một số người đang đọc sách, một số người đã đi ngủ rồi."
+      },
+      {
+        "speaker": "白家月",
+        "role": "白家月",
+        "chinese": "你呢？",
+        "pinyin": "Nǐ ne?",
+        "meaning": "Còn bạn thì sao?",
+        "vietnamese": "Còn bạn thì sao?"
+      },
+      {
+        "speaker": "陈天中",
+        "role": "陈天中",
+        "chinese": "我看了一个电影。",
+        "pinyin": "Wǒ kàn le yí gè diànyǐng.",
+        "meaning": "Mình đã xem một bộ phim.",
+        "vietnamese": "Mình đã xem một bộ phim."
+      },
+      {
+        "speaker": "王一飞",
+        "role": "王一飞",
+        "chinese": "你们会说汉语了，也会写汉字了吗？",
+        "pinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?",
+        "meaning": "Các em đã biết nói tiếng Hán rồi, cũng đã biết viết chữ Hán chưa?",
+        "vietnamese": "Các em đã biết nói tiếng Hán rồi, cũng đã biết viết chữ Hán chưa?"
+      },
+      {
+        "speaker": "白家月",
+        "role": "白家月",
+        "chinese": "我们都会写了。",
+        "pinyin": "Wǒmen dōu huì xiě le.",
+        "meaning": "Chúng em đều biết viết rồi ạ.",
+        "vietnamese": "Chúng em đều biết viết rồi ạ."
+      },
+      {
+        "speaker": "陈天中",
+        "role": "陈天中",
+        "chinese": "老师，我听不见。",
+        "pinyin": "Lǎoshī, wǒ tīng bu jiàn.",
+        "meaning": "Thưa thầy, em không nghe thấy (nghe không rõ) ạ.",
+        "vietnamese": "Thưa thầy, em không nghe thấy (nghe không rõ) ạ."
+      },
+      {
+        "speaker": "王一飞",
+        "role": "王一飞",
+        "chinese": "请大家不要说话！请听老师的问题。你们都会写哪些汉字了？",
+        "pinyin": "Qǐng dàjiā bú yào shuōhuà! Qǐng tīng lǎoshī de wèntí. Nǐmen dōu huì xiě nǎxiē Hànzì le?",
+        "meaning": "Xin mọi người đừng nói chuyện! Hãy nghe câu hỏi của thầy. Các em đều biết viết những chữ Hán nào rồi?",
+        "vietnamese": "Xin mọi người đừng nói chuyện! Hãy nghe câu hỏi của thầy. Các em đều biết viết những chữ Hán nào rồi?"
+      },
+      {
+        "speaker": "陈天中",
+        "role": "陈天中",
+        "chinese": "我会写这些字了，您看！",
+        "pinyin": "Wǒ huì xiě zhèxiē zì le, nín kàn!",
+        "meaning": "Em đã biết viết những chữ này rồi, thầy xem ạ!",
+        "vietnamese": "Em đã biết viết những chữ này rồi, thầy xem ạ!"
+      },
+      {
+        "speaker": "刘明",
+        "role": "刘明",
+        "chinese": "明年女儿上中学。",
+        "pinyin": "Míngnián nǚ'ér shàng zhōngxué.",
+        "meaning": "Sang năm con gái lên trung học.",
+        "vietnamese": "Sang năm con gái lên trung học."
+      },
+      {
+        "speaker": "王一雪",
+        "role": "王一雪",
+        "chinese": "对。儿子也上小学了。",
+        "pinyin": "Duì. Érzi yě shàng xiǎoxué le.",
+        "meaning": "Đúng vậy. Con trai cũng đi học tiểu học rồi.",
+        "vietnamese": "Đúng vậy. Con trai cũng đi học tiểu học rồi."
+      },
+      {
+        "speaker": "刘明",
+        "role": "刘明",
+        "chinese": "我们家有了一个中学生。",
+        "pinyin": "Wǒmen jiā yǒu le yí gè zhōngxuéshēng.",
+        "meaning": "Nhà chúng ta có một học sinh trung học rồi.",
+        "vietnamese": "Nhà chúng ta có một học sinh trung học rồi."
+      },
+      {
+        "speaker": "王一雪",
+        "role": "王一雪",
+        "chinese": "还有了一个小学生。",
+        "pinyin": "Hái yǒu le yí gè xiǎoxuéshēng.",
+        "meaning": "Còn có thêm một học sinh tiểu học nữa.",
+        "vietnamese": "Còn có thêm một học sinh tiểu học nữa."
+      },
+      {
+        "speaker": "刘明",
+        "role": "刘明",
+        "chinese": "上学后，他们都忙了。",
+        "pinyin": "Shàngxué hòu, tāmen dōu máng le.",
+        "meaning": "Sau khi đi học rồi, bọn trẻ đều bận rộn cả.",
+        "vietnamese": "Sau khi đi học rồi, bọn trẻ đều bận rộn cả."
+      },
+      {
+        "speaker": "王一雪",
+        "role": "王一雪",
+        "chinese": "是的。太晚了，睡觉吧。",
+        "pinyin": "Shì de. Tài wǎn le, shuìjiào ba.",
+        "meaning": "Đúng thế. Muộn quá rồi, đi ngủ thôi.",
+        "vietnamese": "Đúng thế. Muộn quá rồi, đi ngủ thôi."
+      }
+    ],
+    "sentenceBank": [
+      {
+        "id": "sb14_1",
+        "hanzi": "我看了一个电影。",
+        "chinese": "我看了一个电影。",
+        "pinyin": "Wǒ kàn le yí gè diànyǐng.",
+        "vietnamese": "Tôi đã xem một bộ phim.",
+        "meaning": "Tôi đã xem một bộ phim.",
+        "hint": "Trợ từ động thái 了 đặt ngay sau V"
+      },
+      {
+        "id": "sb14_2",
+        "hanzi": "你们上火车后看见王老师了吗？",
+        "chinese": "你们上火车后看见王老师了吗？",
+        "pinyin": "Nǐmen shàng huǒchē hòu kànjiàn Wáng lǎoshī le ma?",
+        "vietnamese": "Sau khi lên tàu hỏa các bạn có nhìn thấy thầy Vương không?",
+        "meaning": "Sau khi lên tàu hỏa các bạn có nhìn thấy thầy Vương không?",
+        "hint": "上火车 + 后"
+      },
+      {
+        "id": "sb14_3",
+        "hanzi": "中午车开后，有些人在看书，有些人睡觉了。",
+        "chinese": "中午车开后，有些人在看书，有些人睡觉了。",
+        "pinyin": "Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kànshū, yǒuxiē rén shuìjiào le.",
+        "vietnamese": "Buổi trưa sau khi tàu chạy, một số người đang đọc sách, một số người đã đi ngủ rồi.",
+        "meaning": "Buổi trưa sau khi tàu chạy, một số người đang đọc sách, một số người đã đi ngủ rồi.",
+        "hint": "有些人... 有些人..."
+      },
+      {
+        "id": "sb14_4",
+        "hanzi": "不和你说了，火车开了。",
+        "chinese": "不和你说了，火车开了。",
+        "pinyin": "Bù hé nǐ shuō le, huǒchē kāi le.",
+        "vietnamese": "Không nói chuyện với bạn nữa, tàu chạy rồi.",
+        "meaning": "Không nói chuyện với bạn nữa, tàu chạy rồi.",
+        "hint": "开 (khởi hành)"
+      },
+      {
+        "id": "sb14_5",
+        "hanzi": "你们会说汉语了，也会写汉字了吗？",
+        "chinese": "你们会说汉语了，也会写汉字了吗？",
+        "pinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?",
+        "vietnamese": "Các em đã biết nói tiếng Hán rồi, cũng đã biết viết chữ Hán chưa?",
+        "meaning": "Các em đã biết nói tiếng Hán rồi, cũng đã biết viết chữ Hán chưa?",
+        "hint": "写汉字"
+      },
+      {
+        "id": "sb14_6",
+        "hanzi": "老师，我听不见。",
+        "chinese": "老师，我听不见。",
+        "pinyin": "Lǎoshī, wǒ tīng bu jiàn.",
+        "vietnamese": "Thưa thầy, em không nghe rõ ạ.",
+        "meaning": "Thưa thầy, em không nghe rõ ạ.",
+        "hint": "Bổ ngữ khả năng 听不见"
+      },
+      {
+        "id": "sb14_7",
+        "hanzi": "请大家不要说话！你们都会写哪些汉字了？",
+        "chinese": "请大家不要说话！你们都会写哪些汉字了？",
+        "pinyin": "Qǐng dàjiā bú yào shuōhuà! Nǐmen dōu huì xiě nǎxiē Hànzì le?",
+        "vietnamese": "Xin mọi người đừng nói chuyện! Các em đều biết viết những chữ Hán nào rồi?",
+        "meaning": "Xin mọi người đừng nói chuyện! Các em đều biết viết những chữ Hán nào rồi?",
+        "hint": "不要 + V / 哪些"
+      },
+      {
+        "id": "sb14_8",
+        "hanzi": "我会写这些字了，您看！",
+        "chinese": "我会写这些字了，您看！",
+        "pinyin": "Wǒ huì xiě zhèxiē zì le, nín kàn!",
+        "vietnamese": "Em đã biết viết những chữ này rồi, thầy xem ạ!",
+        "meaning": "Em đã biết viết những chữ này rồi, thầy xem ạ!",
+        "hint": "这些字"
+      },
+      {
+        "id": "sb14_9",
+        "hanzi": "明年女儿上中学，儿子也上小学了。",
+        "chinese": "明年女儿上中学，儿子也上小学了。",
+        "pinyin": "Míngnián nǚ'ér shàng zhōngxué, érzi yě shàng xiǎoxué le.",
+        "vietnamese": "Sang năm con gái lên trung học, con trai cũng đi học tiểu học rồi.",
+        "meaning": "Sang năm con gái lên trung học, con trai cũng đi học tiểu học rồi.",
+        "hint": "上中学 / 上小学"
+      },
+      {
+        "id": "sb14_10",
+        "hanzi": "我们家有了一个中学生，还有了一个小学生。",
+        "chinese": "我们家有了一个中学生，还有了一个小学生。",
+        "pinyin": "Wǒmen jiā yǒu le yí gè zhōngxuéshēng, hái yǒu le yí gè xiǎoxuéshēng.",
+        "vietnamese": "Nhà chúng ta có một học sinh trung học rồi, còn có thêm một học sinh tiểu học nữa.",
+        "meaning": "Nhà chúng ta có một học sinh trung học rồi, còn có thêm một học sinh tiểu học nữa.",
+        "hint": "有了 + số lượng + N"
+      },
+      {
+        "id": "sb14_11",
+        "hanzi": "上学后，他们都忙了。",
+        "chinese": "上学后，他们都忙了。",
+        "pinyin": "Shàngxué hòu, tāmen dōu máng le.",
+        "vietnamese": "Sau khi đi học rồi, bọn trẻ đều bận rộn cả.",
+        "meaning": "Sau khi đi học rồi, bọn trẻ đều bận rộn cả.",
+        "hint": "上学后"
+      },
+      {
+        "id": "sb14_12",
+        "hanzi": "三个人都不是学生，三个人不都是学生。",
+        "chinese": "三个人都不是学生，三个人不都是学生。",
+        "pinyin": "Sān gè rén dōu bú shì xuésheng, sān gè rén bù dōu shì xuésheng.",
+        "vietnamese": "Cả ba người đều không phải học sinh; ba người đó không phải ai cũng là học sinh.",
+        "meaning": "Cả ba người đều không phải học sinh; ba người đó không phải ai cũng là học sinh.",
+        "hint": "都不是 vs 不都是"
+      },
+      {
+        "id": "sb14_13",
+        "hanzi": "这家商店的衣服有的贵，有的便宜。",
+        "chinese": "这家商店的衣服有的贵，有的便宜。",
+        "pinyin": "Zhè jiā shāngdiàn de yīfu yǒu de guì, yǒu de piányi.",
+        "vietnamese": "Quần áo ở cửa hàng này cái thì đắt, cái thì rẻ.",
+        "meaning": "Quần áo ở cửa hàng này cái thì đắt, cái thì rẻ.",
+        "hint": "有的... 有的..."
+      },
+      {
+        "id": "sb14_14",
+        "hanzi": "我中午睡了二十分钟觉。",
+        "chinese": "我中午睡了二十分钟觉。",
+        "pinyin": "Wǒ zhōngwǔ shuì le èrshí fēnzhōng jiào.",
+        "vietnamese": "Buổi trưa tôi đã ngủ 20 phút.",
+        "meaning": "Buổi trưa tôi đã ngủ 20 phút.",
+        "hint": "Tách động từ ly hợp 睡觉"
+      },
+      {
+        "id": "sb14_15",
+        "hanzi": "已经很晚了，我们睡觉吧！",
+        "chinese": "已经很晚了，我们睡觉吧！",
+        "pinyin": "Yǐjīng hěn wǎn le, wǒmen shuìjiào ba!",
+        "vietnamese": "Đã rất muộn rồi, chúng ta đi ngủ thôi!",
+        "meaning": "Đã rất muộn rồi, chúng ta đi ngủ thôi!",
+        "hint": "已经...了"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Câu nào mang nghĩa \"Ba người đó KHÔNG PHẢI AI CŨNG là học sinh\" (phủ định một phần)?",
+        "options": [
+          "三个人都不是学生。",
+          "三个人不都是学生。",
+          "三个人都是不是学生。",
+          "三个人没有都是学生。"
+        ],
+        "answerIndex": 1,
+        "explanation": "[不都...] là phủ định bộ phận (không phải tất cả đều...), còn [都不...] là phủ định toàn bộ (tất cả đều không)."
+      },
+      {
+        "question": "Câu nào dùng ĐÚNG động từ ly hợp 睡觉 để nói \"Tôi đã ngủ 20 phút\"?",
+        "options": [
+          "我睡觉了二十分钟。",
+          "我二十分钟睡觉了。",
+          "我睡了二十分钟觉。",
+          "我睡觉二十分钟了。"
+        ],
+        "answerIndex": 2,
+        "explanation": "睡觉 là động từ ly hợp, khi có 了 và thời lượng (二十分钟) bắt buộc phải tách ra chèn vào giữa: 睡了二十分钟觉."
+      },
+      {
+        "question": "Chọn câu phủ định ĐÚNG của \"我看了一个电影。\" (Tôi đã xem một bộ phim):",
+        "options": [
+          "我没看了一个电影。",
+          "我不看了一个电影。",
+          "我没看电影。",
+          "我没电影看了。"
+        ],
+        "answerIndex": 2,
+        "explanation": "Khi phủ định câu có trợ từ động thái 了, dùng 没(有) trước động từ và BẮT BUỘC BỎ 了."
+      },
+      {
+        "question": "Trong lớp ồn quá, bạn muốn nói \"Thưa thầy, em không nghe rõ ạ\", nói thế nào?",
+        "options": [
+          "老师，我没听见。",
+          "老师，我听不见。",
+          "老师，我不听见。",
+          "老师，我听见不。"
+        ],
+        "answerIndex": 1,
+        "explanation": "听不见 (tīng bu jiàn) là bổ ngữ khả năng biểu thị không thể nghe thấy / nghe không rõ."
+      },
+      {
+        "question": "Điền từ thích hợp: \"这家商店的衣服___贵，___便宜。\" (Quần áo tiệm này cái thì đắt, cái thì rẻ)",
+        "options": [
+          "有些... 有些...",
+          "有的... 有的...",
+          "哪些... 哪些...",
+          "已经... 已经..."
+        ],
+        "answerIndex": 1,
+        "explanation": "Cặp [有的……，有的……] chuyên dùng để phân loại các nhóm tính chất khác nhau trong cùng tổng thể."
+      },
+      {
+        "question": "Từ \"火车 (huǒchē)\" có nghĩa là gì?",
+        "options": [
+          "Xe cứu hỏa",
+          "Tàu hỏa",
+          "Xe buýt",
+          "Máy bay"
+        ],
+        "answerIndex": 1,
+        "explanation": "火车 (Hỏa xa) = Tàu hỏa, xe lửa."
+      },
+      {
+        "question": "Chọn đại từ nhân xưng số nhiều đúng để chỉ \"hai con mèo nhỏ\":",
+        "options": [
+          "他们",
+          "她们",
+          "它们",
+          "你们"
+        ],
+        "answerIndex": 2,
+        "explanation": "它们 (tāmen - bộ Miên 宀) dùng để chỉ nhiều con vật hoặc đồ vật."
+      },
+      {
+        "question": "Câu nào dùng ĐÚNG cấu trúc tách động từ ly hợp 上课 để nói \"Hôm nay chúng tôi học môn tiếng Trung\"?",
+        "options": [
+          "我们今天上课中文。",
+          "我们今天中文上课。",
+          "我们今天上中文课。",
+          "我们今天上了课中文。"
+        ],
+        "answerIndex": 2,
+        "explanation": "上课 là động từ ly hợp, phần bổ sung ý nghĩa (中文) phải tách ra chèn vào giữa: 上中文课."
+      },
+      {
+        "question": "Trợ từ động thái nào biểu thị \"hành động đã từng làm và kết thúc trong quá khứ\" (VD: Tôi từng đi Bắc Kinh)?",
+        "options": [
+          "着 (zhe)",
+          "过 (guo)",
+          "呢 (ne)",
+          "吧 (ba)"
+        ],
+        "answerIndex": 1,
+        "explanation": "V + 过 (guo) biểu thị trải nghiệm đã từng làm trong quá khứ (我去过北京). Còn V + 着 là trạng thái đang duy trì."
+      },
+      {
+        "question": "Cặp từ đối nghĩa với \"早起 (dậy sớm)\" và \"晚睡 (ngủ muộn)\" trong vở ghi là gì?",
+        "options": [
+          "早起 = dậy sớm, 晚睡 = ngủ muộn",
+          "早起 = ngủ sớm, 晚睡 = dậy muộn",
+          "早起 = đi sớm, 晚睡 = về muộn",
+          "早起 = ăn sớm, 晚睡 = ăn muộn"
+        ],
+        "answerIndex": 0,
+        "explanation": "早 (sớm) + 起 (dậy) = 早起 (dậy sớm); 晚 (muộn) + 睡 (ngủ) = 晚睡 (ngủ muộn)."
+      }
+    ]
   }
 ]
