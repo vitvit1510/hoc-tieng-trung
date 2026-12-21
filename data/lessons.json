@@ -19072,5 +19072,920 @@
         "explanation": "早 (sớm) + 起 (dậy) = 早起 (dậy sớm); 晚 (muộn) + 睡 (ngủ) = 晚睡 (ngủ muộn)."
       }
     ]
+  },
+  {
+    "id": 15,
+    "wordFamilySorted": true,
+    "title": "Bài 15: Hẹn gặp ở sân bay Thủ Đô! (第十五课 首都机场见！)",
+    "subtitle": "Câu phức ngang hàng “……，还/也……” · 多 + V / 多 + Adj · 前几年 / 两年前 · Thời lượng 小时 · 住 / 接 / 送",
+    "theme": "Ẩm thực Trung Quốc, du lịch Bắc Kinh – Tây An & Đón tiễn sân bay",
+    "phonetics": {
+      "initials": [
+        "sh",
+        "d",
+        "j",
+        "ch",
+        "zh",
+        "s",
+        "x",
+        "y"
+      ],
+      "finals": [
+        "ou",
+        "u",
+        "i",
+        "ang",
+        "ie",
+        "ong",
+        "ao",
+        "ian"
+      ],
+      "toneRules": [
+        {
+          "badge": "Trọng tâm 1",
+          "name": "Âm uốn lưỡi (儿化音) trong 好玩儿 & 多吃点儿",
+          "formula": "好玩儿 (hǎowánr) | 多吃点儿 (duō chī diǎnr) | 去哪儿 (qù nǎr)",
+          "rule": "Âm cuối -n trong wán / diǎn khi ghép 儿 sẽ rụng âm mũi -n và uốn đầu lưỡi ngay trong cùng 1 âm tiết, đọc trôi chảy tự nhiên như người Bắc Kinh.",
+          "examples": [
+            {
+              "char": "好玩儿",
+              "written": "hǎo wán er",
+              "spoken": "hǎowánr",
+              "meaning": "vui, thú vị"
+            },
+            {
+              "char": "多吃点儿",
+              "written": "duō chī diǎn er",
+              "spoken": "duō chī diǎnr",
+              "meaning": "ăn nhiều thêm chút"
+            },
+            {
+              "char": "去哪儿",
+              "written": "qù nǎ er",
+              "spoken": "qù nǎr",
+              "meaning": "đi đâu"
+            }
+          ]
+        },
+        {
+          "badge": "Trọng tâm 2",
+          "name": "Biến điệu nửa thanh 3 & hai thanh 3 trong 首都, 小时, 几个小时",
+          "formula": "首都 (shǒudū: nửa thanh 3 + thanh 1) | 小时 (xiǎoshí: nửa thanh 3 + thanh 2) | 几个 (jǐ gè)",
+          "rule": "Khi thanh 3 đứng trước thanh 1, 2, 4 hoặc thanh nhẹ, chỉ đọc nửa đầu đi xuống rồi chuyển ngay sang âm tiết sau. Khi 2 thanh 3 đi liền nhau (早不早 zǎo bu zǎo — 不 đọc thanh nhẹ), chữ 早 đầu giữ nửa thanh 3.",
+          "examples": [
+            {
+              "char": "首都",
+              "written": "shǒu dū",
+              "spoken": "shǒu(½) dū",
+              "meaning": "thủ đô"
+            },
+            {
+              "char": "小时",
+              "written": "xiǎo shí",
+              "spoken": "xiǎo(½) shí",
+              "meaning": "tiếng đồng hồ"
+            },
+            {
+              "char": "早不早",
+              "written": "zǎo bù zǎo",
+              "spoken": "zǎo bu zǎo",
+              "meaning": "có sớm không"
+            }
+          ]
+        }
+      ]
+    },
+    "strokeRules": [
+      {
+        "id": "sr15_1",
+        "rule": "Chữ 爱 (ài - yêu, thích): Trên xuống dưới — Trảo (爫) → Mịch (冖) → Hữu (友)",
+        "char": "爱",
+        "desc": "Viết bộ Trảo 爫 (phẩy nằm → chấm → chấm → phẩy), tiếp đến bộ Mịch 冖, cuối cùng là chữ 友 (bạn bè) ở dưới — tổng 10 nét."
+      },
+      {
+        "id": "sr15_2",
+        "rule": "Chữ 住 (zhù - ở, sống): Trái trước phải sau — Nhân đứng (亻) + Chủ (主)",
+        "char": "住",
+        "desc": "Viết bộ Nhân đứng 亻 (2 nét) bên trái trước, sau đó viết chữ 主 (chấm → ngang → ngang → sổ → ngang dài) bên phải — tổng 7 nét."
+      },
+      {
+        "id": "sr15_3",
+        "rule": "Chữ 送 (sòng - tiễn, tặng): Phần trong (关) trước, bộ Quai xước (辶) sau cùng",
+        "char": "送",
+        "desc": "Viết chữ 关 (6 nét) bên trong trước, cuối cùng mới viết bộ Quai xước 辶 (3 nét) bao bên trái và dưới — tổng 9 nét."
+      },
+      {
+        "id": "sr15_4",
+        "rule": "Chữ 首 (shǒu - thủ, đầu): Trên xuống dưới — chấm phẩy → ngang → Tự (自)",
+        "char": "首",
+        "desc": "Viết chấm trái, phẩy phải, nét ngang dài ở trên rồi viết chữ 自 (phẩy → sổ → ngang gập → ngang → ngang → ngang đóng) ở dưới — tổng 9 nét."
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v15_1",
+        "word": "爱",
+        "pinyin": "ài",
+        "hanviet": "Ái",
+        "pos": "động từ",
+        "meaning": "Yêu, yêu thích (mức độ mạnh hơn 喜欢; có thể đi với người, sự vật hoặc động từ: 爱吃, 爱喝)",
+        "radical": "爫 (Trảo) / 友 (Hữu)",
+        "radicalMeaning": "Vòng tay che chở cho bạn bè/người thương",
+        "strokeCount": 10,
+        "mnemonic": "Trên là bàn tay che chở (爫) và mái nhà (冖), dưới là bạn bè/người thân (友) -> Yêu thương (爱).",
+        "example": "我爱吃中国菜，也喜欢做。",
+        "examplePinyin": "Wǒ ài chī Zhōngguó cài, yě xǐhuan zuò.",
+        "exampleMeaning": "Mình thích ăn món Trung Quốc, cũng thích nấu nữa."
+      },
+      {
+        "id": "v15_2",
+        "word": "哪个",
+        "pinyin": "nǎge",
+        "hanviet": "Na cá",
+        "pos": "đại từ nghi vấn",
+        "meaning": "Cái nào, người nào, món nào (số ít; đối ứng với 这个 cái này / 那个 cái kia)",
+        "radical": "口 (Khẩu)",
+        "radicalMeaning": "Dùng miệng để hỏi lựa chọn",
+        "strokeCount": 12,
+        "mnemonic": "哪 (nǎ - nào, có bộ Khẩu để hỏi) + 个 (lượng từ) -> Cái nào / món nào.",
+        "example": "你们爱吃哪个菜？",
+        "examplePinyin": "Nǐmen ài chī nǎge cài?",
+        "exampleMeaning": "Các bạn thích ăn món nào?"
+      },
+      {
+        "id": "v15_3",
+        "word": "年",
+        "pinyin": "nián",
+        "hanviet": "Niên",
+        "pos": "danh từ / lượng từ",
+        "meaning": "Năm (danh từ kiêm lượng từ, KHÔNG cần thêm 个: 一年, 两年, 几年)",
+        "radical": "干 (Can)",
+        "radicalMeaning": "Chu kỳ mùa màng một năm",
+        "strokeCount": 6,
+        "mnemonic": "Một năm (一年) không dùng 个 ở giữa; 今年 (năm nay), 去年 (năm ngoái), 明年 (năm sau).",
+        "example": "前几年我去了西安，今年我想去北京。",
+        "examplePinyin": "Qián jǐ nián wǒ qù le Xī'ān, jīnnián wǒ xiǎng qù Běijīng.",
+        "exampleMeaning": "Vài năm trước tôi đã đi Tây An, năm nay tôi muốn đi Bắc Kinh."
+      },
+      {
+        "id": "v15_4",
+        "word": "游戏",
+        "pinyin": "yóuxì",
+        "hanviet": "Du hí",
+        "pos": "danh từ",
+        "meaning": "Game, trò chơi (玩游戏 chơi game)",
+        "radical": "氵 (Thủy) / 戈 (Qua)",
+        "radicalMeaning": "Vui chơi, giải trí",
+        "strokeCount": 18,
+        "mnemonic": "Du (游 - dạo chơi) + Hí (戏 - vui đùa, kịch) -> Trò chơi, game (这个游戏很好玩儿).",
+        "example": "这个游戏很好玩儿！",
+        "examplePinyin": "Zhège yóuxì hěn hǎowánr!",
+        "exampleMeaning": "Trò chơi này chơi rất vui!"
+      },
+      {
+        "id": "v15_5",
+        "word": "时间",
+        "pinyin": "shíjiān",
+        "hanviet": "Thời gian",
+        "pos": "danh từ",
+        "meaning": "Thời gian, thì giờ (有时间 có thời gian, 没有时间 không có thời gian)",
+        "radical": "日 (Nhật) / 门 (Môn)",
+        "radicalMeaning": "Khoảng mặt trời đi qua khe cửa",
+        "strokeCount": 14,
+        "mnemonic": "Thời (时 - giờ/mặt trời) + Gian (间 - khoảng trống) -> Thời gian.",
+        "example": "什么时候你有时间，你来我家吃饭吧。",
+        "examplePinyin": "Shénme shíhou nǐ yǒu shíjiān, nǐ lái wǒ jiā chīfàn ba.",
+        "exampleMeaning": "Khi nào bạn có thời gian thì đến nhà tôi ăn cơm nhé."
+      },
+      {
+        "id": "v15_6",
+        "word": "小时",
+        "pinyin": "xiǎoshí",
+        "hanviet": "Tiểu thời",
+        "pos": "danh từ",
+        "meaning": "Tiếng đồng hồ, giờ (chỉ THỜI LƯỢNG; BẮT BUỘC đi với lượng từ 个: 一个小时, 两个小时, 半个小时)",
+        "radical": "小 (Tiểu) / 日 (Nhật)",
+        "radicalMeaning": "Một nửa canh giờ cổ (1 canh = 2 tiếng -> 1 tiểu thời = 1 tiếng)",
+        "strokeCount": 10,
+        "mnemonic": "Tiểu (小) + Thời (时) -> Tiếng đồng hồ. Luôn nhớ thêm 个: 两个小时 (2 tiếng), khác với 两点 (2 giờ).",
+        "example": "你们的飞机到北京要几个小时？— 九个小时。",
+        "examplePinyin": "Nǐmen de fēijī dào Běijīng yào jǐ gè xiǎoshí? — Jiǔ gè xiǎoshí.",
+        "exampleMeaning": "Máy bay của các em đến Bắc Kinh mất mấy tiếng? — Chín tiếng ạ."
+      },
+      {
+        "id": "v15_7",
+        "word": "机场",
+        "pinyin": "jīchǎng",
+        "hanviet": "Cơ trường",
+        "pos": "danh từ",
+        "meaning": "Sân bay, phi trường (首都机场 sân bay Thủ Đô, 去机场 ra sân bay)",
+        "radical": "木 (Mộc) / 土 (Thổ)",
+        "radicalMeaning": "Bãi đất rộng cho máy bay cất hạ cánh",
+        "strokeCount": 12,
+        "mnemonic": "Cơ (机 trong 飞机 máy bay) + Trường (场 - bãi rộng) -> Sân bay.",
+        "example": "我朋友今天回越南，我去机场接朋友。",
+        "examplePinyin": "Wǒ péngyou jīntiān huí Yuènán, wǒ qù jīchǎng jiē péngyou.",
+        "exampleMeaning": "Bạn tôi hôm nay về Việt Nam, tôi ra sân bay đón bạn."
+      },
+      {
+        "id": "v15_8",
+        "word": "接",
+        "pinyin": "jiē",
+        "hanviet": "Tiếp",
+        "pos": "động từ",
+        "meaning": "1. Đón, đón tiếp (接朋友 đón bạn, 接孩子 đón con).\n2. Nghe / nhận (điện thoại: 接电话).",
+        "radical": "扌 (Tài gẩy)",
+        "radicalMeaning": "Đưa tay ra đón lấy, tiếp nhận",
+        "strokeCount": 11,
+        "mnemonic": "Bên trái có bộ Tài gẩy (扌 - bàn tay) đưa ra đón nhận -> Đón tiếp, nghe máy (接电话).",
+        "example": "她可以去机场接你们。/ 你有电话，接吧。",
+        "examplePinyin": "Tā kěyǐ qù jīchǎng jiē nǐmen. / Nǐ yǒu diànhuà, jiē ba.",
+        "exampleMeaning": "Chị ấy có thể ra sân bay đón các em. / Bạn có điện thoại kìa, nghe máy đi."
+      },
+      {
+        "id": "v15_9",
+        "word": "住",
+        "pinyin": "zhù",
+        "hanviet": "Trú",
+        "pos": "động từ",
+        "meaning": "Sống, ở, cư trú (住 + Địa điểm hoặc 住在 + Địa điểm: 住我家, 住在河内)",
+        "radical": "亻 (Nhân đứng)",
+        "radicalMeaning": "Con người làm chủ một ngôi nhà để ở",
+        "strokeCount": 7,
+        "mnemonic": "Bộ Nhân đứng (亻 - người) + chữ Chủ (主 - chủ nhà) -> Cư trú, sinh sống (住在...).",
+        "example": "你住哪儿？— 我住在河内。你们也可以住我家。",
+        "examplePinyin": "Nǐ zhù nǎr? — Wǒ zhù zài Hénèi. Nǐmen yě kěyǐ zhù wǒ jiā.",
+        "exampleMeaning": "Bạn sống ở đâu? — Tôi sống ở Hà Nội. Các em cũng có thể ở nhà thầy."
+      },
+      {
+        "id": "v15_10",
+        "word": "送",
+        "pinyin": "sòng",
+        "hanviet": "Tống",
+        "pos": "động từ",
+        "meaning": "1. Tiễn, đưa ai đi đâu (去机场送朋友 ra sân bay tiễn bạn — đối nghĩa với 接).\n2. Tặng, biếu (送礼物 tặng quà; câu 2 tân ngữ: 送我一本书).",
+        "radical": "辶 (Quai xước)",
+        "radicalMeaning": "Bước đi đưa tiễn hoặc trao tận tay",
+        "strokeCount": 9,
+        "mnemonic": "Bộ Quai xước (辶 - bước đi) đưa tiễn người đi xa hoặc đem quà đến tặng (bổ sung từ vở ghi Buổi 15).",
+        "example": "明天我去机场送他，还送他一本书。",
+        "examplePinyin": "Míngtiān wǒ qù jīchǎng sòng tā, hái sòng tā yì běn shū.",
+        "exampleMeaning": "Ngày mai tôi ra sân bay tiễn anh ấy, còn tặng anh ấy một quyển sách."
+      },
+      {
+        "id": "v15_11",
+        "word": "首都",
+        "pinyin": "shǒudū",
+        "hanviet": "Thủ đô",
+        "pos": "danh từ",
+        "meaning": "Thủ đô (首都机场 sân bay Thủ Đô Bắc Kinh)",
+        "radical": "首 (Thủ) / 阝 (Ấp)",
+        "radicalMeaning": "Đô thị đứng đầu một quốc gia",
+        "strokeCount": 19,
+        "mnemonic": "Thủ (首 - đứng đầu) + Đô (都 - đô thị; chú ý đọc dū khi nghĩa là đô thị, đọc dōu khi nghĩa là \"đều\") -> Thủ đô.",
+        "example": "河内是越南的首都。我们在首都机场见！",
+        "examplePinyin": "Hénèi shì Yuènán de shǒudū. Wǒmen zài Shǒudū Jīchǎng jiàn!",
+        "exampleMeaning": "Hà Nội là thủ đô của Việt Nam. Chúng ta hẹn gặp ở sân bay Thủ Đô!"
+      },
+      {
+        "id": "v15_12",
+        "word": "前几年",
+        "pinyin": "qián jǐ nián",
+        "hanviet": "Tiền kỷ niên",
+        "pos": "cụm danh từ thời gian",
+        "meaning": "Vài năm trước (phân biệt với số năm cụ thể: 两年前 2 năm trước, 三年前 3 năm trước)",
+        "radical": "刂 (Đao) / 干 (Can)",
+        "radicalMeaning": "Khoảng vài năm ở phía trước hiện tại",
+        "strokeCount": 17,
+        "mnemonic": "Tiền (前 - trước) + Kỷ niên (几年 - vài năm) -> Vài năm trước (đứng trước chủ ngữ hoặc sau chủ ngữ làm trạng ngữ thời gian).",
+        "example": "前几年我去了西安，非常好玩儿。",
+        "examplePinyin": "Qián jǐ nián wǒ qù le Xī'ān, fēicháng hǎowánr.",
+        "exampleMeaning": "Vài năm trước tôi đã đi Tây An, cực kỳ vui."
+      },
+      {
+        "id": "v15_13",
+        "word": "后几年",
+        "pinyin": "hòu jǐ nián",
+        "hanviet": "Hậu kỷ niên",
+        "pos": "cụm danh từ thời gian",
+        "meaning": "Vài năm sau (đối nghĩa với 前几年 vài năm trước; số năm cụ thể dùng 两年后 2 năm sau)",
+        "radical": "口 (Khẩu) / 干 (Can)",
+        "radicalMeaning": "Khoảng vài năm ở phía sau",
+        "strokeCount": 14,
+        "mnemonic": "Hậu (后 - sau) + Kỷ niên (几年 - vài năm) -> Vài năm sau (bổ sung từ vở ghi Buổi 15).",
+        "example": "后几年我想去北京工作。",
+        "examplePinyin": "Hòu jǐ nián wǒ xiǎng qù Běijīng gōngzuò.",
+        "exampleMeaning": "Vài năm sau tôi muốn đến Bắc Kinh làm việc."
+      }
+    ],
+    "grammarRules": [
+      {
+        "id": "g15_1",
+        "title": "Câu phức ngang hàng “……，还 / 也……” (并列复句)",
+        "rule": "Câu phức ngang hàng được cấu tạo bởi hai hoặc nhiều mệnh đề có mối quan hệ logic song song, bình đẳng và cấu trúc đối xứng:\n1. [Vế 1，也 + Vế 2]: Nối hai sở thích, đặc điểm hoặc hành động tương đồng (\"... cũng ...\").\n2. [Vế 1，还 + Vế 2]: Bổ sung thêm một thông tin, tính chất hoặc hành động tăng tiến ở vế sau (\"... còn ... nữa\").",
+        "examples": [
+          {
+            "chinese": "我喜欢这个，也喜欢那个。",
+            "pinyin": "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+            "meaning": "Mình thích món này, cũng thích món kia."
+          },
+          {
+            "chinese": "这些菜都好吃，还很好看。",
+            "pinyin": "Zhèxiē cài dōu hǎochī, hái hěn hǎokàn.",
+            "meaning": "Những món này đều ngon, còn rất đẹp mắt nữa."
+          },
+          {
+            "chinese": "我喜欢喝中国茶，还喜欢吃中国菜。",
+            "pinyin": "Wǒ xǐhuan hē Zhōngguó chá, hái xǐhuan chī Zhōngguó cài.",
+            "meaning": "Tôi thích uống trà Trung Quốc, còn thích ăn món Trung Quốc nữa."
+          },
+          {
+            "chinese": "王老师是北京人，李文也是北京人。",
+            "pinyin": "Wáng lǎoshī shì Běijīng rén, Lǐ Wén yě shì Běijīng rén.",
+            "meaning": "Thầy Vương là người Bắc Kinh, Lý Văn cũng là người Bắc Kinh."
+          }
+        ]
+      },
+      {
+        "id": "g15_2",
+        "title": "Hai cách dùng của 多 (duō): “多 + V” (làm nhiều hơn) & “多 + Adj” (khen ngợi cảm thán)",
+        "rule": "1. [多 + Động từ (+ 一点儿 / 点儿)]: Khuyên nhủ, mời mọc ai đó làm việc gì NHIỀU HƠN (trái nghĩa là 少 + V: làm ít đi).\n   - VD: 多吃点儿 (ăn nhiều thêm chút), 多喝热水 (uống nhiều nước nóng), 多休息 (nghỉ ngơi nhiều hơn).\n2. [多 + Tính từ (+ 啊)!]: Câu cảm thán khen ngợi mức độ cao (\"... biết bao! / thật là ...!\").\n   - VD: 多漂亮！(Đẹp biết bao!), 多好吃！(Ngon biết bao!).",
+        "examples": [
+          {
+            "chinese": "大家多吃点儿，多喝点儿茶。",
+            "pinyin": "Dàjiā duō chī diǎnr, duō hē diǎnr chá.",
+            "meaning": "Mọi người ăn nhiều thêm chút, uống nhiều thêm chút trà nhé."
+          },
+          {
+            "chinese": "北京多漂亮啊！",
+            "pinyin": "Běijīng duō piàoliang a!",
+            "meaning": "Bắc Kinh đẹp biết bao!"
+          },
+          {
+            "chinese": "你生病了，多喝点儿热水吧。",
+            "pinyin": "Nǐ shēngbìng le, duō hē diǎnr rèshuǐ ba.",
+            "meaning": "Bạn bị ốm rồi, hãy uống nhiều nước nóng nhé."
+          }
+        ]
+      },
+      {
+        "id": "g15_3",
+        "title": "Biểu đạt mốc năm quá khứ/tương lai: 前几年 / 后几年 vs [Số + 年 + 前/后]",
+        "rule": "1. Cụm ước lượng: 前几年 (vài năm trước), 后几年 (vài năm sau) — là cụm danh từ chỉ thời gian, đặt trước hoặc sau chủ ngữ.\n2. Cụm số năm CỤ THỂ: [Số từ + 年 + 前 / 后] (lưu ý: 2 năm dùng 两 năm, KHÔNG dùng 二):\n   - 两年前 (2 năm trước), 三年后 (3 năm sau), 五年前 (5 năm trước).\n3. Chuỗi năm liên tiếp: 去年 (năm ngoái) → 今年 (năm nay) → 明年 (năm sau).",
+        "examples": [
+          {
+            "chinese": "前几年我去了西安，非常好玩儿。",
+            "pinyin": "Qián jǐ nián wǒ qù le Xī'ān, fēicháng hǎowánr.",
+            "meaning": "Vài năm trước tôi đã đi Tây An, cực kỳ vui."
+          },
+          {
+            "chinese": "两年前我开始学中文。",
+            "pinyin": "Liǎng nián qián wǒ kāishǐ xué Zhōngwén.",
+            "meaning": "Hai năm trước tôi bắt đầu học tiếng Trung."
+          },
+          {
+            "chinese": "去年我去了西安，今年我想去北京。",
+            "pinyin": "Qùnián wǒ qù le Xī'ān, jīnnián wǒ xiǎng qù Běijīng.",
+            "meaning": "Năm ngoái tôi đã đi Tây An, năm nay tôi muốn đi Bắc Kinh."
+          }
+        ]
+      },
+      {
+        "id": "g15_4",
+        "title": "Hỏi thời lượng di chuyển “从 A 到 B 要几个小时？” & Phân biệt 小时 vs 点",
+        "rule": "1. Hỏi thời gian đi từ A đến B: [从 A 到 B 要几个小时？] hoặc [A 到 B 要几个小时？]\n2. Phân biệt thời lượng 小时 và thời điểm 点 (RẤT HAY NHẦM):\n   - Thời lượng (bao nhiêu tiếng): Bắt buộc có lượng từ 个 -> 一个小时 (1 tiếng), 两个小时 (2 tiếng), 半个小时 (nửa tiếng).\n   - Thời điểm (mấy giờ): Không có 个 -> 一点 (1 giờ), 两点 (2 giờ), 八点半 (8 giờ rưỡi).\n3. Kết hợp động từ ly hợp: 睡半个小时觉 (ngủ nửa tiếng).",
+        "examples": [
+          {
+            "chinese": "你们的飞机到北京要几个小时？— 九个小时。",
+            "pinyin": "Nǐmen de fēijī dào Běijīng yào jǐ gè xiǎoshí? — Jiǔ gè xiǎoshí.",
+            "meaning": "Máy bay của các em đến Bắc Kinh mất mấy tiếng? — Chín tiếng ạ."
+          },
+          {
+            "chinese": "从河内到北京坐飞机要几个小时？",
+            "pinyin": "Cóng Hénèi dào Běijīng zuò fēijī yào jǐ gè xiǎoshí?",
+            "meaning": "Đi máy bay từ Hà Nội đến Bắc Kinh mất mấy tiếng?"
+          },
+          {
+            "chinese": "休息一下吧，睡半个小时觉也好。",
+            "pinyin": "Xiūxi yíxià ba, shuì bàn gè xiǎoshí jiào yě hǎo.",
+            "meaning": "Nghỉ ngơi một chút đi, ngủ nửa tiếng cũng tốt."
+          }
+        ]
+      },
+      {
+        "id": "g15_5",
+        "title": "Cách dùng động từ 住 (sống/ở), 接 (đón / nghe máy) & 送 (tiễn / tặng)",
+        "rule": "1. Động từ 住 (zhù): [S + 住(在) + Địa điểm] — sống/ở tại đâu (我住在河内 / 住我家 / 住学校).\n2. Động từ 接 (jiē): 2 nghĩa thông dụng:\n   - Đón ai đó: [去 + Địa điểm + 接 + Ai] (去机场接你们 / 谁来接你？).\n   - Nghe điện thoại: 接电话 (你有电话，接吧).\n3. Động từ 送 (sòng): 2 nghĩa thông dụng:\n   - Tiễn, đưa ai đi đâu (trái nghĩa với 接): 去机场送朋友.\n   - Tặng quà (câu 2 tân ngữ): 送 + Người + Vật (送你一本书).",
+        "examples": [
+          {
+            "chinese": "你住哪儿？— 我住在河内。",
+            "pinyin": "Nǐ zhù nǎr? — Wǒ zhù zài Hénèi.",
+            "meaning": "Bạn sống ở đâu? — Tôi sống ở Hà Nội."
+          },
+          {
+            "chinese": "谁来机场接你？— 我姐姐来接我。",
+            "pinyin": "Shéi lái jīchǎng jiē nǐ? — Wǒ jiějie lái jiē wǒ.",
+            "meaning": "Ai ra sân bay đón bạn? — Chị gái tôi ra đón tôi."
+          },
+          {
+            "chinese": "星期天我去机场送朋友。",
+            "pinyin": "Xīngqītiān wǒ qù jīchǎng sòng péngyou.",
+            "meaning": "Chủ nhật tôi ra sân bay tiễn bạn."
+          }
+        ]
+      }
+    ],
+    "dialogueSections": [
+      {
+        "title": "Bài khóa 1: Các bạn thích ăn món nào? (课文一 你们爱吃哪个菜？)",
+        "lines": [
+          {
+            "speaker": "李文",
+            "role": "李文",
+            "chinese": "你们爱吃哪个菜？",
+            "pinyin": "Nǐmen ài chī nǎge cài?",
+            "meaning": "Các bạn thích ăn món nào?",
+            "vietnamese": "Các bạn thích ăn món nào?"
+          },
+          {
+            "speaker": "白家月",
+            "role": "白家月",
+            "chinese": "我喜欢这个，也喜欢那个。",
+            "pinyin": "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+            "meaning": "Mình thích món này, cũng thích món kia.",
+            "vietnamese": "Mình thích món này, cũng thích món kia."
+          },
+          {
+            "speaker": "陈天中",
+            "role": "陈天中",
+            "chinese": "这些菜都好吃，还很好看。",
+            "pinyin": "Zhèxiē cài dōu hǎochī, hái hěn hǎokàn.",
+            "meaning": "Những món này đều ngon, còn rất đẹp mắt nữa.",
+            "vietnamese": "Những món này đều ngon, còn rất đẹp mắt nữa."
+          },
+          {
+            "speaker": "李文",
+            "role": "李文",
+            "chinese": "我爱吃中国菜，也喜欢做。大家多吃点儿。",
+            "pinyin": "Wǒ ài chī Zhōngguó cài, yě xǐhuan zuò. Dàjiā duō chī diǎnr.",
+            "meaning": "Mình thích ăn món Trung Quốc, cũng thích nấu nữa. Mọi người ăn nhiều thêm một chút nhé.",
+            "vietnamese": "Mình thích ăn món Trung Quốc, cũng thích nấu nữa. Mọi người ăn nhiều thêm một chút nhé."
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 2: Các bạn đều muốn đi đâu? (课文二 你们都想去哪儿？)",
+        "lines": [
+          {
+            "speaker": "李文",
+            "role": "李文",
+            "chinese": "你们都想去哪儿？",
+            "pinyin": "Nǐmen dōu xiǎng qù nǎr?",
+            "meaning": "Các bạn đều muốn đi đâu?",
+            "vietnamese": "Các bạn đều muốn đi đâu?"
+          },
+          {
+            "speaker": "安妮",
+            "role": "安妮",
+            "chinese": "去年我和男朋友去了西安，今年我想去北京。",
+            "pinyin": "Qùnián wǒ hé nánpéngyou qù le Xī'ān, jīnnián wǒ xiǎng qù Běijīng.",
+            "meaning": "Năm ngoái tôi và bạn trai đã đi Tây An, năm nay tôi muốn đi Bắc Kinh.",
+            "vietnamese": "Năm ngoái tôi và bạn trai đã đi Tây An, năm nay tôi muốn đi Bắc Kinh."
+          },
+          {
+            "speaker": "白家月",
+            "role": "白家月",
+            "chinese": "前几年我去了西安，非常好玩儿。今年我也想去北京。",
+            "pinyin": "Qián jǐ nián wǒ qù le Xī'ān, fēicháng hǎowánr. Jīnnián wǒ yě xiǎng qù Běijīng.",
+            "meaning": "Vài năm trước tôi đã đi Tây An, cực kỳ vui. Năm nay tôi cũng muốn đi Bắc Kinh.",
+            "vietnamese": "Vài năm trước tôi đã đi Tây An, cực kỳ vui. Năm nay tôi cũng muốn đi Bắc Kinh."
+          },
+          {
+            "speaker": "李文",
+            "role": "李文",
+            "chinese": "我和王老师都是北京人，北京非常漂亮。",
+            "pinyin": "Wǒ hé Wáng lǎoshī dōu shì Běijīng rén, Běijīng fēicháng piàoliang.",
+            "meaning": "Tôi và thầy Vương đều là người Bắc Kinh, Bắc Kinh cực kỳ đẹp.",
+            "vietnamese": "Tôi và thầy Vương đều là người Bắc Kinh, Bắc Kinh cực kỳ đẹp."
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 3: Hẹn gặp ở sân bay Thủ Đô! (课文三 首都机场见！)",
+        "lines": [
+          {
+            "speaker": "王一飞",
+            "role": "王一飞",
+            "chinese": "你们的飞机到北京要几个小时？",
+            "pinyin": "Nǐmen de fēijī dào Běijīng yào jǐ gè xiǎoshí?",
+            "meaning": "Máy bay của các em đến Bắc Kinh mất mấy tiếng?",
+            "vietnamese": "Máy bay của các em đến Bắc Kinh mất mấy tiếng?"
+          },
+          {
+            "speaker": "白家月",
+            "role": "白家月",
+            "chinese": "九个小时。",
+            "pinyin": "Jiǔ gè xiǎoshí.",
+            "meaning": "Chín tiếng ạ.",
+            "vietnamese": "Chín tiếng ạ."
+          },
+          {
+            "speaker": "王一飞",
+            "role": "王一飞",
+            "chinese": "我家人都在北京，星期天我姐姐也有时间，她可以去机场接你们，你们也可以住我家。",
+            "pinyin": "Wǒ jiārén dōu zài Běijīng, xīngqītiān wǒ jiějie yě yǒu shíjiān, tā kěyǐ qù jīchǎng jiē nǐmen, nǐmen yě kěyǐ zhù wǒ jiā.",
+            "meaning": "Người nhà thầy đều ở Bắc Kinh, Chủ nhật chị gái thầy cũng có thời gian, chị ấy có thể ra sân bay đón các em, các em cũng có thể ở nhà thầy.",
+            "vietnamese": "Người nhà thầy đều ở Bắc Kinh, Chủ nhật chị gái thầy cũng có thời gian, chị ấy có thể ra sân bay đón các em, các em cũng có thể ở nhà thầy."
+          },
+          {
+            "speaker": "安妮",
+            "role": "安妮",
+            "chinese": "我们星期日早上八点到首都机场，早不早？",
+            "pinyin": "Wǒmen xīngqīrì zǎoshang bā diǎn dào Shǒudū Jīchǎng, zǎo bu zǎo?",
+            "meaning": "Chúng em đến sân bay Thủ Đô lúc 8 giờ sáng Chủ nhật, có sớm không ạ?",
+            "vietnamese": "Chúng em đến sân bay Thủ Đô lúc 8 giờ sáng Chủ nhật, có sớm không ạ?"
+          },
+          {
+            "speaker": "王一飞",
+            "role": "王一飞",
+            "chinese": "不早。",
+            "pinyin": "Bù zǎo.",
+            "meaning": "Không sớm đâu.",
+            "vietnamese": "Không sớm đâu."
+          },
+          {
+            "speaker": "白家月",
+            "role": "白家月",
+            "chinese": "谢谢老师！那我们和您姐姐在首都机场见！",
+            "pinyin": "Xièxie lǎoshī! Nà wǒmen hé nín jiějie zài Shǒudū Jīchǎng jiàn!",
+            "meaning": "Cảm ơn thầy ạ! Vậy chúng em hẹn gặp chị gái thầy ở sân bay Thủ Đô ạ!",
+            "vietnamese": "Cảm ơn thầy ạ! Vậy chúng em hẹn gặp chị gái thầy ở sân bay Thủ Đô ạ!"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "李文",
+        "role": "李文",
+        "chinese": "你们爱吃哪个菜？",
+        "pinyin": "Nǐmen ài chī nǎge cài?",
+        "meaning": "Các bạn thích ăn món nào?",
+        "vietnamese": "Các bạn thích ăn món nào?"
+      },
+      {
+        "speaker": "白家月",
+        "role": "白家月",
+        "chinese": "我喜欢这个，也喜欢那个。",
+        "pinyin": "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+        "meaning": "Mình thích món này, cũng thích món kia.",
+        "vietnamese": "Mình thích món này, cũng thích món kia."
+      },
+      {
+        "speaker": "陈天中",
+        "role": "陈天中",
+        "chinese": "这些菜都好吃，还很好看。",
+        "pinyin": "Zhèxiē cài dōu hǎochī, hái hěn hǎokàn.",
+        "meaning": "Những món này đều ngon, còn rất đẹp mắt nữa.",
+        "vietnamese": "Những món này đều ngon, còn rất đẹp mắt nữa."
+      },
+      {
+        "speaker": "李文",
+        "role": "李文",
+        "chinese": "我爱吃中国菜，也喜欢做。大家多吃点儿。",
+        "pinyin": "Wǒ ài chī Zhōngguó cài, yě xǐhuan zuò. Dàjiā duō chī diǎnr.",
+        "meaning": "Mình thích ăn món Trung Quốc, cũng thích nấu nữa. Mọi người ăn nhiều thêm một chút nhé.",
+        "vietnamese": "Mình thích ăn món Trung Quốc, cũng thích nấu nữa. Mọi người ăn nhiều thêm một chút nhé."
+      },
+      {
+        "speaker": "李文",
+        "role": "李文",
+        "chinese": "你们都想去哪儿？",
+        "pinyin": "Nǐmen dōu xiǎng qù nǎr?",
+        "meaning": "Các bạn đều muốn đi đâu?",
+        "vietnamese": "Các bạn đều muốn đi đâu?"
+      },
+      {
+        "speaker": "安妮",
+        "role": "安妮",
+        "chinese": "去年我和男朋友去了西安，今年我想去北京。",
+        "pinyin": "Qùnián wǒ hé nánpéngyou qù le Xī'ān, jīnnián wǒ xiǎng qù Běijīng.",
+        "meaning": "Năm ngoái tôi và bạn trai đã đi Tây An, năm nay tôi muốn đi Bắc Kinh.",
+        "vietnamese": "Năm ngoái tôi và bạn trai đã đi Tây An, năm nay tôi muốn đi Bắc Kinh."
+      },
+      {
+        "speaker": "白家月",
+        "role": "白家月",
+        "chinese": "前几年我去了西安，非常好玩儿。今年我也想去北京。",
+        "pinyin": "Qián jǐ nián wǒ qù le Xī'ān, fēicháng hǎowánr. Jīnnián wǒ yě xiǎng qù Běijīng.",
+        "meaning": "Vài năm trước tôi đã đi Tây An, cực kỳ vui. Năm nay tôi cũng muốn đi Bắc Kinh.",
+        "vietnamese": "Vài năm trước tôi đã đi Tây An, cực kỳ vui. Năm nay tôi cũng muốn đi Bắc Kinh."
+      },
+      {
+        "speaker": "李文",
+        "role": "李文",
+        "chinese": "我和王老师都是北京人，北京非常漂亮。",
+        "pinyin": "Wǒ hé Wáng lǎoshī dōu shì Běijīng rén, Běijīng fēicháng piàoliang.",
+        "meaning": "Tôi và thầy Vương đều là người Bắc Kinh, Bắc Kinh cực kỳ đẹp.",
+        "vietnamese": "Tôi và thầy Vương đều là người Bắc Kinh, Bắc Kinh cực kỳ đẹp."
+      },
+      {
+        "speaker": "王一飞",
+        "role": "王一飞",
+        "chinese": "你们的飞机到北京要几个小时？",
+        "pinyin": "Nǐmen de fēijī dào Běijīng yào jǐ gè xiǎoshí?",
+        "meaning": "Máy bay của các em đến Bắc Kinh mất mấy tiếng?",
+        "vietnamese": "Máy bay của các em đến Bắc Kinh mất mấy tiếng?"
+      },
+      {
+        "speaker": "白家月",
+        "role": "白家月",
+        "chinese": "九个小时。",
+        "pinyin": "Jiǔ gè xiǎoshí.",
+        "meaning": "Chín tiếng ạ.",
+        "vietnamese": "Chín tiếng ạ."
+      },
+      {
+        "speaker": "王一飞",
+        "role": "王一飞",
+        "chinese": "我家人都在北京，星期天我姐姐也有时间，她可以去机场接你们，你们也可以住我家。",
+        "pinyin": "Wǒ jiārén dōu zài Běijīng, xīngqītiān wǒ jiějie yě yǒu shíjiān, tā kěyǐ qù jīchǎng jiē nǐmen, nǐmen yě kěyǐ zhù wǒ jiā.",
+        "meaning": "Người nhà thầy đều ở Bắc Kinh, Chủ nhật chị gái thầy cũng có thời gian, chị ấy có thể ra sân bay đón các em, các em cũng có thể ở nhà thầy.",
+        "vietnamese": "Người nhà thầy đều ở Bắc Kinh, Chủ nhật chị gái thầy cũng có thời gian, chị ấy có thể ra sân bay đón các em, các em cũng có thể ở nhà thầy."
+      },
+      {
+        "speaker": "安妮",
+        "role": "安妮",
+        "chinese": "我们星期日早上八点到首都机场，早不早？",
+        "pinyin": "Wǒmen xīngqīrì zǎoshang bā diǎn dào Shǒudū Jīchǎng, zǎo bu zǎo?",
+        "meaning": "Chúng em đến sân bay Thủ Đô lúc 8 giờ sáng Chủ nhật, có sớm không ạ?",
+        "vietnamese": "Chúng em đến sân bay Thủ Đô lúc 8 giờ sáng Chủ nhật, có sớm không ạ?"
+      },
+      {
+        "speaker": "王一飞",
+        "role": "王一飞",
+        "chinese": "不早。",
+        "pinyin": "Bù zǎo.",
+        "meaning": "Không sớm đâu.",
+        "vietnamese": "Không sớm đâu."
+      },
+      {
+        "speaker": "白家月",
+        "role": "白家月",
+        "chinese": "谢谢老师！那我们和您姐姐在首都机场见！",
+        "pinyin": "Xièxie lǎoshī! Nà wǒmen hé nín jiějie zài Shǒudū Jīchǎng jiàn!",
+        "meaning": "Cảm ơn thầy ạ! Vậy chúng em hẹn gặp chị gái thầy ở sân bay Thủ Đô ạ!",
+        "vietnamese": "Cảm ơn thầy ạ! Vậy chúng em hẹn gặp chị gái thầy ở sân bay Thủ Đô ạ!"
+      }
+    ],
+    "sentenceBank": [
+      {
+        "id": "sb15_1",
+        "hanzi": "你们爱吃哪个菜？",
+        "chinese": "你们爱吃哪个菜？",
+        "pinyin": "Nǐmen ài chī nǎge cài?",
+        "vietnamese": "Các bạn thích ăn món nào?",
+        "meaning": "Các bạn thích ăn món nào?",
+        "hint": "爱 + V / 哪个"
+      },
+      {
+        "id": "sb15_2",
+        "hanzi": "我喜欢这个，也喜欢那个。",
+        "chinese": "我喜欢这个，也喜欢那个。",
+        "pinyin": "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+        "vietnamese": "Mình thích món này, cũng thích món kia.",
+        "meaning": "Mình thích món này, cũng thích món kia.",
+        "hint": "Câu phức ngang hàng ...，也..."
+      },
+      {
+        "id": "sb15_3",
+        "hanzi": "这些菜都好吃，还很好看。",
+        "chinese": "这些菜都好吃，还很好看。",
+        "pinyin": "Zhèxiē cài dōu hǎochī, hái hěn hǎokàn.",
+        "vietnamese": "Những món này đều ngon, còn rất đẹp mắt nữa.",
+        "meaning": "Những món này đều ngon, còn rất đẹp mắt nữa.",
+        "hint": "Câu phức ngang hàng ...，还..."
+      },
+      {
+        "id": "sb15_4",
+        "hanzi": "我爱吃中国菜，也喜欢做。大家多吃点儿。",
+        "chinese": "我爱吃中国菜，也喜欢做。大家多吃点儿。",
+        "pinyin": "Wǒ ài chī Zhōngguó cài, yě xǐhuan zuò. Dàjiā duō chī diǎnr.",
+        "vietnamese": "Mình thích ăn món Trung Quốc, cũng thích nấu nữa. Mọi người ăn nhiều thêm chút nhé.",
+        "meaning": "Mình thích ăn món Trung Quốc, cũng thích nấu nữa. Mọi người ăn nhiều thêm chút nhé.",
+        "hint": "多 + V + 点儿"
+      },
+      {
+        "id": "sb15_5",
+        "hanzi": "去年我和男朋友去了西安，今年我想去北京。",
+        "chinese": "去年我和男朋友去了西安，今年我想去北京。",
+        "pinyin": "Qùnián wǒ hé nánpéngyou qù le Xī'ān, jīnnián wǒ xiǎng qù Běijīng.",
+        "vietnamese": "Năm ngoái tôi và bạn trai đã đi Tây An, năm nay tôi muốn đi Bắc Kinh.",
+        "meaning": "Năm ngoái tôi và bạn trai đã đi Tây An, năm nay tôi muốn đi Bắc Kinh.",
+        "hint": "去年... 今年..."
+      },
+      {
+        "id": "sb15_6",
+        "hanzi": "前几年我去了西安，非常好玩儿。",
+        "chinese": "前几年我去了西安，非常好玩儿。",
+        "pinyin": "Qián jǐ nián wǒ qù le Xī'ān, fēicháng hǎowánr.",
+        "vietnamese": "Vài năm trước tôi đã đi Tây An, cực kỳ vui.",
+        "meaning": "Vài năm trước tôi đã đi Tây An, cực kỳ vui.",
+        "hint": "前几年"
+      },
+      {
+        "id": "sb15_7",
+        "hanzi": "你们的飞机到北京要几个小时？— 九个小时。",
+        "chinese": "你们的飞机到北京要几个小时？— 九个小时。",
+        "pinyin": "Nǐmen de fēijī dào Běijīng yào jǐ gè xiǎoshí? — Jiǔ gè xiǎoshí.",
+        "vietnamese": "Máy bay của các em đến Bắc Kinh mất mấy tiếng? — Chín tiếng ạ.",
+        "meaning": "Máy bay của các em đến Bắc Kinh mất mấy tiếng? — Chín tiếng ạ.",
+        "hint": "要几个小时"
+      },
+      {
+        "id": "sb15_8",
+        "hanzi": "她可以去机场接你们，你们也可以住我家。",
+        "chinese": "她可以去机场接你们，你们也可以住我家。",
+        "pinyin": "Tā kěyǐ qù jīchǎng jiē nǐmen, nǐmen yě kěyǐ zhù wǒ jiā.",
+        "vietnamese": "Chị ấy có thể ra sân bay đón các em, các em cũng có thể ở nhà thầy.",
+        "meaning": "Chị ấy có thể ra sân bay đón các em, các em cũng có thể ở nhà thầy.",
+        "hint": "去机场接 / 住我家"
+      },
+      {
+        "id": "sb15_9",
+        "hanzi": "我们星期日早上八点到首都机场，早不早？",
+        "chinese": "我们星期日早上八点到首都机场，早不早？",
+        "pinyin": "Wǒmen xīngqīrì zǎoshang bā diǎn dào Shǒudū Jīchǎng, zǎo bu zǎo?",
+        "vietnamese": "Chúng em đến sân bay Thủ Đô lúc 8 giờ sáng Chủ nhật, có sớm không ạ?",
+        "meaning": "Chúng em đến sân bay Thủ Đô lúc 8 giờ sáng Chủ nhật, có sớm không ạ?",
+        "hint": "首都机场 / 早不早"
+      },
+      {
+        "id": "sb15_10",
+        "hanzi": "谢谢老师！那我们和您姐姐在首都机场见！",
+        "chinese": "谢谢老师！那我们和您姐姐在首都机场见！",
+        "pinyin": "Xièxie lǎoshī! Nà wǒmen hé nín jiějie zài Shǒudū Jīchǎng jiàn!",
+        "vietnamese": "Cảm ơn thầy ạ! Vậy chúng em hẹn gặp chị gái thầy ở sân bay Thủ Đô ạ!",
+        "meaning": "Cảm ơn thầy ạ! Vậy chúng em hẹn gặp chị gái thầy ở sân bay Thủ Đô ạ!",
+        "hint": "在...见"
+      },
+      {
+        "id": "sb15_11",
+        "hanzi": "什么时候你有时间，你来我家吃饭吧。",
+        "chinese": "什么时候你有时间，你来我家吃饭吧。",
+        "pinyin": "Shénme shíhou nǐ yǒu shíjiān, nǐ lái wǒ jiā chīfàn ba.",
+        "vietnamese": "Khi nào bạn có thời gian thì đến nhà tôi ăn cơm nhé.",
+        "meaning": "Khi nào bạn có thời gian thì đến nhà tôi ăn cơm nhé.",
+        "hint": "有时间"
+      },
+      {
+        "id": "sb15_12",
+        "hanzi": "这个游戏很好玩儿！",
+        "chinese": "这个游戏很好玩儿！",
+        "pinyin": "Zhège yóuxì hěn hǎowánr!",
+        "vietnamese": "Trò chơi này chơi rất vui!",
+        "meaning": "Trò chơi này chơi rất vui!",
+        "hint": "游戏"
+      },
+      {
+        "id": "sb15_13",
+        "hanzi": "河内是越南的首都，我住在河内。",
+        "chinese": "河内是越南的首都，我住在河内。",
+        "pinyin": "Hénèi shì Yuènán de shǒudū, wǒ zhù zài Hénèi.",
+        "vietnamese": "Hà Nội là thủ đô của Việt Nam, tôi sống ở Hà Nội.",
+        "meaning": "Hà Nội là thủ đô của Việt Nam, tôi sống ở Hà Nội.",
+        "hint": "首都 / 住在"
+      },
+      {
+        "id": "sb15_14",
+        "hanzi": "你有电话，接吧。",
+        "chinese": "你有电话，接吧。",
+        "pinyin": "Nǐ yǒu diànhuà, jiē ba.",
+        "vietnamese": "Bạn có điện thoại kìa, nghe máy đi.",
+        "meaning": "Bạn có điện thoại kìa, nghe máy đi.",
+        "hint": "接 (nghe điện thoại)"
+      },
+      {
+        "id": "sb15_15",
+        "hanzi": "明天我去机场送朋友。",
+        "chinese": "明天我去机场送朋友。",
+        "pinyin": "Míngtiān wǒ qù jīchǎng sòng péngyou.",
+        "vietnamese": "Ngày mai tôi ra sân bay tiễn bạn.",
+        "meaning": "Ngày mai tôi ra sân bay tiễn bạn.",
+        "hint": "送 (tiễn)"
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Điền từ thích hợp tạo câu phức ngang hàng: \"这些菜都好吃，___很好看。\" (Những món này đều ngon, còn rất đẹp mắt nữa)",
+        "options": [
+          "不",
+          "还",
+          "很",
+          "吗"
+        ],
+        "answerIndex": 1,
+        "explanation": "Câu phức ngang hàng “……，还/也……” dùng 还 để bổ sung thêm một đặc điểm tăng tiến ở vế sau."
+      },
+      {
+        "question": "Cách nói \"hai tiếng đồng hồ\" (thời lượng) ĐÚNG trong tiếng Trung là gì?",
+        "options": [
+          "二小时",
+          "两小时",
+          "两个小时",
+          "两点小时"
+        ],
+        "answerIndex": 2,
+        "explanation": "小时 là danh từ chỉ thời lượng, bắt buộc phải đi kèm lượng từ 个: 两个小时 (2 tiếng đồng hồ)."
+      },
+      {
+        "question": "Cụm \"大家多吃点儿！\" có ý nghĩa gì?",
+        "options": [
+          "Mọi người ăn ít thôi!",
+          "Mọi người ăn nhiều thêm một chút nhé!",
+          "Mọi người đã ăn nhiều rồi!",
+          "Mọi người ăn có ngon không?"
+        ],
+        "answerIndex": 1,
+        "explanation": "Cấu trúc [多 + V (+ 点儿)] dùng để mời mọc hoặc khuyên làm việc gì nhiều hơn."
+      },
+      {
+        "question": "Để nói \"hai năm trước\" trong tiếng Trung, ta nói thế nào?",
+        "options": [
+          "前两年",
+          "两年前",
+          "二年前",
+          "前二年"
+        ],
+        "answerIndex": 1,
+        "explanation": "Ước lượng dùng 前几年 (vài năm trước), nhưng khi có số năm cụ thể phải nói [Số + 年 + 前]: 两年前 (2 năm trước)."
+      },
+      {
+        "question": "Từ \"接 (jiē)\" trong câu \"我去机场接朋友\" và \"你有电话，接吧\" lần lượt có nghĩa là gì?",
+        "options": [
+          "Tiễn / Gọi điện",
+          "Đón / Nghe điện thoại",
+          "Gửi / Nhắn tin",
+          "Ở / Gọi điện"
+        ],
+        "answerIndex": 1,
+        "explanation": "接 vừa có nghĩa là đón ai đó (去机场接朋友), vừa có nghĩa là nghe/nhận điện thoại (接电话)."
+      },
+      {
+        "question": "Từ đối nghĩa với \"接朋友 (đón bạn)\" khi đưa bạn ra sân bay là gì?",
+        "options": [
+          "住朋友",
+          "送朋友",
+          "爱朋友",
+          "找朋友"
+        ],
+        "answerIndex": 1,
+        "explanation": "送 (sòng) có nghĩa là tiễn, đưa ai đi đâu (去机场送朋友), đồng thời còn có nghĩa là tặng quà."
+      },
+      {
+        "question": "Chữ \"都\" trong \"首都 (thủ đô)\" đọc là gì?",
+        "options": [
+          "dōu",
+          "dū",
+          "dǔ",
+          "dòu"
+        ],
+        "answerIndex": 1,
+        "explanation": "都 đọc là dū khi mang nghĩa \"đô thị\" (首都 shǒudū - thủ đô); đọc là dōu khi là phó từ nghĩa \"đều\"."
+      },
+      {
+        "question": "Câu \"我住在河内\" có nghĩa là gì?",
+        "options": [
+          "Tôi làm việc ở Hà Nội",
+          "Tôi sinh ra ở Hà Nội",
+          "Tôi sống ở Hà Nội",
+          "Tôi đi du lịch Hà Nội"
+        ],
+        "answerIndex": 2,
+        "explanation": "住在 + Địa điểm = sống ở / cư trú tại đâu (河内 Hénèi = Hà Nội)."
+      },
+      {
+        "question": "Cụm \"这个游戏很好玩儿！\" có nghĩa là gì?",
+        "options": [
+          "Bộ phim này rất hay!",
+          "Trò chơi này chơi rất vui!",
+          "Quán ăn này rất ngon!",
+          "Cuốn sách này rất thú vị!"
+        ],
+        "answerIndex": 1,
+        "explanation": "游戏 (yóuxì) = trò chơi, game; 好玩儿 (hǎowánr) = chơi vui, thú vị."
+      },
+      {
+        "question": "Hỏi \"Từ Hà Nội đến Bắc Kinh đi máy bay mất mấy tiếng?\" nói thế nào cho chuẩn?",
+        "options": [
+          "从河内到北京坐飞机要几点？",
+          "从河内到北京坐飞机要几个小时？",
+          "河内和北京坐飞机多少钱？",
+          "从河内到北京坐飞机什么时候？"
+        ],
+        "answerIndex": 1,
+        "explanation": "Hỏi thời lượng di chuyển dùng mẫu [从 A 到 B (Phương tiện) 要几个小时？]."
+      }
+    ]
   }
 ]
