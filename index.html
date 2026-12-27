@@ -7,11 +7,11 @@
   <meta name="theme-color" content="#c0392b">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Tiếng Trung 55">
+  <meta name="apple-mobile-web-app-title" content="Tiếng Trung HSK">
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/svg+xml" href="icon.svg">
   <link rel="apple-touch-icon" href="icon.svg">
-  <title>Tiếng Trung 55 Buổi - Hệ thống Học tập & Luyện viết Tương tác</title>
+  <title>Tiếng Trung HSK 1–3 (40 Bài) - Hệ thống Học tập & Luyện viết Tương tác</title>
 
   <!-- Google Fonts: Be Vietnam Pro (Full Vietnamese Subset) & Noto Serif SC -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -348,7 +348,7 @@ body {
           </div>
           <div>
             <h1 class="font-bold text-base sm:text-xl text-slate-900 leading-tight flex items-center gap-2">
-              Tiếng Trung 55 Buổi
+              Tiếng Trung HSK 1–3
               <span class="text-xs bg-red-100 text-chineseRed font-semibold px-2 py-0.5 rounded-full border border-red-200 hidden sm:inline">HSK 1-6</span>
             </h1>
             <p class="text-xs text-slate-500 hidden md:block">Từ vựng, Pinyin, 50 Bộ thủ, Luyện viết cảm ứng & Kiểm tra toàn diện</p>
@@ -362,7 +362,7 @@ body {
           </button>
 
           <!-- Daily Study Streak Badge (Click to open Tab 9 Progress) -->
-          <button id="btnHeaderStreak" type="button" title="Chuỗi ngày học liên tiếp & Tiến độ 55 buổi" class="px-2.5 py-1.5 rounded-lg bg-orange-50 hover:bg-orange-100 text-orange-700 border border-orange-200 transition flex items-center gap-1.5 text-xs font-extrabold shadow-sm">
+          <button id="btnHeaderStreak" type="button" title="Chuỗi ngày học liên tiếp & Tiến độ 40 bài (H1 • H2 • H3)" class="px-2.5 py-1.5 rounded-lg bg-orange-50 hover:bg-orange-100 text-orange-700 border border-orange-200 transition flex items-center gap-1.5 text-xs font-extrabold shadow-sm">
             <i class="fa-solid fa-fire text-orange-500 text-sm"></i>
             <span id="headerStreakCount">1</span>
             <span class="hidden md:inline">ngày</span>
@@ -370,7 +370,7 @@ body {
 
           <!-- Lesson Selector + Rules Handbook Quick Access -->
           <div class="flex items-center bg-slate-100 rounded-lg p-1 border border-slate-200 gap-1">
-            <span class="text-xs font-medium text-slate-600 px-2 hidden sm:inline"><i class="fa-solid fa-book-open mr-1 text-chineseRed"></i>Chọn buổi:</span>
+            <span class="text-xs font-medium text-slate-600 px-2 hidden sm:inline"><i class="fa-solid fa-book-open mr-1 text-chineseRed"></i>Chọn bài:</span>
             <select id="lessonSelect" class="bg-white text-xs sm:text-sm font-semibold text-slate-800 rounded-md py-1.5 px-2.5 border border-slate-200 focus:outline-none focus:ring-2 focus:ring-chineseRed shadow-sm cursor-pointer">
               <!-- Populated dynamically via JS (includes all lessons + Sổ tay Quy tắc Tổng hợp) -->
             </select>
@@ -382,7 +382,7 @@ body {
               <i class="fa-solid fa-book-bookmark"></i>
               <span class="hidden xl:inline">Sổ tay Quy tắc</span>
             </button>
-            <button id="btnManualSyncCloud" type="button" title="Kiểm tra & cập nhật buổi học mới nhất" class="px-2 py-1.5 rounded-md bg-white hover:bg-emerald-50 text-emerald-700 border border-slate-200 shadow-sm text-xs font-bold transition flex items-center justify-center">
+            <button id="btnManualSyncCloud" type="button" title="Kiểm tra & cập nhật bài học mới nhất" class="px-2 py-1.5 rounded-md bg-white hover:bg-emerald-50 text-emerald-700 border border-slate-200 shadow-sm text-xs font-bold transition flex items-center justify-center">
               <i class="fa-solid fa-arrows-rotate"></i>
             </button>
           </div>
@@ -392,7 +392,7 @@ body {
             <span class="hidden sm:inline">Điện thoại</span>
           </button>
 
-          <button id="btnOpenLessonManager" class="p-2 text-slate-600 hover:text-chineseRed hover:bg-red-50 rounded-lg border border-slate-200 transition" title="Quản lý và thêm bài học mới (55 buổi)">
+          <button id="btnOpenLessonManager" class="p-2 text-slate-600 hover:text-chineseRed hover:bg-red-50 rounded-lg border border-slate-200 transition" title="Quản lý và thêm bài học mới (40 bài H1–H3)">
             <i class="fa-solid fa-folder-plus text-base"></i>
           </button>
         </div>
@@ -435,7 +435,7 @@ body {
     <div id="lessonBanner" class="bg-gradient-to-r from-red-800 to-red-600 rounded-2xl p-5 sm:p-6 text-white mb-6 shadow-lg shadow-red-900/10 flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
       <div>
         <div class="flex items-center gap-2 mb-1">
-          <span id="bannerLessonBadge" class="bg-yellow-400 text-red-900 text-xs font-black uppercase px-2.5 py-0.5 rounded-full">Buổi 1</span>
+          <span id="bannerLessonBadge" class="bg-yellow-400 text-red-900 text-xs font-black uppercase px-2.5 py-0.5 rounded-full">H1 - Bài 1</span>
           <span id="bannerTheme" class="text-xs text-red-100 font-medium">Giao tiếp chào hỏi & Giới thiệu bản thân</span>
         </div>
         <h2 id="bannerTitle" class="text-2xl sm:text-3xl font-extrabold tracking-tight">Bài 1: Xin chào! (第一课 你好！)</h2>
@@ -478,8 +478,8 @@ body {
         </div>
         <div class="flex items-center gap-2.5 w-full lg:w-auto justify-between lg:justify-end flex-wrap">
           <select id="starredScopeSelect" class="hidden text-xs font-bold bg-amber-50 text-amber-900 px-2.5 py-1.5 rounded-lg border border-amber-200 focus:outline-none cursor-pointer">
-            <option value="all">Sổ tay: Tất cả các buổi</option>
-            <option value="current">Sổ tay: Chỉ buổi này</option>
+            <option value="all">Sổ tay: Tất cả các bài</option>
+            <option value="current">Sổ tay: Chỉ bài này</option>
           </select>
           <div class="flex items-center text-xs text-slate-600 gap-1.5 bg-slate-50 px-3 py-1.5 rounded-lg border border-slate-200">
             <i class="fa-solid fa-gauge-high text-chineseGold"></i> Tốc độ đọc:
@@ -507,8 +507,8 @@ body {
             </div>
             <div class="flex flex-wrap items-center gap-2">
               <select id="srsDeckScopeSelect" class="text-xs font-bold bg-slate-100 text-slate-800 px-3 py-2 rounded-xl border border-slate-200">
-                <option value="due_and_starred">Từ đến hạn &amp; Từ khó ⭐ (Tất cả buổi)</option>
-                <option value="current_lesson">Ôn nhanh toàn bộ Buổi hiện tại</option>
+                <option value="due_and_starred">Từ đến hạn &amp; Từ khó ⭐ (Tất cả các bài)</option>
+                <option value="current_lesson">Ôn nhanh toàn bộ Bài hiện tại</option>
               </select>
               <select id="srsPromptModeSelect" class="text-xs font-bold bg-indigo-50 text-indigo-900 px-3 py-2 rounded-xl border border-indigo-200">
                 <option value="hanzi_front">Mặt trước: Hiện Chữ Hán</option>
@@ -1004,7 +1004,7 @@ body {
           <div>
             <div class="flex items-center gap-2">
               <span class="px-2.5 py-0.5 rounded-full bg-red-100 text-chineseRed text-[11px] font-extrabold uppercase">Phương pháp Học Thuộc Chuyên Sâu</span>
-              <span id="dlgMasteryLessonTitle" class="text-xs font-bold text-slate-500">Buổi 2</span>
+              <span id="dlgMasteryLessonTitle" class="text-xs font-bold text-slate-500">H1 - Bài 2</span>
             </div>
             <h3 class="font-black text-slate-900 text-xl mt-1 flex items-center gap-2">
               <i class="fa-solid fa-graduation-cap text-chineseRed"></i>
@@ -1117,8 +1117,8 @@ body {
         </div>
         <div class="flex flex-wrap items-center gap-2 w-full sm:w-auto">
           <select id="gameBankScopeSelect" class="flex-1 sm:flex-none text-xs font-bold bg-white text-slate-800 px-3 py-2 rounded-xl border border-amber-300 shadow-2xs focus:outline-none focus:border-chineseRed cursor-pointer">
-            <option value="all">🌐 Tổng hợp TẤT CẢ các buổi đã học (Không lặp)</option>
-            <option value="current">📘 Chỉ phạm vi Buổi hiện tại</option>
+            <option value="all">🌐 Tổng hợp TẤT CẢ các bài đã học (Không lặp)</option>
+            <option value="current">📘 Chỉ phạm vi Bài hiện tại</option>
           </select>
           <button id="btnResetGamePools" type="button" class="px-3 py-2 rounded-xl bg-white hover:bg-amber-50 text-amber-900 border border-amber-300 text-xs font-bold transition flex items-center gap-1.5 shadow-2xs" title="Xáo trộn lại toàn bộ ngân hàng câu hỏi">
             <i class="fa-solid fa-shuffle text-chineseRed"></i> Xáo lại ngân hàng
@@ -1448,7 +1448,7 @@ body {
           <div>
             <div class="flex items-center gap-2">
               <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold uppercase">Bài kiểm tra tổng hợp &amp; Kiểm tra viết</span>
-              <span id="examLessonBadge" class="text-xs font-bold text-chineseRed">Buổi 1</span>
+              <span id="examLessonBadge" class="text-xs font-bold text-chineseRed">H1 - Bài 1</span>
             </div>
             <h3 class="font-black text-slate-900 text-xl sm:text-2xl mt-1">Kiểm Tra Toàn Diện &amp; Kiểm Tra Viết Chữ Hán + Pinyin</h3>
             <p class="text-xs text-slate-500 mt-0.5">Gồm Trắc nghiệm + <strong>Phần Kiểm Tra Viết Chữ Hán &amp; Viết Pinyin từ Nghĩa Tiếng Việt (Không gợi ý Pinyin/Bộ thủ)</strong></p>
@@ -1460,8 +1460,8 @@ body {
               <option value="writing_custom">Chỉ Kiểm tra Viết Chữ Hán &amp; Pinyin (Tự chọn chữ theo ý muốn)</option>
             </select>
             <select id="examScopeSelect" class="text-xs font-bold bg-slate-100 text-slate-800 px-3 py-2 rounded-xl border border-slate-200 cursor-pointer">
-              <option value="current">Kiểm tra Buổi hiện tại</option>
-              <option value="all">Tổng hợp tất cả các buổi đã học</option>
+              <option value="current">Kiểm tra Bài hiện tại</option>
+              <option value="all">Tổng hợp tất cả các bài đã học</option>
             </select>
             <button id="btnQuickSelectCustomWords" type="button" class="px-3.5 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs font-extrabold transition flex items-center gap-1.5" title="Tự chọn các chữ Hán cụ thể mà bạn muốn kiểm tra viết">
               <i class="fa-solid fa-list-check text-chineseRed"></i> <span>Chọn chữ kiểm tra</span>
@@ -1696,7 +1696,7 @@ body {
       </div>
     </section>
 
-    <!-- ==================== TAB 9: TIẾN ĐỘ 55 BUỔI, CHUỖI NGÀY HỌC (STREAK) & LỊCH SỬ ĐIỂM ==================== -->
+    <!-- ==================== TAB 9: TIẾN ĐỘ 40 BÀI (H1 • H2 • H3), CHUỖI NGÀY HỌC (STREAK) & LỊCH SỬ ĐIỂM ==================== -->
     <section id="tab-progress" class="tab-pane hidden space-y-6">
       <!-- Row 1: 4 Overview KPI Cards -->
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -1770,12 +1770,12 @@ body {
           <div>
             <h3 class="font-black text-slate-900 text-lg sm:text-xl flex items-center gap-2">
               <i class="fa-solid fa-map-location-dot text-chineseRed"></i>
-              Bản Đồ Lộ Trình 55 Buổi Học Tiếng Trung
+              Lộ Trình 40 Bài Học HSK (H1: 15 bài • H2: 10 bài • H3: 15 bài)
             </h3>
-            <p class="text-xs text-slate-500">Bấm vào từng buổi đã mở để chuyển thẳng đến học hoặc xem mức độ hoàn thành (Từ vựng • Phát âm • Điểm kiểm tra)</p>
+            <p class="text-xs text-slate-500">Bấm vào từng bài đã mở để chuyển thẳng đến học hoặc xem mức độ hoàn thành (Từ vựng • Phát âm • Điểm kiểm tra)</p>
           </div>
           <span id="roadmapUnlockedBadge" class="px-3 py-1.5 rounded-xl bg-red-50 text-chineseRed text-xs font-extrabold border border-red-200">
-            Đã nạp: 3 / 55 buổi
+            Đã nạp: 16 / 40 bài
           </span>
         </div>
 
@@ -1790,7 +1790,7 @@ body {
           <div>
             <h3 class="font-black text-slate-900 text-lg flex items-center gap-2">
               <i class="fa-solid fa-clock-rotate-left text-chineseGold"></i>
-              Lịch Sử Điểm Kiểm Tra Các Buổi
+              Lịch Sử Điểm Kiểm Tra Các Bài
             </h3>
             <p class="text-xs text-slate-500">Tự động lưu kết quả mỗi lần bạn nộp bài ở mục Kiểm tra cả bài</p>
           </div>
@@ -1804,7 +1804,7 @@ body {
             <thead>
               <tr class="bg-slate-50 text-slate-600 text-xs uppercase border-b border-chineseBorder font-bold">
                 <th class="p-3">Thời gian</th>
-                <th class="p-3">Buổi học</th>
+                <th class="p-3">Bài học</th>
                 <th class="p-3">Hình thức đề</th>
                 <th class="p-3 text-center">Điểm số</th>
                 <th class="p-3 text-center">Số câu đúng</th>
@@ -1828,14 +1828,14 @@ body {
             <div class="flex flex-wrap items-center gap-2">
               <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 text-xs font-extrabold uppercase">Sổ tay Quy tắc Toàn diện</span>
               <span id="handbookAutoSyncBadge" class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 text-xs font-bold">
-                Tự động cập nhật: Buổi 1 → Buổi 3
+                Tự động cập nhật: H1 - Bài 1 → H2 - Bài 1
               </span>
             </div>
             <h3 class="font-black text-slate-900 text-xl sm:text-2xl mt-1">
               Sổ Tay Tổng Hợp Quy Tắc: Phát Âm • Bút Thuận Chữ Hán • Ngữ Pháp &amp; Chiết Tự
             </h3>
             <p class="text-xs text-slate-500 mt-0.5">
-              Tổng hợp toàn bộ quy tắc của tất cả các buổi học — tự động cập nhật khi có buổi mới và hỗ trợ xuất / in file PDF khổ A4 sắc nét để đóng quyển học.
+              Tổng hợp toàn bộ quy tắc của tất cả các bài học — tự động cập nhật khi có bài mới và hỗ trợ xuất / in file PDF khổ A4 sắc nét để đóng quyển học.
             </p>
           </div>
           <div class="flex flex-wrap items-center gap-2.5 shrink-0">
@@ -1855,7 +1855,7 @@ body {
           <div class="flex flex-wrap items-center gap-2">
             <label class="text-xs font-bold text-slate-600">Phạm vi bài:</label>
             <select id="handbookLessonScopeSelect" class="text-xs font-bold bg-slate-100 text-slate-800 px-3 py-2 rounded-xl border border-slate-200 cursor-pointer">
-              <option value="all">Tổng hợp tất cả các buổi (Tự động cập nhật)</option>
+              <option value="all">Tổng hợp tất cả các bài (Tự động cập nhật)</option>
             </select>
 
             <label class="text-xs font-bold text-slate-600 ml-1">Chuyên mục:</label>
@@ -1921,7 +1921,7 @@ body {
     </div>
   </div>
 
-  <!-- MODAL: LESSON MANAGER (55 BUỔI HỌC) -->
+  <!-- MODAL: LESSON MANAGER (40 BÀI HỌC H1-H3) -->
   <div id="lessonManagerModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-slate-200">
       <div class="p-5 border-b border-slate-100 flex items-center justify-between">
@@ -1930,8 +1930,8 @@ body {
             <i class="fa-solid fa-graduation-cap"></i>
           </div>
           <div>
-            <h3 class="font-bold text-slate-900 text-base">Hệ thống Quản lý 55 Buổi Học</h3>
-            <p class="text-xs text-slate-500">Cập nhật nội dung theo từng buổi học & file slide</p>
+            <h3 class="font-bold text-slate-900 text-base">Hệ thống Quản lý 40 Bài Học (H1 • H2 • H3)</h3>
+            <p class="text-xs text-slate-500">Cập nhật nội dung theo từng bài học & file slide</p>
           </div>
         </div>
         <button id="btnCloseModal" class="w-8 h-8 rounded-lg hover:bg-slate-100 text-slate-400 hover:text-slate-600 flex items-center justify-center transition">
@@ -1943,7 +1943,7 @@ body {
         <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 flex items-center justify-between">
           <div>
             <span class="text-xs text-slate-500 block">Số bài học hiện có:</span>
-            <span id="modalLessonCount" class="font-black text-xl text-chineseRed">2 / 55 buổi</span>
+            <span id="modalLessonCount" class="font-black text-xl text-chineseRed">16 / 40 bài</span>
             <button id="btnChangeAdminPin" type="button" class="text-[11px] text-slate-500 hover:text-chineseRed hover:underline flex items-center gap-1 mt-1">
               <i class="fa-solid fa-key"></i> Đổi mã PIN Quản trị
             </button>
@@ -1965,7 +1965,7 @@ body {
             Cách nạp thêm bài mới từ file Slide tiếp theo:
           </h4>
           <p class="text-xs leading-relaxed text-blue-800">
-            Mỗi khi bạn có file slide của buổi học mới (Buổi 3, Buổi 4...), bạn chỉ cần đặt vào thư mục buổi học hoặc báo cho trợ lý AI (Antigravity). Hệ thống sẽ tự động phân tích và nạp trực tiếp vào ứng dụng cho bạn!
+            Mỗi khi bạn có file slide của bài học mới (H2 Bài 2, H3 Bài 1...), bạn chỉ cần đặt vào thư mục bài học hoặc báo cho trợ lý AI (Antigravity). Hệ thống sẽ tự động phân tích và nạp trực tiếp vào ứng dụng cho bạn!
           </p>
         </div>
 
@@ -2093,7 +2093,7 @@ body {
   <!-- FOOTER -->
   <footer class="bg-white border-t border-chineseBorder py-4 mt-auto">
     <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-2">
-      <div>Hệ thống ôn luyện Tiếng Trung 55 Buổi &bull; Tối ưu hóa cho màn hình cảm ứng (Touchscreen)</div>
+      <div>Hệ thống ôn luyện Tiếng Trung HSK 1–3 &bull; Tối ưu hóa cho màn hình cảm ứng (Touchscreen)</div>
       <div class="flex items-center gap-4">
         <span>Âm thanh: <strong class="text-emerald-600">Từ điển Bắc Kinh &amp; Neural TTS</strong></span>
         <span>Phông chữ: <strong class="text-blue-600">Segoe UI &amp; Be Vietnam Pro (UTF-8)</strong></span>
@@ -2935,7 +2935,10 @@ window.__EMBEDDED_LESSONS__ = [
           }
         ]
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 1,
+    "shortLabel": "H1 - Bài 1"
   },
   {
     "id": 2,
@@ -4472,7 +4475,10 @@ window.__EMBEDDED_LESSONS__ = [
           }
         ]
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 2,
+    "shortLabel": "H1 - Bài 2"
   },
   {
     "id": 3,
@@ -6335,7 +6341,10 @@ window.__EMBEDDED_LESSONS__ = [
           }
         ]
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 3,
+    "shortLabel": "H1 - Bài 3"
   },
   {
     "id": 4,
@@ -7943,7 +7952,10 @@ window.__EMBEDDED_LESSONS__ = [
           }
         ]
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 4,
+    "shortLabel": "H1 - Bài 4"
   },
   {
     "id": 5,
@@ -9651,7 +9663,10 @@ window.__EMBEDDED_LESSONS__ = [
         "explanation": "Sau Thứ Bảy là Chủ nhật, trong tiếng Trung gọi là '星期日' (xīngqīrì) hoặc '星期天' (xīngqītiān).",
         "answerIndex": 2
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 5,
+    "shortLabel": "H1 - Bài 5"
   },
   {
     "id": 6,
@@ -11507,7 +11522,10 @@ window.__EMBEDDED_LESSONS__ = [
         "explanation": "'奶茶' (nǎichá) là trà sữa (ghép từ 奶 nǎi - sữa + 茶 chá - trà).",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 6,
+    "shortLabel": "H1 - Bài 6"
   },
   {
     "id": 7,
@@ -13054,7 +13072,10 @@ window.__EMBEDDED_LESSONS__ = [
         "explanation": "Trật tự chuẩn câu tiếng Trung: Chủ ngữ (我) + Thời gian (晚上八点) + Nơi chốn (去医院) + Hành động (上班).",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 7,
+    "shortLabel": "H1 - Bài 7"
   },
   {
     "id": 8,
@@ -14442,7 +14463,10 @@ window.__EMBEDDED_LESSONS__ = [
         "explanation": "Cấu trúc chỉ vị trí chuẩn: Chủ ngữ (小猫) + 在 + Danh từ địa điểm & phương vị từ (桌子下) + 呢.",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 8,
+    "shortLabel": "H1 - Bài 8"
   },
   {
     "id": 9,
@@ -15598,7 +15622,10 @@ window.__EMBEDDED_LESSONS__ = [
         "explanation": "Câu tồn hiện theo cấu trúc: Nơi chốn (学校后面) + 有 + Cụm số lượng từ + Danh từ (一个公园).",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 9,
+    "shortLabel": "H1 - Bài 9"
   },
   {
     "id": 10,
@@ -16867,7 +16894,10 @@ window.__EMBEDDED_LESSONS__ = [
         "explanation": "Bộ Bối (贝 - vỏ sò cổ đại dùng làm tiền tệ) biểu thị tài sản, tiền bạc, giá trị mua bán.",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 10,
+    "shortLabel": "H1 - Bài 10"
   },
   {
     "id": 11,
@@ -18045,7 +18075,10 @@ window.__EMBEDDED_LESSONS__ = [
         "answerIndex": 0,
         "explanation": "Vế 1 biểu thị đang học bài dùng 正在; vế 2 rủ đi chỗ kia chơi dùng 那里 (câu trần thuật đề nghị, không phải câu hỏi vị trí)."
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 11,
+    "shortLabel": "H1 - Bài 11"
   },
   {
     "id": 12,
@@ -19133,7 +19166,10 @@ window.__EMBEDDED_LESSONS__ = [
         "answerIndex": 1,
         "explanation": "Chữ 冷 (lạnh) có bộ Băng 2 chấm (冫) ở bên trái biểu thị băng giá, lạnh lẽo."
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 12,
+    "shortLabel": "H1 - Bài 12"
   },
   {
     "id": 13,
@@ -20101,7 +20137,10 @@ window.__EMBEDDED_LESSONS__ = [
         "answerIndex": 0,
         "explanation": "Xin phép ngồi dùng \"我可以坐这儿吗？\", đáp lại lịch sự dùng \"没问题，请坐！\""
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 13,
+    "shortLabel": "H1 - Bài 13"
   },
   {
     "id": 14,
@@ -21176,7 +21215,10 @@ window.__EMBEDDED_LESSONS__ = [
         "answerIndex": 0,
         "explanation": "早 (sớm) + 起 (dậy) = 早起 (dậy sớm); 晚 (muộn) + 睡 (ngủ) = 晚睡 (ngủ muộn)."
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 14,
+    "shortLabel": "H1 - Bài 14"
   },
   {
     "id": 15,
@@ -22091,6 +22133,1211 @@ window.__EMBEDDED_LESSONS__ = [
         "answerIndex": 1,
         "explanation": "Hỏi thời lượng di chuyển dùng mẫu [从 A 到 B (Phương tiện) 要几个小时？]."
       }
+    ],
+    "level": "H1",
+    "lessonNum": 15,
+    "shortLabel": "H1 - Bài 15"
+  },
+  {
+    "id": 16,
+    "level": "H2",
+    "lessonNum": 1,
+    "shortLabel": "H2 - Bài 1",
+    "wordFamilySorted": true,
+    "title": "H2 - Bài 1: Tôi lần đầu tiên đến Bắc Kinh du lịch (第一课 我是第一次来北京旅游)",
+    "subtitle": "Cấu trúc nhấn mạnh “是……的” · Câu kiêm ngữ (请/叫/让/使) · Số xấp xỉ với 多 · 6 cách dùng Phó từ 就",
+    "theme": "Du lịch Bắc Kinh, Cố Cung, vịt quay Bắc Kinh & Giao tiếp nhờ giúp đỡ",
+    "phonetics": {
+      "initials": [
+        "c",
+        "l",
+        "j",
+        "b",
+        "m",
+        "w",
+        "d",
+        "r",
+        "sh"
+      ],
+      "finals": [
+        "i",
+        "ü",
+        "ou",
+        "ie",
+        "ao",
+        "ang",
+        "eng",
+        "iu"
+      ],
+      "toneRules": [
+        {
+          "badge": "Trọng tâm 1",
+          "name": "Biến điệu chữ 不 trong 不好意思 & 不太懂",
+          "formula": "不好意思 (bù hǎoyìsi) | 不太懂 (bú tài dǒng) | 不是 (bú shì)",
+          "rule": "Trước thanh 3 (好 hǎo) chữ 不 đọc nguyên thanh 4 (bù hǎoyìsi); trước thanh 4 (太 tài, 是 shì) chữ 不 biến thành thanh 2 (bú). Chú ý 思 trong 意思 đọc thanh nhẹ (yìsi).",
+          "examples": [
+            {
+              "char": "不好意思",
+              "written": "bù hǎo yì si",
+              "spoken": "bù hǎoyìsi",
+              "meaning": "thật ngại quá, xin lỗi"
+            },
+            {
+              "char": "意思",
+              "written": "yì sī",
+              "spoken": "yìsi",
+              "meaning": "ý nghĩa"
+            },
+            {
+              "char": "第一次",
+              "written": "dì yī cì",
+              "spoken": "dì-yī cì",
+              "meaning": "lần thứ nhất (一 đọc thanh 1)"
+            }
+          ]
+        },
+        {
+          "badge": "Trọng tâm 2",
+          "name": "Âm 啊 (a) cuối câu & Biến điệu 一 trong 一万名, 一间, 一下",
+          "formula": "一万 (yí wàn) | 一间 (yì jiān) | 好啊 (hǎo a) | 是啊 (shì a)",
+          "rule": "一 đứng trước thanh 4 (万 wàn) đổi thành thanh 2 (yí wàn); đứng trước thanh 1 (间 jiān) đổi thành thanh 4 (yì jiān). Trợ từ ngữ khí 啊 (a) luôn đọc thanh nhẹ, hòa âm nhẹ nhàng cuối câu.",
+          "examples": [
+            {
+              "char": "一万名",
+              "written": "yī wàn míng",
+              "spoken": "yí wàn míng",
+              "meaning": "10.000 người"
+            },
+            {
+              "char": "一间教室",
+              "written": "yī jiān jiàoshì",
+              "spoken": "yì jiān jiàoshì",
+              "meaning": "một phòng học"
+            },
+            {
+              "char": "好啊",
+              "written": "hǎo a",
+              "spoken": "hǎo a",
+              "meaning": "được thôi"
+            }
+          ]
+        }
+      ]
+    },
+    "strokeRules": [
+      {
+        "id": "sr16_1",
+        "rule": "Chữ 旅 (lǚ - du lịch): Trái trước phải sau — Phương (方) + bộ Nhân nằm + phần dưới",
+        "char": "旅",
+        "desc": "Viết bộ Phương (方 - 4 nét) bên trái trước, sau đó viết phẩy, ngang ở góc trên phải rồi viết phần dưới (phẩy → sổ hất → phẩy → mác) — tổng 10 nét."
+      },
+      {
+        "id": "sr16_2",
+        "rule": "Chữ 帮 (bāng - giúp đỡ): Trên trước dưới sau — 邦 (trên) + Cân 巾 (dưới)",
+        "char": "帮",
+        "desc": "Viết phần trên 邦 (ngang → ngang → ngang → phẩy, rồi bộ Ấp 阝 phải) trước, cuối cùng viết bộ Cân 巾 (sổ → ngang gập móc → sổ giữa) ở dưới — tổng 9 nét."
+      },
+      {
+        "id": "sr16_3",
+        "rule": "Chữ 等 (děng - đợi): Trên bộ Trúc (竹), dưới chữ Tự (寺)",
+        "char": "等",
+        "desc": "Viết bộ Trúc ⺮ (6 nét) ở trên trước, sau đó viết 土 (Thổ) rồi 寸 (Thốn) ở dưới — tổng 12 nét."
+      },
+      {
+        "id": "sr16_4",
+        "rule": "Chữ 就 (jiù - liền, chính là): Trái trước phải sau — Kinh (京) + Vưu (尤)",
+        "char": "就",
+        "desc": "Viết chữ 京 (8 nét) bên trái trước, sau đó viết chữ 尤 (ngang → phẩy → sổ cong móc → chấm) bên phải — tổng 12 nét."
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v16_1",
+        "word": "次",
+        "pinyin": "cì",
+        "hanviet": "Thứ",
+        "pos": "lượng từ",
+        "meaning": "Lần (lượng từ động lượng chỉ số lần xảy ra của hành động: 第一次 lần đầu, 两次 2 lần, 几次 mấy lần)",
+        "radical": "冫 (Băng) / 欠 (Khiếm)",
+        "radicalMeaning": "Thứ tự, số lần lặp lại",
+        "strokeCount": 6,
+        "mnemonic": "Hai chấm băng (冫) + Khiếm (欠) -> Thứ tự, số lần (第一次 lần thứ nhất).",
+        "example": "你去北京几次了？— 这是第一次。",
+        "examplePinyin": "Nǐ qù Běijīng jǐ cì le? — Zhè shì dì-yī cì.",
+        "exampleMeaning": "Bạn đi Bắc Kinh mấy lần rồi? — Đây là lần đầu tiên."
+      },
+      {
+        "id": "v16_2",
+        "word": "旅游",
+        "pinyin": "lǚyóu",
+        "hanviet": "Lữ du",
+        "pos": "động từ",
+        "meaning": "Du lịch, đi du lịch (去北京旅游 đi Bắc Kinh du lịch)",
+        "radical": "方 (Phương) / 氵 (Thủy)",
+        "radicalMeaning": "Đi xa chu du bốn phương",
+        "strokeCount": 22,
+        "mnemonic": "Lữ (旅 - lữ hành, bộ Phương bốn phương) + Du (游 - dạo chơi, có bộ Thủy) -> Đi du lịch.",
+        "example": "我是第一次来北京旅游的。",
+        "examplePinyin": "Wǒ shì dì-yī cì lái Běijīng lǚyóu de.",
+        "exampleMeaning": "Tôi là lần đầu tiên đến Bắc Kinh du lịch."
+      },
+      {
+        "id": "v16_3",
+        "word": "介绍",
+        "pinyin": "jièshào",
+        "hanviet": "Giới thiệu",
+        "pos": "động từ / danh từ",
+        "meaning": "Giới thiệu; lời giới thiệu (cấu trúc: 给 + Ai + 介绍 + Cái gì)",
+        "radical": "人 (Nhân) / 纟 (Mịch)",
+        "radicalMeaning": "Kết nối con người với nhau",
+        "strokeCount": 12,
+        "mnemonic": "Giới (介 - ở giữa làm cầu nối) + Thiệu (绍 - sợi tơ 纟 nối kết) -> Giới thiệu.",
+        "example": "我想给你们介绍我的女朋友。谢谢你的介绍！",
+        "examplePinyin": "Wǒ xiǎng gěi nǐmen jièshào wǒ de nǚpéngyou. Xièxie nǐ de jièshào!",
+        "exampleMeaning": "Con muốn giới thiệu bạn gái con với bố mẹ. Cảm ơn lời giới thiệu của bạn!"
+      },
+      {
+        "id": "v16_4",
+        "word": "帮忙",
+        "pinyin": "bāngmáng",
+        "hanviet": "Bang mang",
+        "pos": "động từ ly hợp / danh từ",
+        "meaning": "Giúp đỡ (là ĐỘNG TỪ LY HỢP: không trực tiếp mang tân ngữ phía sau! Khi tách: 帮个忙, 帮我的忙)",
+        "radical": "巾 (Cân) / 忄 (Tâm đứng)",
+        "radicalMeaning": "Đỡ đần lúc người khác đang bận rộn",
+        "strokeCount": 15,
+        "mnemonic": "Bang (帮 - giúp) + Mang (忙 - bận rộn) -> Giúp lúc bận. Lưu ý tách ly hợp: 请你帮个忙 (không nói ×帮忙我).",
+        "example": "我想请你帮个忙。有件事需要你帮忙。",
+        "examplePinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng. Yǒu jiàn shì xūyào nǐ bāngmáng.",
+        "exampleMeaning": "Mình muốn nhờ bạn giúp một việc. Có việc này cần bạn giúp đỡ."
+      },
+      {
+        "id": "v16_5",
+        "word": "帮",
+        "pinyin": "bāng",
+        "hanviet": "Bang",
+        "pos": "động từ",
+        "meaning": "Giúp, giúp đỡ (mang tân ngữ trực tiếp: 帮我 giúp tôi, 帮我看一下 giúp tôi xem một chút)",
+        "radical": "巾 (Cân)",
+        "radicalMeaning": "Trợ giúp, hỗ trợ",
+        "strokeCount": 9,
+        "mnemonic": "Khác với 帮忙 (ly hợp không mang O sau), đơn âm tiết 帮 đi trực tiếp với người: 帮我, 帮他.",
+        "example": "你能帮我吗？请问，你可以帮我看这个吗？",
+        "examplePinyin": "Nǐ néng bāng wǒ ma? Qǐngwèn, nǐ kěyǐ bāng wǒ kàn zhège ma?",
+        "exampleMeaning": "Bạn có thể giúp mình không? Xin hỏi bạn có thể xem giúp tôi cái này không?"
+      },
+      {
+        "id": "v16_6",
+        "word": "不好意思",
+        "pinyin": "bù hǎoyìsi",
+        "hanviet": "Bất hảo ý tứ",
+        "pos": "cụm từ giao tiếp",
+        "meaning": "Thật ngại quá; xin lỗi (nhẹ nhàng hơn 对不起, dùng khi làm phiền, từ chối hoặc bối rối)",
+        "radical": "女 (Nữ) / 心 (Tâm)",
+        "radicalMeaning": "Cảm giác áy náy, ngại ngùng trong lòng",
+        "strokeCount": 32,
+        "mnemonic": "Không (不) + tốt (好) + ý tứ (意思) -> Ngại quá, xin lỗi (khi từ chối hoặc nhờ vả).",
+        "example": "不好意思，我已经出门了。",
+        "examplePinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le.",
+        "exampleMeaning": "Thật ngại quá, mình đã ra ngoài mất rồi."
+      },
+      {
+        "id": "v16_7",
+        "word": "啊",
+        "pinyin": "a",
+        "hanviet": "A",
+        "pos": "trợ từ ngữ khí",
+        "meaning": "À, nhé, đấy, cơ đấy (đặt cuối câu biểu thị cảm thán, tán thưởng, đồng tình hoặc làm mềm ngữ khí)",
+        "radical": "口 (Khẩu)",
+        "radicalMeaning": "Âm thanh cảm thán bật ra từ miệng",
+        "strokeCount": 10,
+        "mnemonic": "Bộ Khẩu (口) + chữ 阿 (a) -> Trợ từ ngữ khí \"a / à / nhé\": 好啊, 是啊, 真大啊!",
+        "example": "好啊，小林。我们学校真大啊！",
+        "examplePinyin": "Hǎo a, Xiǎolín. Wǒmen xuéxiào zhēn dà a!",
+        "exampleMeaning": "Được thôi, Tiểu Lâm. Trường chúng ta to thật đấy!"
+      },
+      {
+        "id": "v16_8",
+        "word": "名",
+        "pinyin": "míng",
+        "hanviet": "Danh",
+        "pos": "lượng từ / danh từ",
+        "meaning": "Lượng từ trang trọng dùng cho người (一名学生, 一万名学生, 三百多名外国学生); còn nghĩa là tên/thứ hạng",
+        "radical": "口 (Khẩu)",
+        "radicalMeaning": "Gọi tên một người trong danh sách",
+        "strokeCount": 6,
+        "mnemonic": "Buổi tối (夕) dùng miệng (口) xưng tên -> Danh (名). Khi là lượng từ cho người mang sắc thái trang trọng hơn 个.",
+        "example": "我们学校有一万名学生，三百多名外国学生。",
+        "examplePinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuésheng, sānbǎi duō míng wàiguó xuésheng.",
+        "exampleMeaning": "Trường chúng tôi có 10.000 sinh viên và hơn 300 sinh viên nước ngoài."
+      },
+      {
+        "id": "v16_9",
+        "word": "网上",
+        "pinyin": "wǎngshang",
+        "hanviet": "Võng thượng",
+        "pos": "danh từ chỉ nơi chốn",
+        "meaning": "Trên mạng, trực tuyến (在网上 trên mạng, 在网上买东西 mua đồ trên mạng)",
+        "radical": "冂 (Quynh) / 一 (Nhất)",
+        "radicalMeaning": "Trên mạng lưới Internet",
+        "strokeCount": 9,
+        "mnemonic": "Võng (网 - mạng lưới, hình tấm lưới có 2 dấu ×) + Thượng (上 - trên) -> Trên mạng.",
+        "example": "我在网上买东西。是在网上说的。",
+        "examplePinyin": "Wǒ zài wǎngshang mǎi dōngxi. Shì zài wǎngshang shuō de.",
+        "exampleMeaning": "Tôi mua đồ trên mạng. Là nói ở trên mạng đấy."
+      },
+      {
+        "id": "v16_10",
+        "word": "有时",
+        "pinyin": "yǒushí",
+        "hanviet": "Hữu thời",
+        "pos": "phó từ",
+        "meaning": "Có lúc, thỉnh thoảng (= 有时候 yǒushíhou)",
+        "radical": "月 (Nguyệt) / 日 (Nhật)",
+        "radicalMeaning": "Có những thời điểm nhất định",
+        "strokeCount": 13,
+        "mnemonic": "Hữu (有 - có) + Thời (时 - lúc/thời điểm) -> Có lúc, thỉnh thoảng.",
+        "example": "他们的中文不太好，有时不太懂姐姐的意思。",
+        "examplePinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+        "exampleMeaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái."
+      },
+      {
+        "id": "v16_11",
+        "word": "懂",
+        "pinyin": "dǒng",
+        "hanviet": "Đổng",
+        "pos": "động từ",
+        "meaning": "Hiểu, am hiểu (懂中文 hiểu tiếng Trung; bổ ngữ kết quả: 听懂 nghe hiểu, 看懂 đọc hiểu)",
+        "radical": "忄 (Tâm đứng)",
+        "radicalMeaning": "Hiểu thấu trong tâm trí",
+        "strokeCount": 15,
+        "mnemonic": "Bộ Tâm đứng (忄 - tâm trí) + chữ 董 (đổng) -> Hiểu thấu (懂).",
+        "example": "不好意思，我是外国人，我不懂中文。",
+        "examplePinyin": "Bù hǎoyìsi, wǒ shì wàiguó rén, wǒ bù dǒng Zhōngwén.",
+        "exampleMeaning": "Xin lỗi, tôi là người nước ngoài, tôi không hiểu tiếng Trung."
+      },
+      {
+        "id": "v16_12",
+        "word": "意思",
+        "pinyin": "yìsi",
+        "hanviet": "Ý tứ",
+        "pos": "danh từ",
+        "meaning": "Ý nghĩa, ý định, ý tứ (什么意思啊？ Nghĩa là gì thế?; 有意思 thú vị)",
+        "radical": "心 (Tâm)",
+        "radicalMeaning": "Suy nghĩ, hàm ý trong lòng",
+        "strokeCount": 22,
+        "mnemonic": "Ý (意 - âm thanh 音 phát ra từ tim 心) + Tư (思 - suy nghĩ trong tim 心) -> Ý nghĩa.",
+        "example": "我不懂你的意思。这是什么意思啊？",
+        "examplePinyin": "Wǒ bù dǒng nǐ de yìsi. Zhè shì shénme yìsi a?",
+        "exampleMeaning": "Tôi không hiểu ý của bạn. Cái này có nghĩa là gì thế?"
+      },
+      {
+        "id": "v16_13",
+        "word": "等",
+        "pinyin": "děng",
+        "hanviet": "Đẳng",
+        "pos": "động từ",
+        "meaning": "Đợi, chờ đợi (等一下 đợi một chút, 等你的电话 đợi điện thoại của bạn)",
+        "radical": "⺮ (Trúc)",
+        "radicalMeaning": "Ngồi đợi dưới bóng trúc / sắp xếp thứ tự",
+        "strokeCount": 12,
+        "mnemonic": "Trên là bộ Trúc (⺮), dưới là chùa (寺) -> Đứng đợi dưới hàng trúc trước chùa = Chờ đợi (等).",
+        "example": "那我等你的电话。再等一会儿就好了。",
+        "examplePinyin": "Nà wǒ děng nǐ de diànhuà. Zài děng yíhuìr jiù hǎo le.",
+        "exampleMeaning": "Vậy mình đợi điện thoại của bạn nhé. Đợi thêm một lát nữa là xong ngay."
+      },
+      {
+        "id": "v16_14",
+        "word": "北京烤鸭",
+        "pinyin": "Běijīng kǎoyā",
+        "hanviet": "Bắc Kinh khảo áp",
+        "pos": "danh từ",
+        "meaning": "Vịt quay Bắc Kinh (烤鸭 kǎoyā = vịt quay; món đặc sản nổi tiếng nhất của Bắc Kinh)",
+        "radical": "火 (Hỏa) / 鸟 (Điểu)",
+        "radicalMeaning": "Dùng lửa quay loài chim/vịt",
+        "strokeCount": 33,
+        "mnemonic": "Khảo (烤 - có bộ Hỏa 火 là nướng/quay) + Áp (鸭 - có bộ Điểu 鸟 là con vịt) -> Vịt quay Bắc Kinh.",
+        "example": "小林的姐姐还请他们吃了北京烤鸭。",
+        "examplePinyin": "Xiǎolín de jiějie hái qǐng tāmen chī le Běijīng kǎoyā.",
+        "exampleMeaning": "Chị gái Tiểu Lâm còn mời họ ăn vịt quay Bắc Kinh."
+      },
+      {
+        "id": "v16_15",
+        "word": "故宫",
+        "pinyin": "Gùgōng",
+        "hanviet": "Cố Cung",
+        "pos": "danh từ riêng (địa danh)",
+        "meaning": "Cố Cung / Tử Cấm Thành (紫禁城 — cung điện hoàng gia nổi tiếng tại Bắc Kinh)",
+        "radical": "攵 (Phộc) / 宀 (Miên)",
+        "radicalMeaning": "Cung điện cổ xưa",
+        "strokeCount": 18,
+        "mnemonic": "Cố (故 - xưa cũ) + Cung (宫 - mái nhà 宀 có hai gian phòng lớn 吕) -> Cố Cung.",
+        "example": "你去故宫了吗？— 没有，我想明天去。",
+        "examplePinyin": "Nǐ qù Gùgōng le ma? — Méiyǒu, wǒ xiǎng míngtiān qù.",
+        "exampleMeaning": "Bạn đã đi Cố Cung chưa? — Chưa, tôi định ngày mai đi."
+      },
+      {
+        "id": "v16_16",
+        "word": "就",
+        "pinyin": "jiù",
+        "hanviet": "Tựu",
+        "pos": "phó từ",
+        "meaning": "Liền, ngay, đã, là, chính là (6 cách dùng trọng tâm HSK2: nối tiếp nhanh, sớm/ít, nhấn mạnh \"chính là\", thỏa hiệp)",
+        "radical": "尢 (Uông)",
+        "radicalMeaning": "Tiến tới ngay lập tức, hoàn thành nhanh",
+        "strokeCount": 12,
+        "mnemonic": "Phó từ vạn năng của HSK2: 回家后就给你打电话 (về nhà liền gọi ngay), 他就是韩国人 (anh ấy chính là người Hàn).",
+        "example": "我回家后，就给你打电话。骑车20分钟就到了。",
+        "examplePinyin": "Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà. Qíchē èrshí fēnzhōng jiù dào le.",
+        "exampleMeaning": "Sau khi về nhà mình sẽ gọi cho bạn ngay. Đạp xe 20 phút là tới rồi."
+      },
+      {
+        "id": "v16_17",
+        "word": "让",
+        "pinyin": "ràng",
+        "hanviet": "Nhượng",
+        "pos": "động từ",
+        "meaning": "1. Khiến, bảo, để cho, cho phép (câu kiêm ngữ: 老师让我写汉字, 妈妈不让我去玩儿).\n2. Nhường (你让你妹妹吧).",
+        "radical": "讠 (Ngôn)",
+        "radicalMeaning": "Lời nói nhường nhịn hoặc yêu cầu",
+        "strokeCount": 5,
+        "mnemonic": "Bộ Ngôn (讠 - lời nói) + chữ 上 (thượng - nhường phần hơn) -> Nhường / Bảo / Cho phép (让).",
+        "example": "老师让我写汉字。妈妈不让我去玩儿。",
+        "examplePinyin": "Lǎoshī ràng wǒ xiě Hànzì. Māma bú ràng wǒ qù wánr.",
+        "exampleMeaning": "Thầy giáo bảo tôi viết chữ Hán. Mẹ không cho tôi đi chơi."
+      },
+      {
+        "id": "v16_18",
+        "word": "使",
+        "pinyin": "shǐ",
+        "hanviet": "Sử",
+        "pos": "động từ",
+        "meaning": "Khiến cho, làm cho (thường dùng trong văn viết, đi với cảm xúc/khái niệm trừu tượng: 这件事使我很高兴)",
+        "radical": "亻 (Nhân đứng)",
+        "radicalMeaning": "Tác động khiến người khác thay đổi trạng thái",
+        "strokeCount": 8,
+        "mnemonic": "Bộ Nhân đứng (亻) + chữ 吏 (quan lại sai khiến) -> Khiến cho, làm cho (使 - sắc thái trang trọng hơn 让/叫).",
+        "example": "这件事使我很高兴。这本书使我开心。",
+        "examplePinyin": "Zhè jiàn shì shǐ wǒ hěn gāoxìng. Zhè běn shū shǐ wǒ kāixīn.",
+        "exampleMeaning": "Chuyện này khiến tôi rất vui. Quyển sách này làm tôi thấy vui vẻ."
+      },
+      {
+        "id": "v16_19",
+        "word": "感谢",
+        "pinyin": "gǎnxiè",
+        "hanviet": "Cảm tạ",
+        "pos": "động từ / danh từ",
+        "meaning": "Cảm ơn, cảm kích (trang trọng và sâu sắc hơn 谢谢; có thể đi với phó từ mức độ: 很感谢, 非常感谢)",
+        "radical": "心 (Tâm) / 讠 (Ngôn)",
+        "radicalMeaning": "Lời cảm ơn xuất phát từ tấm lòng",
+        "strokeCount": 25,
+        "mnemonic": "Cảm (感 - cảm động trong tim 心) + Tạ (谢 - lời cảm ơn 讠) -> Cảm ơn chân thành.",
+        "example": "好的，很感谢！非常感谢您的帮助。",
+        "examplePinyin": "Hǎo de, hěn gǎnxiè! Fēicháng gǎnxiè nín de bāngzhù.",
+        "exampleMeaning": "Được rồi, cảm ơn bạn nhiều lắm! Vô cùng cảm ơn sự giúp đỡ của ngài."
+      },
+      {
+        "id": "v16_20",
+        "word": "听说",
+        "pinyin": "tīngshuō",
+        "hanviet": "Thính thuyết",
+        "pos": "động từ",
+        "meaning": "Nghe nói (dẫn nguồn thông tin nghe được từ người khác hoặc trên mạng)",
+        "radical": "口 (Khẩu) / 讠 (Ngôn)",
+        "radicalMeaning": "Nghe người khác nói lại",
+        "strokeCount": 16,
+        "mnemonic": "Thính (听 - nghe) + Thuyết (说 - nói) -> Nghe nói (我也听说了).",
+        "example": "是啊，我也听说了。听说北京烤鸭很好吃。",
+        "examplePinyin": "Shì a, wǒ yě tīngshuō le. Tīngshuō Běijīng kǎoyā hěn hǎochī.",
+        "exampleMeaning": "Đúng vậy, mình cũng nghe nói rồi. Nghe nói vịt quay Bắc Kinh rất ngon."
+      },
+      {
+        "id": "v16_21",
+        "word": "马上",
+        "pinyin": "mǎshàng",
+        "hanviet": "Mã thượng",
+        "pos": "phó từ",
+        "meaning": "Ngay lập tức, lập tức, sắp sửa (thường kết hợp với 就: 我马上就来)",
+        "radical": "马 (Mã) / 一 (Nhất)",
+        "radicalMeaning": "Nhanh như phi trên lưng ngựa",
+        "strokeCount": 6,
+        "mnemonic": "Mã (马 - ngựa) + Thượng (上 - ở trên) -> Nhảy lên lưng ngựa phi đi ngay = Ngay lập tức (马上).",
+        "example": "我马上就来，你等我一下吧！",
+        "examplePinyin": "Wǒ mǎshàng jiù lái, nǐ děng wǒ yíxià ba!",
+        "exampleMeaning": "Tôi đến ngay lập tức đây, bạn đợi tôi một chút nhé!"
+      },
+      {
+        "id": "v16_22",
+        "word": "上周",
+        "pinyin": "shàngzhōu",
+        "hanviet": "Thượng chu",
+        "pos": "danh từ thời gian",
+        "meaning": "Tuần trước (= 上个星期; đối ứng: 这周 tuần này, 下周 tuần sau)",
+        "radical": "一 (Nhất) / 冂 (Quynh)",
+        "radicalMeaning": "Chu kỳ tuần lễ ngay trước đó",
+        "strokeCount": 11,
+        "mnemonic": "Thượng (上 - trước) + Chu (周 - tuần lễ) -> Tuần trước.",
+        "example": "小林和小李上周去北京玩了。",
+        "examplePinyin": "Xiǎolín hé Xiǎolǐ shàngzhōu qù Běijīng wán le.",
+        "exampleMeaning": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi."
+      }
+    ],
+    "grammarRules": [
+      {
+        "id": "g16_1",
+        "title": "Cấu trúc nhấn mạnh “是……的” (Thời gian, Địa điểm, Phương thức, Chủ thể, Mục đích)",
+        "rule": "1. Chức năng: Dùng cho sự việc ĐÃ XẢY RA để nhấn mạnh các yếu tố: Thời gian, Địa điểm, Phương thức, Chủ thể gây ra hành động hoặc Mục đích.\n2. Công thức: [S + (是) + Thời gian / Địa điểm / Phương thức / Chủ thể + Cụm V + 的]\n   - Yếu tố cần nhấn mạnh bắt buộc đặt ngay sau 是 (giữa 是 và 的).\n3. Quy tắc lược bỏ 是 (QUAN TRỌNG):\n   - Trong câu khẳng định và nghi vấn: CÓ THỂ lược bỏ 是 (他(是)在超市买的 / 你(是)怎么知道的？).\n   - Trong câu phủ định: KHÔNG ĐƯỢC lược bỏ 是, đặt 不 trước 是 -> [S + 不是 + ... + V + 的].",
+        "examples": [
+          {
+            "chinese": "我是昨天到北京的。",
+            "pinyin": "Wǒ shì zuótiān dào Běijīng de.",
+            "meaning": "Tôi đến Bắc Kinh vào ngày hôm qua. (nhấn mạnh thời gian)"
+          },
+          {
+            "chinese": "他是在哪儿买手机的？— 他是在超市买的。",
+            "pinyin": "Tā shì zài nǎr mǎi shǒujī de? — Tā shì zài chāoshì mǎi de.",
+            "meaning": "Anh ấy mua điện thoại ở đâu vậy? — Mua ở siêu thị đấy. (nhấn mạnh địa điểm)"
+          },
+          {
+            "chinese": "我们不是坐飞机来的。",
+            "pinyin": "Wǒmen bú shì zuò fēijī lái de.",
+            "meaning": "Chúng tôi không phải đi bằng máy bay đến đây. (phủ định không bỏ 是)"
+          },
+          {
+            "chinese": "是谁跟你说这件事的？",
+            "pinyin": "Shì shéi gēn nǐ shuō zhè jiàn shì de?",
+            "meaning": "Ai là người đã nói với bạn chuyện này vậy? (nhấn mạnh chủ thể)"
+          }
+        ]
+      },
+      {
+        "id": "g16_2",
+        "title": "Câu kiêm ngữ (兼语句) với động từ sai khiến: 请 · 叫 · 让 · 使",
+        "rule": "1. Cấu trúc: [Chủ ngữ + Động từ 1 (sai khiến) + Kiêm ngữ (O1 = S2) + Động từ 2 (+ Tân ngữ)]\n   - Tân ngữ của Động từ 1 đồng thời là Chủ ngữ thực hiện Động từ 2.\n2. Phân biệt sắc thái 4 động từ sai khiến (Slide 38):\n   - 请 (qǐng): Mời, nhờ một cách lịch sự (我想请你帮个忙 / 请你去看电影).\n   - 叫 (jiào): Bảo, sai khiến — dùng trong văn nói, quan hệ trên-dưới hoặc thân mật (爸爸叫我回家吃饭).\n   - 让 (ràng): Bảo, để cho, cho phép — dùng phổ biến cả văn nói & viết (老师让我写汉字 / 妈妈不让我去玩儿).\n   - 使 (shǐ): Khiến cho, làm cho — thiên về văn viết, đi với cảm xúc/tính từ trừu tượng (这件事使我很高兴).",
+        "examples": [
+          {
+            "chinese": "我想请你帮个忙。",
+            "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng.",
+            "meaning": "Tôi muốn nhờ bạn giúp một việc."
+          },
+          {
+            "chinese": "老师叫我说汉语。",
+            "pinyin": "Lǎoshī jiào wǒ shuō Hànyǔ.",
+            "meaning": "Thầy giáo bảo tôi nói tiếng Trung."
+          },
+          {
+            "chinese": "妈妈不让我去玩儿。",
+            "pinyin": "Māma bú ràng wǒ qù wánr.",
+            "meaning": "Mẹ không cho tôi đi chơi."
+          },
+          {
+            "chinese": "这本书使我很开心。",
+            "pinyin": "Zhè běn shū shǐ wǒ hěn kāixīn.",
+            "meaning": "Quyển sách này khiến tôi rất vui vẻ."
+          }
+        ]
+      },
+      {
+        "id": "g16_3",
+        "title": "Dùng 多 (duō) biểu thị số lượng xấp xỉ (“hơn...”)",
+        "rule": "Vị trí của chữ 多 phụ thuộc vào con số đứng trước có TRÒN CHỤC (10, 20, 100, 1000, 10000) hay KHÔNG (1–9, 12, 25...):\n1. Số tròn chục (từ 10 trở lên, tận cùng bằng 0): 多 đứng TRƯỚC lượng từ:\n   - [Số từ tròn chục + 多 + Lượng từ + Danh từ]\n   - VD: 十多个包子 (hơn 10 cái bánh bao), 三十多岁 (hơn 30 tuổi), 一万多名学生 (hơn 1 vạn sinh viên), 三百多名外国学生 (hơn 300 sinh viên nước ngoài).\n2. Số KHÔNG tròn chục (1–9 hoặc lẻ đơn vị): 多 đứng SAU lượng từ:\n   - [Số từ + Lượng từ + 多 + Danh từ]\n   - VD: 两斤多水果 (hơn 2 cân trái cây), 五岁多 (hơn 5 tuổi), 三个多小时 (hơn 3 tiếng đồng hồ).",
+        "examples": [
+          {
+            "chinese": "我们学校有一万多名学生。",
+            "pinyin": "Wǒmen xuéxiào yǒu yí wàn duō míng xuésheng.",
+            "meaning": "Trường chúng tôi có hơn 10.000 sinh viên. (số tròn chục -> 多 trước lượng từ)"
+          },
+          {
+            "chinese": "他吃了十多个包子。",
+            "pinyin": "Tā chī le shí duō gè bāozi.",
+            "meaning": "Anh ấy đã ăn hơn mười cái bánh bao."
+          },
+          {
+            "chinese": "我买了两斤多水果。",
+            "pinyin": "Wǒ mǎi le liǎng jīn duō shuǐguǒ.",
+            "meaning": "Tôi đã mua hơn 2 cân tàu hoa quả. (số < 10 -> 多 sau lượng từ)"
+          },
+          {
+            "chinese": "他每天学习三个多小时。",
+            "pinyin": "Tā měitiān xuéxí sān gè duō xiǎoshí.",
+            "meaning": "Mỗi ngày anh ấy học hơn 3 tiếng đồng hồ."
+          }
+        ]
+      },
+      {
+        "id": "g16_4",
+        "title": "6 cách dùng cốt lõi của Phó từ 就 (jiù) trong HSK2",
+        "rule": "1. Hành động 2 xảy ra NGAY SAU hành động 1 ([V1 + 了/后 + 就 + V2]): 下了班就去超市 / 回家后就给你打电话.\n2. Xảy ra/kết thúc trong thời gian RẤT NGẮN (đi với 马上, 一会儿): 我马上就来 / 再等一会儿就好了.\n3. Nhấn mạnh thời gian NGẮN hoặc số lượng ÍT (\"là...\"): 几块钱就能买一斤 / 骑车20分钟就到了.\n4. Sự việc xảy ra SỚM hơn dự tính (thường có 了 cuối câu: \"đã...\"): 作业早就写完了 / 他十五岁就去工作了.\n5. Nhấn mạnh sự khẳng định (\"chính là\"): 他就是韩国人 / 那边就有一间新教室.\n6. Đặt giữa 2 thành phần giống nhau biểu thị THỎA HIỆP (\"thì... vậy\"): 贵点儿就贵点儿吧.",
+        "examples": [
+          {
+            "chinese": "我回家后，就给你打电话。",
+            "pinyin": "Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà.",
+            "meaning": "Sau khi về nhà, mình sẽ gọi điện cho bạn ngay. (nối tiếp ngay)"
+          },
+          {
+            "chinese": "我马上就来。再等一会儿就好了。",
+            "pinyin": "Wǒ mǎshàng jiù lái. Zài děng yíhuìr jiù hǎo le.",
+            "meaning": "Tôi đến ngay đây. Đợi thêm một lát nữa là xong ngay. (nhanh chóng)"
+          },
+          {
+            "chinese": "骑车二十分钟就到了。",
+            "pinyin": "Qíchē èrshí fēnzhōng jiù dào le.",
+            "meaning": "Đạp xe 20 phút là tới nơi rồi. (thời gian ngắn)"
+          },
+          {
+            "chinese": "他就是韩国人。贵点儿就贵点儿吧。",
+            "pinyin": "Tā jiù shì Hánguó rén. Guì diǎnr jiù guì diǎnr ba.",
+            "meaning": "Anh ấy chính là người Hàn Quốc. Đắt chút thì đắt chút vậy. (nhấn mạnh & thỏa hiệp)"
+          }
+        ]
+      },
+      {
+        "id": "g16_5",
+        "title": "Cấu trúc “给 + Ai + 介绍 + Cái gì” & Động từ ly hợp 帮忙 (帮个忙 vs 帮我)",
+        "rule": "1. Giới thiệu cái gì/ai cho ai: [S + 给 + Người nghe + 介绍 + Đối tượng được giới thiệu]\n   - VD: 姐姐给他们介绍了很多北京的地方 (Chị gái giới thiệu cho họ nhiều nơi ở Bắc Kinh).\n2. Phân biệt 帮忙 (động từ ly hợp) và 帮 (động từ thường):\n   - 帮忙 KHÔNG mang trực tiếp tân ngữ phía sau (SAI: ×帮忙我) -> Phải tách: 帮我的忙 / 帮个忙 / 帮一下忙.\n   - 帮 mang trực tiếp tân ngữ chỉ người: 帮我, 帮朋友, 帮我看这个.",
+        "examples": [
+          {
+            "chinese": "我想给你们介绍我的女朋友。",
+            "pinyin": "Wǒ xiǎng gěi nǐmen jièshào wǒ de nǚpéngyou.",
+            "meaning": "Con muốn giới thiệu bạn gái con cho bố mẹ."
+          },
+          {
+            "chinese": "姐姐给他们介绍了很多北京的地方。",
+            "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+            "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh."
+          },
+          {
+            "chinese": "我想请你帮个忙，你能帮我吗？",
+            "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng, nǐ néng bāng wǒ ma?",
+            "meaning": "Mình muốn nhờ bạn giúp một việc, bạn có thể giúp mình không?"
+          }
+        ]
+      }
+    ],
+    "dialogueSections": [
+      {
+        "title": "Bài khóa 1: Lần đầu tiên đến Bắc Kinh du lịch (课文一 你是第一次来北京吗？)",
+        "lines": [
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "你是第一次来北京吗？",
+            "pinyin": "Nǐ shì dì-yī cì lái Běijīng ma?",
+            "meaning": "Bạn là lần đầu tiên đến Bắc Kinh à?",
+            "vietnamese": "Bạn là lần đầu tiên đến Bắc Kinh à?"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "是的，是第一次来北京旅游的。",
+            "pinyin": "Shì de, shì dì-yī cì lái Běijīng lǚyóu de.",
+            "meaning": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy.",
+            "vietnamese": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy."
+          },
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "你去故宫了吗？",
+            "pinyin": "Nǐ qù Gùgōng le ma?",
+            "meaning": "Bạn đã đi Cố Cung chưa?",
+            "vietnamese": "Bạn đã đi Cố Cung chưa?"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "没有，我想明天去。",
+            "pinyin": "Méiyǒu, wǒ xiǎng míngtiān qù.",
+            "meaning": "Chưa, tôi định ngày mai đi.",
+            "vietnamese": "Chưa, tôi định ngày mai đi."
+          },
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "北京很好玩，喜欢旅游的人都喜欢这里。",
+            "pinyin": "Běijīng hěn hǎowán, xǐhuan lǚyóu de rén dōu xǐhuan zhèlǐ.",
+            "meaning": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này.",
+            "vietnamese": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này."
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "太好了！谢谢你的介绍。",
+            "pinyin": "Tài hǎo le! Xièxie nǐ de jièshào.",
+            "meaning": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn.",
+            "vietnamese": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn."
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 2: Nhờ bạn giúp đỡ đi chơi Bắc Kinh (课文二 我想请你帮个忙)",
+        "lines": [
+          {
+            "speaker": "小林",
+            "role": "小林",
+            "chinese": "小丽，你好！我想请你帮个忙。",
+            "pinyin": "Xiǎolì, nǐ hǎo! Wǒ xiǎng qǐng nǐ bāng ge máng.",
+            "meaning": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc.",
+            "vietnamese": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc."
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "好啊，小林。你说。",
+            "pinyin": "Hǎo a, Xiǎolín. Nǐ shuō.",
+            "meaning": "Được thôi, Tiểu Lâm. Bạn nói đi.",
+            "vietnamese": "Được thôi, Tiểu Lâm. Bạn nói đi."
+          },
+          {
+            "speaker": "小林",
+            "role": "小林",
+            "chinese": "我来北京旅游了。我不知道去哪里玩，你能帮我吗？",
+            "pinyin": "Wǒ lái Běijīng lǚyóu le. Wǒ bù zhīdào qù nǎlǐ wán, nǐ néng bāng wǒ ma?",
+            "meaning": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?",
+            "vietnamese": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "不好意思，我已经出门了。我回家后，就给你打电话，好吗？",
+            "pinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le. Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà, hǎo ma?",
+            "meaning": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?",
+            "vietnamese": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?"
+          },
+          {
+            "speaker": "小林",
+            "role": "小林",
+            "chinese": "好的，很感谢！那我等你的电话。",
+            "pinyin": "Hǎo de, hěn gǎnxiè! Nà wǒ děng nǐ de diànhuà.",
+            "meaning": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé.",
+            "vietnamese": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé."
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 3: Trường mình có một vạn sinh viên! (课文三 我们学校有一万名学生啊！)",
+        "lines": [
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "我们学校有一万名学生啊！",
+            "pinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuésheng a!",
+            "meaning": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!",
+            "vietnamese": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "是啊，我也听说了。",
+            "pinyin": "Shì a, wǒ yě tīngshuō le.",
+            "meaning": "Đúng vậy, mình cũng nghe nói rồi.",
+            "vietnamese": "Đúng vậy, mình cũng nghe nói rồi."
+          },
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "你是怎么知道的？",
+            "pinyin": "Nǐ shì zěnme zhīdào de?",
+            "meaning": "Bạn biết bằng cách nào thế?",
+            "vietnamese": "Bạn biết bằng cách nào thế?"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "在网上说的，网上还说我们学校有三百多名外国学生呢。",
+            "pinyin": "Zài wǎngshang shuō de, wǎngshang hái shuō wǒmen xuéxiào yǒu sānbǎi duō míng wàiguó xuésheng ne.",
+            "meaning": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+            "vietnamese": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ."
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "真的吗？我们学校真大啊！",
+            "pinyin": "Zhēn de ma? Wǒmen xuéxiào zhēn dà a!",
+            "meaning": "Thật không? Trường chúng ta to thật đấy!",
+            "vietnamese": "Thật không? Trường chúng ta to thật đấy!"
+          },
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "是啊，那边就有一间新教室，我们去看一下吧。",
+            "pinyin": "Shì a, nàbian jiù yǒu yì jiān xīn jiàoshì, wǒmen qù kàn yíxià ba.",
+            "meaning": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi.",
+            "vietnamese": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi."
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "好的，走吧。",
+            "pinyin": "Hǎo de, zǒu ba.",
+            "meaning": "Được rồi, đi thôi.",
+            "vietnamese": "Được rồi, đi thôi."
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 4: Tuần trước đi Bắc Kinh ăn vịt quay (课文四 上周去北京玩了)",
+        "lines": [
+          {
+            "speaker": "Đoạn văn",
+            "role": "Đoạn văn",
+            "chinese": "小林和小李上周去北京玩了。",
+            "pinyin": "Xiǎolín hé Xiǎolǐ shàngzhōu qù Běijīng wán le.",
+            "meaning": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi.",
+            "vietnamese": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi."
+          },
+          {
+            "speaker": "Đoạn văn",
+            "role": "Đoạn văn",
+            "chinese": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+            "pinyin": "Xiǎolín de jiějie qù jiē tāmen, hái qǐng tāmen chī le Běijīng kǎoyā.",
+            "meaning": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+            "vietnamese": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh."
+          },
+          {
+            "speaker": "Đoạn văn",
+            "role": "Đoạn văn",
+            "chinese": "姐姐给他们介绍了很多北京的地方。",
+            "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+            "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+            "vietnamese": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh."
+          },
+          {
+            "speaker": "Đoạn văn",
+            "role": "Đoạn văn",
+            "chinese": "他们的中文不太好，有时不太懂姐姐的意思。",
+            "pinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+            "meaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+            "vietnamese": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái."
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "你是第一次来北京吗？",
+        "pinyin": "Nǐ shì dì-yī cì lái Běijīng ma?",
+        "meaning": "Bạn là lần đầu tiên đến Bắc Kinh à?",
+        "vietnamese": "Bạn là lần đầu tiên đến Bắc Kinh à?"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "是的，是第一次来北京旅游的。",
+        "pinyin": "Shì de, shì dì-yī cì lái Běijīng lǚyóu de.",
+        "meaning": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy.",
+        "vietnamese": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy."
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "你去故宫了吗？",
+        "pinyin": "Nǐ qù Gùgōng le ma?",
+        "meaning": "Bạn đã đi Cố Cung chưa?",
+        "vietnamese": "Bạn đã đi Cố Cung chưa?"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "没有，我想明天去。",
+        "pinyin": "Méiyǒu, wǒ xiǎng míngtiān qù.",
+        "meaning": "Chưa, tôi định ngày mai đi.",
+        "vietnamese": "Chưa, tôi định ngày mai đi."
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "北京很好玩，喜欢旅游的人都喜欢这里。",
+        "pinyin": "Běijīng hěn hǎowán, xǐhuan lǚyóu de rén dōu xǐhuan zhèlǐ.",
+        "meaning": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này.",
+        "vietnamese": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này."
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "太好了！谢谢你的介绍。",
+        "pinyin": "Tài hǎo le! Xièxie nǐ de jièshào.",
+        "meaning": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn.",
+        "vietnamese": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn."
+      },
+      {
+        "speaker": "小林",
+        "role": "小林",
+        "chinese": "小丽，你好！我想请你帮个忙。",
+        "pinyin": "Xiǎolì, nǐ hǎo! Wǒ xiǎng qǐng nǐ bāng ge máng.",
+        "meaning": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc.",
+        "vietnamese": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc."
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "好啊，小林。你说。",
+        "pinyin": "Hǎo a, Xiǎolín. Nǐ shuō.",
+        "meaning": "Được thôi, Tiểu Lâm. Bạn nói đi.",
+        "vietnamese": "Được thôi, Tiểu Lâm. Bạn nói đi."
+      },
+      {
+        "speaker": "小林",
+        "role": "小林",
+        "chinese": "我来北京旅游了。我不知道去哪里玩，你能帮我吗？",
+        "pinyin": "Wǒ lái Běijīng lǚyóu le. Wǒ bù zhīdào qù nǎlǐ wán, nǐ néng bāng wǒ ma?",
+        "meaning": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?",
+        "vietnamese": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "不好意思，我已经出门了。我回家后，就给你打电话，好吗？",
+        "pinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le. Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà, hǎo ma?",
+        "meaning": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?",
+        "vietnamese": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?"
+      },
+      {
+        "speaker": "小林",
+        "role": "小林",
+        "chinese": "好的，很感谢！那我等你的电话。",
+        "pinyin": "Hǎo de, hěn gǎnxiè! Nà wǒ děng nǐ de diànhuà.",
+        "meaning": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé.",
+        "vietnamese": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé."
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "我们学校有一万名学生啊！",
+        "pinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuésheng a!",
+        "meaning": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!",
+        "vietnamese": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "是啊，我也听说了。",
+        "pinyin": "Shì a, wǒ yě tīngshuō le.",
+        "meaning": "Đúng vậy, mình cũng nghe nói rồi.",
+        "vietnamese": "Đúng vậy, mình cũng nghe nói rồi."
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "你是怎么知道的？",
+        "pinyin": "Nǐ shì zěnme zhīdào de?",
+        "meaning": "Bạn biết bằng cách nào thế?",
+        "vietnamese": "Bạn biết bằng cách nào thế?"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "在网上说的，网上还说我们学校有三百多名外国学生呢。",
+        "pinyin": "Zài wǎngshang shuō de, wǎngshang hái shuō wǒmen xuéxiào yǒu sānbǎi duō míng wàiguó xuésheng ne.",
+        "meaning": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+        "vietnamese": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ."
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "真的吗？我们学校真大啊！",
+        "pinyin": "Zhēn de ma? Wǒmen xuéxiào zhēn dà a!",
+        "meaning": "Thật không? Trường chúng ta to thật đấy!",
+        "vietnamese": "Thật không? Trường chúng ta to thật đấy!"
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "是啊，那边就有一间新教室，我们去看一下吧。",
+        "pinyin": "Shì a, nàbian jiù yǒu yì jiān xīn jiàoshì, wǒmen qù kàn yíxià ba.",
+        "meaning": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi.",
+        "vietnamese": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi."
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "好的，走吧。",
+        "pinyin": "Hǎo de, zǒu ba.",
+        "meaning": "Được rồi, đi thôi.",
+        "vietnamese": "Được rồi, đi thôi."
+      },
+      {
+        "speaker": "Đoạn văn",
+        "role": "Đoạn văn",
+        "chinese": "小林和小李上周去北京玩了。",
+        "pinyin": "Xiǎolín hé Xiǎolǐ shàngzhōu qù Běijīng wán le.",
+        "meaning": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi.",
+        "vietnamese": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi."
+      },
+      {
+        "speaker": "Đoạn văn",
+        "role": "Đoạn văn",
+        "chinese": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+        "pinyin": "Xiǎolín de jiějie qù jiē tāmen, hái qǐng tāmen chī le Běijīng kǎoyā.",
+        "meaning": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+        "vietnamese": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh."
+      },
+      {
+        "speaker": "Đoạn văn",
+        "role": "Đoạn văn",
+        "chinese": "姐姐给他们介绍了很多北京的地方。",
+        "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+        "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+        "vietnamese": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh."
+      },
+      {
+        "speaker": "Đoạn văn",
+        "role": "Đoạn văn",
+        "chinese": "他们的中文不太好，有时不太懂姐姐的意思。",
+        "pinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+        "meaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+        "vietnamese": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái."
+      }
+    ],
+    "sentenceBank": [
+      {
+        "id": "sb16_1",
+        "hanzi": "我是第一次来北京旅游的。",
+        "chinese": "我是第一次来北京旅游的。",
+        "pinyin": "Wǒ shì dì-yī cì lái Běijīng lǚyóu de.",
+        "vietnamese": "Tôi là lần đầu tiên đến Bắc Kinh du lịch.",
+        "meaning": "Tôi là lần đầu tiên đến Bắc Kinh du lịch.",
+        "hint": "Cấu trúc 是……的"
+      },
+      {
+        "id": "sb16_2",
+        "hanzi": "你去故宫了吗？— 没有，我想明天去。",
+        "chinese": "你去故宫了吗？— 没有，我想明天去。",
+        "pinyin": "Nǐ qù Gùgōng le ma? — Méiyǒu, wǒ xiǎng míngtiān qù.",
+        "vietnamese": "Bạn đã đi Cố Cung chưa? — Chưa, tôi định ngày mai đi.",
+        "meaning": "Bạn đã đi Cố Cung chưa? — Chưa, tôi định ngày mai đi.",
+        "hint": "故宫"
+      },
+      {
+        "id": "sb16_3",
+        "hanzi": "我想请你帮个忙。",
+        "chinese": "我想请你帮个忙。",
+        "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng.",
+        "vietnamese": "Mình muốn nhờ bạn giúp một việc.",
+        "meaning": "Mình muốn nhờ bạn giúp một việc.",
+        "hint": "Câu kiêm ngữ 请 + 帮个忙"
+      },
+      {
+        "id": "sb16_4",
+        "hanzi": "不好意思，我已经出门了。",
+        "chinese": "不好意思，我已经出门了。",
+        "pinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le.",
+        "vietnamese": "Ngại quá, mình đã ra ngoài rồi.",
+        "meaning": "Ngại quá, mình đã ra ngoài rồi.",
+        "hint": "不好意思"
+      },
+      {
+        "id": "sb16_5",
+        "hanzi": "我回家后，就给你打电话，好吗？",
+        "chinese": "我回家后，就给你打电话，好吗？",
+        "pinyin": "Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà, hǎo ma?",
+        "vietnamese": "Sau khi về nhà mình sẽ gọi điện cho bạn ngay, được không?",
+        "meaning": "Sau khi về nhà mình sẽ gọi điện cho bạn ngay, được không?",
+        "hint": "Phó từ 就 nối tiếp"
+      },
+      {
+        "id": "sb16_6",
+        "hanzi": "我们学校有一万多名学生。",
+        "chinese": "我们学校有一万多名学生。",
+        "pinyin": "Wǒmen xuéxiào yǒu yí wàn duō míng xuésheng.",
+        "vietnamese": "Trường chúng tôi có hơn một vạn sinh viên.",
+        "meaning": "Trường chúng tôi có hơn một vạn sinh viên.",
+        "hint": "Số tròn chục + 多 + 名"
+      },
+      {
+        "id": "sb16_7",
+        "hanzi": "网上还说我们学校有三百多名外国学生呢。",
+        "chinese": "网上还说我们学校有三百多名外国学生呢。",
+        "pinyin": "Wǎngshang hái shuō wǒmen xuéxiào yǒu sānbǎi duō míng wàiguó xuésheng ne.",
+        "vietnamese": "Trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+        "meaning": "Trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+        "hint": "网上 / 三百多名"
+      },
+      {
+        "id": "sb16_8",
+        "hanzi": "那边就有一间新教室，我们去看一下吧。",
+        "chinese": "那边就有一间新教室，我们去看一下吧。",
+        "pinyin": "Nàbian jiù yǒu yì jiān xīn jiàoshì, wǒmen qù kàn yíxià ba.",
+        "vietnamese": "Bên kia có ngay một phòng học mới, chúng ta qua xem một chút đi.",
+        "meaning": "Bên kia có ngay một phòng học mới, chúng ta qua xem một chút đi.",
+        "hint": "一间教室"
+      },
+      {
+        "id": "sb16_9",
+        "hanzi": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+        "chinese": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+        "pinyin": "Xiǎolín de jiějie qù jiē tāmen, hái qǐng tāmen chī le Běijīng kǎoyā.",
+        "vietnamese": "Chị gái Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+        "meaning": "Chị gái Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+        "hint": "北京烤鸭"
+      },
+      {
+        "id": "sb16_10",
+        "hanzi": "姐姐给他们介绍了很多北京的地方。",
+        "chinese": "姐姐给他们介绍了很多北京的地方。",
+        "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+        "vietnamese": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+        "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+        "hint": "给 + Ai + 介绍"
+      },
+      {
+        "id": "sb16_11",
+        "hanzi": "他们的中文不太好，有时不太懂姐姐的意思。",
+        "chinese": "他们的中文不太好，有时不太懂姐姐的意思。",
+        "pinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+        "vietnamese": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+        "meaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+        "hint": "有时 / 懂 / 意思"
+      },
+      {
+        "id": "sb16_12",
+        "hanzi": "我们不是坐飞机来的。",
+        "chinese": "我们不是坐飞机来的。",
+        "pinyin": "Wǒmen bú shì zuò fēijī lái de.",
+        "vietnamese": "Chúng tôi không phải đi bằng máy bay đến đây.",
+        "meaning": "Chúng tôi không phải đi bằng máy bay đến đây.",
+        "hint": "Phủ định 不是……的"
+      },
+      {
+        "id": "sb16_13",
+        "hanzi": "老师让我写汉字，妈妈不让我去玩儿。",
+        "chinese": "老师让我写汉字，妈妈不让我去玩儿。",
+        "pinyin": "Lǎoshī ràng wǒ xiě Hànzì, māma bú ràng wǒ qù wánr.",
+        "vietnamese": "Thầy giáo bảo tôi viết chữ Hán, mẹ không cho tôi đi chơi.",
+        "meaning": "Thầy giáo bảo tôi viết chữ Hán, mẹ không cho tôi đi chơi.",
+        "hint": "Câu kiêm ngữ với 让"
+      },
+      {
+        "id": "sb16_14",
+        "hanzi": "我买了两斤多水果，骑车二十分钟就到了。",
+        "chinese": "我买了两斤多水果，骑车二十分钟就到了。",
+        "pinyin": "Wǒ mǎi le liǎng jīn duō shuǐguǒ, qíchē èrshí fēnzhōng jiù dào le.",
+        "vietnamese": "Tôi mua hơn 2 cân tàu hoa quả, đạp xe 20 phút là tới rồi.",
+        "meaning": "Tôi mua hơn 2 cân tàu hoa quả, đạp xe 20 phút là tới rồi.",
+        "hint": "两斤多 + 就"
+      },
+      {
+        "id": "sb16_15",
+        "hanzi": "我马上就来，再等一会儿就好了。",
+        "chinese": "我马上就来，再等一会儿就好了。",
+        "pinyin": "Wǒ mǎshàng jiù lái, zài děng yíhuìr jiù hǎo le.",
+        "vietnamese": "Tôi đến ngay lập tức đây, đợi thêm một lát nữa là xong ngay.",
+        "meaning": "Tôi đến ngay lập tức đây, đợi thêm một lát nữa là xong ngay.",
+        "hint": "马上就..."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dùng cấu trúc “是……的” để nói \"Chúng tôi KHÔNG PHẢI đi bằng máy bay đến đây\":",
+        "options": [
+          "我们不坐飞机来的。",
+          "我们不是坐飞机来的。",
+          "我们没是坐飞机来的。",
+          "我们是坐飞机不来的。"
+        ],
+        "answerIndex": 1,
+        "explanation": "Trong câu phủ định với cấu trúc nhấn mạnh 是……的, KHÔNG ĐƯỢC lược bỏ 是: 我们不是坐飞机来的。"
+      },
+      {
+        "question": "Chọn vị trí ĐÚNG của chữ 多 để nói \"hơn 3 tiếng đồng hồ\" (số không tròn chục):",
+        "options": [
+          "三多个小时",
+          "三个多小时",
+          "多三个小时",
+          "三个小时多"
+        ],
+        "answerIndex": 1,
+        "explanation": "Khi số lượng KHÔNG tròn chục (như 3), 多 đứng SAU lượng từ: 三个多小时."
+      },
+      {
+        "question": "Chọn vị trí ĐÚNG của chữ 多 để nói \"hơn 20 học sinh\" (số tròn chục):",
+        "options": [
+          "二十个多学生",
+          "二十多个学生",
+          "多二十个学生",
+          "二十学生多个"
+        ],
+        "answerIndex": 1,
+        "explanation": "Khi số lượng TRÒN CHỤC (10, 20, 100...), 多 đứng TRƯỚC lượng từ: 二十多个学生."
+      },
+      {
+        "question": "Câu kiêm ngữ nào diễn đạt ĐÚNG nghĩa \"Mẹ không cho tôi đi chơi\"?",
+        "options": [
+          "妈妈不让我去玩儿。",
+          "妈妈让我不去玩儿。",
+          "妈妈不使我去玩儿。",
+          "妈妈没请我去玩儿。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Câu kiêm ngữ phủ định đặt 不 trước động từ sai khiến thứ nhất: 妈妈不让我去玩儿。"
+      },
+      {
+        "question": "Trong các câu sau, câu nào dùng ĐÚNG động từ ly hợp 帮忙?",
+        "options": [
+          "你能帮忙我吗？",
+          "我想请你帮个忙。",
+          "他帮忙了我很多。",
+          "你可以帮忙我看一下吗？"
+        ],
+        "answerIndex": 1,
+        "explanation": "帮忙 là động từ ly hợp không mang tân ngữ trực tiếp phía sau; muốn nói \"giúp một việc\" tách thành 帮个忙 (hoặc dùng 帮我)."
+      },
+      {
+        "question": "Phó từ 就 trong câu \"骑车20分钟就到了。\" biểu thị sắc thái gì?",
+        "options": [
+          "Thời gian rất dài",
+          "Thời gian ngắn / đến rất nhanh (\"là đã tới\")",
+          "Sự thỏa hiệp miễn cưỡng",
+          "Phủ định hành động"
+        ],
+        "answerIndex": 1,
+        "explanation": "就 đặt sau cụm thời gian/số lượng biểu thị thời gian ngắn hoặc số lượng ít (\"chỉ mất 20 phút là tới rồi\")."
+      },
+      {
+        "question": "Động từ sai khiến nào thiên về văn viết, thường đi với cảm xúc/khái niệm trừu tượng (VD: \"Chuyện này khiến tôi rất vui\")?",
+        "options": [
+          "叫",
+          "请",
+          "使",
+          "问"
+        ],
+        "answerIndex": 2,
+        "explanation": "使 (shǐ) thường dùng trong văn viết đi với tính từ/cảm xúc trừu tượng: 这件事使我很高兴。"
+      },
+      {
+        "question": "Cụm \"不好意思，我已经出门了。\" có nghĩa là gì?",
+        "options": [
+          "Không có ý nghĩa gì, tôi đã ra ngoài rồi.",
+          "Thật ngại quá, tôi đã ra ngoài rồi.",
+          "Đừng khách sáo, tôi sắp ra ngoài rồi.",
+          "Xin hỏi, bạn đã ra ngoài chưa?"
+        ],
+        "answerIndex": 1,
+        "explanation": "不好意思 (bù hǎoyìsi) = thật ngại quá, xin lỗi (khi từ chối hoặc làm phiền ai)."
+      },
+      {
+        "question": "Để nói \"Chị gái giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh\", dùng cấu trúc nào?",
+        "options": [
+          "姐姐介绍给他们很多北京的地方。",
+          "姐姐给他们介绍了很多北京的地方。",
+          "姐姐在他们介绍了北京的地方。",
+          "姐姐让介绍他们北京的地方。"
+        ],
+        "answerIndex": 1,
+        "explanation": "Cấu trúc chuẩn trong slide: [S + 给 + Ai + 介绍 + Cái gì] -> 姐姐给他们介绍了很多北京的地方。"
+      },
+      {
+        "question": "Lượng từ nào dùng trang trọng cho người trong câu \"我们学校有一万___学生\"?",
+        "options": [
+          "间 (jiān)",
+          "次 (cì)",
+          "名 (míng)",
+          "本 (běn)"
+        ],
+        "answerIndex": 2,
+        "explanation": "名 (míng) là lượng từ trang trọng chuyên dùng đếm người (一名学生, 一万名学生)."
+      }
     ]
   }
 ];
@@ -22099,7 +23346,26 @@ window.__EMBEDDED_LESSONS__ = [
 // Mã hóa chuẩn UTF-8 Tiếng Việt & Hán Tự
 // ==========================================
 
-const DATA_VERSION = 'v6.8_buoi15_official_release';
+const DATA_VERSION = 'v7.0_hsk_40bai_h2_bai1';
+
+const TOTAL_CURRICULUM_LESSONS = 40;
+const HSK_CURRICULUM_GROUPS = [
+  { level: 'H1', label: 'HSK 1', badge: '📕 HSK 1 (15 bài)', start: 1,  end: 15, count: 15, color: 'red' },
+  { level: 'H2', label: 'HSK 2', badge: '📘 HSK 2 (10 bài)', start: 16, end: 25, count: 10, color: 'blue' },
+  { level: 'H3', label: 'HSK 3', badge: '📗 HSK 3 (15 bài)', start: 26, end: 40, count: 15, color: 'emerald' }
+];
+
+function getLessonSlotMeta(id) {
+  const n = Number(id) || 1;
+  if (n <= 15) return { id: n, level: 'H1', levelName: 'HSK 1', lessonNum: n, label: `H1 - Bài ${n}`, shortLabel: `H1·B${n}` };
+  if (n <= 25) return { id: n, level: 'H2', levelName: 'HSK 2', lessonNum: n - 15, label: `H2 - Bài ${n - 15}`, shortLabel: `H2·B${n - 15}` };
+  return { id: n, level: 'H3', levelName: 'HSK 3', lessonNum: n - 25, label: `H3 - Bài ${n - 25}`, shortLabel: `H3·B${n - 25}` };
+}
+
+function formatLessonLabel(id) {
+  return getLessonSlotMeta(id).label;
+}
+
 
 // Global Data State
 let allLessons = [];
@@ -22772,12 +24038,12 @@ async function autoSyncLatestLessons(showFeedback = false) {
     renderLessonSelector();
     renderCurrentLesson();
     if (showFeedback) {
-      alert(`Đã cập nhật thành công! Hiện có ${allLessons.length} buổi học mới nhất.`);
+      alert(`Đã cập nhật thành công! Hiện có ${allLessons.length} bài học mới nhất.`);
     }
   } else if (showFeedback) {
     renderLessonSelector();
     renderCurrentLesson();
-    alert(`Ứng dụng đã ở phiên bản mới nhất (${allLessons.length} buổi học)!`);
+    alert(`Ứng dụng đã ở phiên bản mới nhất (${allLessons.length} bài học)!`);
   }
 }
 
@@ -22823,7 +24089,7 @@ async function loadData() {
   }
 
   // 3. Fallback built-in lessons và tự động nâng cấp nếu built-in nhiều từ hơn cache
-  const builtInLessons = [getDefaultLesson1(), getDefaultLesson2(), getDefaultLesson3(), getDefaultLesson4(), getDefaultLesson5(), getDefaultLesson6(), getDefaultLesson7(), getDefaultLesson8(), getDefaultLesson9(), getDefaultLesson10(), getDefaultLesson11(), getDefaultLesson12(), getDefaultLesson13(), getDefaultLesson14(), getDefaultLesson15()];
+  const builtInLessons = [getDefaultLesson1(), getDefaultLesson2(), getDefaultLesson3(), getDefaultLesson4(), getDefaultLesson5(), getDefaultLesson6(), getDefaultLesson7(), getDefaultLesson8(), getDefaultLesson9(), getDefaultLesson10(), getDefaultLesson11(), getDefaultLesson12(), getDefaultLesson13(), getDefaultLesson14(), getDefaultLesson15(), getDefaultLesson16()];
   if (!allLessons || allLessons.length === 0) {
     allLessons = builtInLessons;
   } else {
@@ -23216,29 +24482,32 @@ function renderLessonSelector() {
   const select = document.getElementById('lessonSelect');
   select.innerHTML = '';
 
-  // Đặt mục Sổ tay Quy tắc Tổng hợp (Viết - Phát âm - Ngữ pháp - In PDF) ngay trong cùng danh sách các buổi
   const handbookOpt = document.createElement('option');
   handbookOpt.value = 'rules_handbook';
-  handbookOpt.textContent = `📚 Sổ tay Quy tắc Tổng hợp (Buổi 1–${allLessons.length} • Có PDF)`;
+  handbookOpt.textContent = `📚 Sổ tay Quy tắc Tổng hợp (${allLessons.length}/${TOTAL_CURRICULUM_LESSONS} bài • Có PDF)`;
   select.appendChild(handbookOpt);
 
-  allLessons.forEach(lesson => {
-    const opt = document.createElement('option');
-    opt.value = lesson.id;
-    const shortTitle = lesson.title.includes(':') ? lesson.title.split(':')[1].trim() : lesson.title;
-    opt.textContent = `Buổi ${lesson.id}: ${shortTitle}`;
-    if (lesson.id === currentLessonId) opt.selected = true;
-    select.appendChild(opt);
+  HSK_CURRICULUM_GROUPS.forEach(group => {
+    const og = document.createElement('optgroup');
+    og.label = group.badge;
+    for (let slot = group.start; slot <= group.end; slot++) {
+      const lesson = allLessons.find(l => l.id === slot);
+      const meta = getLessonSlotMeta(slot);
+      const opt = document.createElement('option');
+      if (lesson) {
+        opt.value = lesson.id;
+        const shortTitle = lesson.title.includes(':') ? lesson.title.split(':').slice(1).join(':').trim() : lesson.title;
+        opt.textContent = `${meta.label}: ${shortTitle}`;
+        if (lesson.id === currentLessonId) opt.selected = true;
+      } else {
+        opt.value = `empty_${slot}`;
+        opt.textContent = `${meta.label} (Chưa nạp slide)`;
+        opt.disabled = true;
+      }
+      og.appendChild(opt);
+    }
+    select.appendChild(og);
   });
-
-  const totalSlots = 55;
-  for (let i = allLessons.length + 1; i <= totalSlots; i++) {
-    const opt = document.createElement('option');
-    opt.value = `empty_${i}`;
-    opt.textContent = `Buổi ${i} (Chưa nạp slide)`;
-    opt.disabled = true;
-    select.appendChild(opt);
-  }
 
   select.onchange = (e) => {
     stopAllAudio();
@@ -23259,7 +24528,8 @@ function renderLessonSelector() {
     }
   };
 
-  document.getElementById('modalLessonCount').textContent = `${allLessons.length} / 55 buổi`;
+  const countEl = document.getElementById('modalLessonCount');
+  if (countEl) countEl.textContent = `${allLessons.length} / ${TOTAL_CURRICULUM_LESSONS} bài`;
 }
 
 function getCurrentLesson() {
@@ -23270,7 +24540,7 @@ function renderCurrentLesson() {
   const lesson = getCurrentLesson();
   if (!lesson) return;
 
-  document.getElementById('bannerLessonBadge').textContent = `Buổi ${lesson.id}`;
+  document.getElementById('bannerLessonBadge').textContent = `${formatLessonLabel(lesson.id)}`;
   document.getElementById('bannerTitle').textContent = lesson.title;
   document.getElementById('bannerSubtitle').textContent = lesson.subtitle || '';
   document.getElementById('bannerTheme').textContent = lesson.theme || '';
@@ -23558,7 +24828,7 @@ function renderFlashcards(vocabList, defaultLessonId = 1, isStarredView = false)
         <!-- FRONT -->
         <div class="flip-card-front bg-white p-6 border ${starred ? 'border-amber-400 ring-1 ring-amber-200' : 'border-chineseBorder'} rounded-2xl flex flex-col items-center justify-between">
           <div class="w-full flex items-center justify-between text-xs text-slate-500">
-            <span class="font-bold text-chineseRed bg-red-50 px-2.5 py-0.5 rounded border border-red-100">${isStarredView ? `Buổi ${itemLessonId}` : `#${index + 1}`}</span>
+            <span class="font-bold text-chineseRed bg-red-50 px-2.5 py-0.5 rounded border border-red-100">${isStarredView ? `${formatLessonLabel(itemLessonId)}` : `#${index + 1}`}</span>
             <div class="flex items-center gap-2">
               <span class="italic font-medium">${item.pos || 'từ vựng'}</span>
               <button type="button" onclick="event.stopPropagation(); toggleStarVocab(${itemLessonId}, '${item.word}')" class="w-7 h-7 rounded-lg ${starred ? 'bg-amber-100 text-amber-500' : 'bg-slate-100 text-slate-400 hover:text-amber-500'} flex items-center justify-center transition" title="${starred ? 'Bỏ khỏi Sổ tay từ khó' : 'Lưu vào Sổ tay từ khó & Ôn SRS'}">
@@ -23724,7 +24994,7 @@ function nextSrsCardInQueue() {
         <div class="text-4xl">🏆</div>
         <div class="text-lg font-black text-emerald-700">Tuyệt vời! Bạn đã hoàn thành toàn bộ thẻ cần ôn tập hôm nay!</div>
         <p class="text-xs text-slate-500 max-w-md mx-auto">
-          Bạn có thể gắn sao <strong>⭐</strong> thêm các từ khó ở mục Thẻ lật, hoặc chuyển sang chế độ <strong>"Ôn nhanh toàn bộ Buổi hiện tại"</strong> ở góc trên để luyện thêm nhé!
+          Bạn có thể gắn sao <strong>⭐</strong> thêm các từ khó ở mục Thẻ lật, hoặc chuyển sang chế độ <strong>"Ôn nhanh toàn bộ Bài hiện tại"</strong> ở góc trên để luyện thêm nhé!
         </p>
       </div>
     `;
@@ -23747,13 +25017,13 @@ function nextSrsCardInQueue() {
 
   if (srsPromptMode === 'meaning_front') {
     frontEl.innerHTML = `
-      <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">Buổi ${currentSrsCard._lessonId} • Hãy nhớ lại Chữ Hán &amp; Pinyin của từ có nghĩa:</div>
+      <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">${formatLessonLabel(currentSrsCard._lessonId)} • Hãy nhớ lại Chữ Hán &amp; Pinyin của từ có nghĩa:</div>
       <div class="text-2xl sm:text-3xl font-black text-slate-900 mt-2">${currentSrsCard.meaning}</div>
       <div class="text-xs text-slate-500 mt-1">Loại từ: ${currentSrsCard.pos || '—'} • Hán-Việt gợi ý: <strong>${currentSrsCard.hanviet || '—'}</strong></div>
     `;
   } else if (srsPromptMode === 'audio_front') {
     frontEl.innerHTML = `
-      <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">Buổi ${currentSrsCard._lessonId} • Nghe phát âm và nhớ lại Chữ Hán + Nghĩa:</div>
+      <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">${formatLessonLabel(currentSrsCard._lessonId)} • Nghe phát âm và nhớ lại Chữ Hán + Nghĩa:</div>
       <div class="pt-2">
         <button type="button" onclick="playTTS('${currentSrsCard.word}')" class="w-20 h-20 rounded-full bg-gradient-to-tr from-indigo-600 to-violet-500 text-white text-2xl shadow-lg hover:scale-105 transition inline-flex items-center justify-center">
           <i class="fa-solid fa-volume-high"></i>
@@ -23764,7 +25034,7 @@ function nextSrsCardInQueue() {
     setTimeout(() => { if (currentSrsCard) playTTS(currentSrsCard.word); }, 180);
   } else {
     frontEl.innerHTML = `
-      <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">Buổi ${currentSrsCard._lessonId} • Nhìn mặt chữ Hán nhớ lại Pinyin &amp; Nghĩa:</div>
+      <div class="text-xs font-bold uppercase tracking-wider text-indigo-600">${formatLessonLabel(currentSrsCard._lessonId)} • Nhìn mặt chữ Hán nhớ lại Pinyin &amp; Nghĩa:</div>
       <div class="text-5xl sm:text-6xl font-black chinese-char text-slate-900 py-2">${currentSrsCard.word}</div>
     `;
   }
@@ -25160,7 +26430,7 @@ function renderDialogue(dialogue, vocabList = [], lessonId = 1) {
   } else {
     // Fallback if no sections
     if (!dialogue || dialogue.length === 0) {
-      container.innerHTML = `<div class="text-center py-6 text-slate-400">Chưa có nội dung bài khóa cho buổi học này!</div>`;
+      container.innerHTML = `<div class="text-center py-6 text-slate-400">Chưa có nội dung bài khóa cho bài học này!</div>`;
     } else {
       dialogue.forEach(line => {
         const viMeaning = line.meaning || line.vietnamese || '';
@@ -25195,7 +26465,7 @@ function renderDialogue(dialogue, vocabList = [], lessonId = 1) {
   const readingLabel = document.getElementById('extendedReadingLabel');
   const readingChars = document.getElementById('extendedReadingChars');
   if (readingLabel) {
-    readingLabel.textContent = `Từ vựng & Chữ Hán cốt lõi Buổi ${lessonId} (Thử nhìn mặt chữ tự đọc rồi bấm vào để kiểm tra phát âm):`;
+    readingLabel.textContent = `Từ vựng & Chữ Hán cốt lõi ${formatLessonLabel(lessonId)} (Thử nhìn mặt chữ tự đọc rồi bấm vào để kiểm tra phát âm):`;
   }
   if (readingChars) {
     readingChars.innerHTML = vocabList.map(v => `
@@ -25215,7 +26485,7 @@ function initDialogueMasteryView() {
   if (!lesson) return;
 
   const titleEl = document.getElementById('dlgMasteryLessonTitle');
-  if (titleEl) titleEl.textContent = `Buổi ${lesson.id}: ${lesson.title}`;
+  if (titleEl) titleEl.textContent = `${formatLessonLabel(lesson.id)}: ${lesson.title}`;
 
   const secSelect = document.getElementById('dlgMasterySectionSelect');
   const sections = (lesson.dialogueSections && lesson.dialogueSections.length > 0)
@@ -25737,7 +27007,7 @@ function renderDialogueClozeView() {
   }
 
   if (dlgClozeItems.length === 0) {
-    container.innerHTML = `<div class="py-8 text-center text-slate-400 text-sm">Chưa có dữ liệu hội thoại cho buổi học này!</div>`;
+    container.innerHTML = `<div class="py-8 text-center text-slate-400 text-sm">Chưa có dữ liệu hội thoại cho bài học này!</div>`;
     return;
   }
 
@@ -25948,7 +27218,7 @@ function initDialogueHskListening(forceNew = false, autoPlayFirst = false) {
     }
   });
 
-  // Dự phòng cho buổi học chưa có hội thoại: tạo đề nghe từ vựng & câu ví dụ
+  // Dự phòng cho bài học chưa có hội thoại: tạo đề nghe từ vựng & câu ví dụ
   if (candidateQuestions.length === 0 && vocabPool.length >= 4) {
     vocabPool.slice(0, 6).forEach(v => {
       const distractors = vocabPool.filter(w => w.word !== v.word).sort(() => Math.random() - 0.5).slice(0, 3);
@@ -25984,7 +27254,7 @@ function renderCurrentHskListeningQuestion(autoPlay = false) {
   if (!stage) return;
 
   if (!dlgHskQuestions || dlgHskQuestions.length === 0) {
-    stage.innerHTML = `<div class="py-8 text-center text-slate-400 text-sm">Chưa đủ dữ liệu tạo bài nghe HSK cho buổi học này!</div>`;
+    stage.innerHTML = `<div class="py-8 text-center text-slate-400 text-sm">Chưa đủ dữ liệu tạo bài nghe HSK cho bài học này!</div>`;
     return;
   }
 
@@ -26196,7 +27466,7 @@ function getGameSentencePool() {
         hanzi,
         pinyin: s.pinyin || '',
         vietnamese,
-        hint: s.hint || `Mẫu câu Buổi ${ls.id}`,
+        hint: s.hint || `Mẫu câu ${formatLessonLabel(ls.id)}`,
         lessonId: ls.id
       });
     });
@@ -26211,7 +27481,7 @@ function getGameSentencePool() {
         hanzi,
         pinyin: d.pinyin || '',
         vietnamese,
-        hint: `Hội thoại Buổi ${ls.id} (${d.sectionTitle || 'Bài khóa'})`,
+        hint: `Hội thoại ${formatLessonLabel(ls.id)} (${d.sectionTitle || 'Bài khóa'})`,
         lessonId: ls.id
       });
     });
@@ -26228,7 +27498,7 @@ function getGameQuizPool() {
       const ansIdx = getNormalizedQuizAnswerIndex(q);
       if (q.question && opts.length >= 2) {
         pool.push({
-          question: `[Buổi ${ls.id}] ${q.question}`,
+          question: `[${formatLessonLabel(ls.id)}] ${q.question}`,
           options: opts,
           answerIndex: ansIdx,
           explanation: q.explanation || ''
@@ -26298,7 +27568,7 @@ function updateGameBankStatsUI() {
   const vocabCount = getGameVocabPool().length;
   const sentCount = getGameSentencePool().length;
   const quizCount = getGameQuizPool().length;
-  const scopeLabel = getGameScope() === 'all' ? `Tất cả ${lessons.length} buổi` : `Buổi ${currentLessonId}`;
+  const scopeLabel = getGameScope() === 'all' ? `Tất cả ${lessons.length} bài` : `${formatLessonLabel(currentLessonId)}`;
   badge.textContent = `${scopeLabel}: ${vocabCount} từ vựng • ${sentCount} câu mẫu • ${quizCount} câu trắc nghiệm chuẩn HSK (Xoay vòng không lặp)`;
 }
 
@@ -26551,7 +27821,7 @@ function initTripleGame() {
   tripleSelectedHanzi = null;
   tripleSelectedPinyin = null;
 
-  const lessonPrefix = getGameScope() === 'all' && tripleCurrentTarget._lessonId ? `[Buổi ${tripleCurrentTarget._lessonId}] ` : '';
+  const lessonPrefix = getGameScope() === 'all' && tripleCurrentTarget._lessonId ? `[${formatLessonLabel(tripleCurrentTarget._lessonId)}] ` : '';
   document.getElementById('triplePromptMeaning').textContent = `${lessonPrefix}${tripleCurrentTarget.meaning}`;
   document.getElementById('triplePromptHanviet').textContent = `Âm Hán-Việt gợi ý: ${tripleCurrentTarget.hanviet || '—'} | Bộ thủ: ${tripleCurrentTarget.radical || '—'} | Câu ${drawn.playedCount}/${drawn.total}`;
   document.getElementById('tripleFeedback').innerHTML = '';
@@ -26680,7 +27950,7 @@ function initDictationGame() {
   };
   selectedToneNumber = null;
 
-  const lessonTag = getGameScope() === 'all' && item._lessonId ? `[Buổi ${item._lessonId}] ` : '';
+  const lessonTag = getGameScope() === 'all' && item._lessonId ? `[${formatLessonLabel(item._lessonId)}] ` : '';
   document.getElementById('dictationCharDisplay').textContent = currentToneTarget.word;
   document.getElementById('dictationMeaningDisplay').textContent = `${lessonTag}Nghĩa: ${currentToneTarget.meaning} (${drawn.playedCount}/${drawn.total})`;
   document.getElementById('dictationPinyinInput').value = '';
@@ -26749,14 +28019,14 @@ function checkDictationPinyinInput() {
   }
 }
 
-// --- GAME 4: SENTENCE BUILDER (SẮP XẾP CHỮ HÁN THÀNH CÂU — NGÂN HÀNG ĐẦY ĐỦ TỪ TẤT CẢ CÁC BUỔI) ---
+// --- GAME 4: SENTENCE BUILDER (SẮP XẾP CHỮ HÁN THÀNH CÂU — NGÂN HÀNG ĐẦY ĐỦ TỪ TẤT CẢ CÁC BÀI) ---
 function buildLessonSentences() {
   const rawPool = getGameSentencePool();
   const puzzles = [];
   rawPool.forEach(s => {
     const tokens = tokenizeChineseSentenceForGame(s.hanzi);
     if (tokens.length >= 3 && tokens.length <= 8) {
-      const prefix = getGameScope() === 'all' && s.lessonId ? `[Buổi ${s.lessonId}] ` : '';
+      const prefix = getGameScope() === 'all' && s.lessonId ? `[${formatLessonLabel(s.lessonId)}] ` : '';
       puzzles.push({
         meaning: `${prefix}${s.vietnamese}`,
         pinyin: s.pinyin,
@@ -26939,7 +28209,7 @@ function buildExpandedQuizQuestions() {
   vocab.forEach(item => {
     const wrongVocab = fisherYatesShuffle(vocab.filter(v => v.word !== item.word)).slice(0, 3);
     if (wrongVocab.length < 3) return;
-    const lessonTag = getGameScope() === 'all' && item._lessonId ? `[Buổi ${item._lessonId}] ` : '';
+    const lessonTag = getGameScope() === 'all' && item._lessonId ? `[${formatLessonLabel(item._lessonId)}] ` : '';
 
     // Type A: Hanzi -> Pinyin + Meaning
     const optsA = fisherYatesShuffle([
@@ -27330,7 +28600,7 @@ function rebuildCustomWritingQuestionsOnly() {
     examQuestions.push({
       type: 'writing',
       lessonId: e.lessonId,
-      section: `Buổi ${e.lessonId} • Viết Chữ Hán & Pinyin (${selectedEntries.length} từ)`,
+      section: `${formatLessonLabel(e.lessonId)} • Viết Chữ Hán & Pinyin (${selectedEntries.length} từ)`,
       vocabItem: v,
       audioWord: v.word,
       question: `Từ nghĩa tiếng Việt "${v.meaning}", hãy tự viết Chữ Hán và viết Pinyin (kèm dấu thanh) vào 2 ô bên dưới:`,
@@ -27353,8 +28623,8 @@ function initExam() {
   const quizPool = lessonsToTest.flatMap(l => l.quiz || []);
 
   document.getElementById('examLessonBadge').textContent = scope === 'all'
-    ? `Tổng hợp (${allLessons.length} buổi)`
-    : `Buổi ${currentLesson.id}: ${currentLesson.title}`;
+    ? `Tổng hợp (${allLessons.length} bài)`
+    : `${formatLessonLabel(currentLesson.id)}: ${currentLesson.title}`;
 
   const customPanel = document.getElementById('examCustomWordsPanel');
   const quickCustomBtn = document.getElementById('btnQuickSelectCustomWords');
@@ -27392,7 +28662,7 @@ function initExam() {
   const shuffledVocab = [...vocabPool].sort(() => Math.random() - 0.5);
 
   if (examMode === 'writing_only') {
-    // Chế độ Chỉ Kiểm tra Viết: Tất cả các từ trong bài (hoặc tối đa 15 từ nếu chọn tất cả các buổi)
+    // Chế độ Chỉ Kiểm tra Viết: Tất cả các từ trong bài (hoặc tối đa 15 từ nếu chọn tất cả các bài)
     const writingWords = scope === 'all' ? shuffledVocab.slice(0, 15) : shuffledVocab;
     writingWords.forEach(v => {
       examQuestions.push({
@@ -28684,8 +29954,8 @@ function submitExam() {
       dateIso: new Date().toISOString(),
       lessonId: scope === 'all' ? 0 : fallbackLessonId,
       lessonTitle: scope === 'all'
-        ? `Tổng hợp (${allLessons.length} buổi)`
-        : `Buổi ${fallbackLessonId}: ${currentLesson ? currentLesson.title.split('(')[0].trim() : ''}`,
+        ? `Tổng hợp (${allLessons.length} bài)`
+        : `${formatLessonLabel(fallbackLessonId)}: ${currentLesson ? currentLesson.title.split('(')[0].trim() : ''}`,
       modeLabel: examMode === 'writing_custom'
         ? `Kiểm tra Viết tự chọn (${examQuestions.length} chữ)`
         : (examMode === 'writing_only' ? 'Kiểm tra Viết chữ Hán (Cả bài)' : 'Đề Toàn diện (Trắc nghiệm + Viết)'),
@@ -29049,7 +30319,7 @@ function rebuildHanziPinyinIndex() {
     chars.forEach(ch => addHanziReadingToMap(map, ch, syl));
   });
 
-  // Bổ sung tự động toàn bộ từ vựng & hội thoại từ tất cả các buổi học (Buổi 1 -> 55)
+  // Bổ sung tự động toàn bộ từ vựng & hội thoại từ tất cả các bài học (Buổi 1 -> 55)
   const indexPair = (hanziText, pinyinText) => {
     const cleanHanzi = Array.from(String(hanziText || '').replace(/[^\u4e00-\u9fff]/g, ''));
     const syls = splitPinyinIntoSyllables(pinyinText);
@@ -29444,7 +30714,7 @@ function initSpeakingSessionForLesson(forceRandomReseed = false) {
   if (!lesson) return;
 
   const badge = document.getElementById('speakingLessonBadge');
-  if (badge) badge.textContent = `Buổi ${lesson.id}: ${lesson.title.split('(')[0].trim()}`;
+  if (badge) badge.textContent = `${formatLessonLabel(lesson.id)}: ${lesson.title.split('(')[0].trim()}`;
 
   if (speakingMode === 'dialogue_lines') {
     const lines = (lesson.dialogue || []).map((d, idx) => ({
@@ -30459,88 +31729,107 @@ function renderProgressDashboard() {
     if (examAvgEl) examAvgEl.textContent = '—';
   }
 
-  // Row 2: 55-Lesson Visual Roadmap
+  // Row 2: 40-Lesson Visual Roadmap (H1: 15 bài • H2: 10 bài • H3: 15 bài)
   const unlockedBadge = document.getElementById('roadmapUnlockedBadge');
   if (unlockedBadge) {
-    unlockedBadge.textContent = `Đã nạp: ${(allLessons || []).length} / 55 buổi`;
+    const h1Done = (allLessons || []).filter(l => l.id >= 1 && l.id <= 15).length;
+    const h2Done = (allLessons || []).filter(l => l.id >= 16 && l.id <= 25).length;
+    const h3Done = (allLessons || []).filter(l => l.id >= 26 && l.id <= 40).length;
+    unlockedBadge.textContent = `Đã nạp: ${(allLessons || []).length} / ${TOTAL_CURRICULUM_LESSONS} bài (H1: ${h1Done}/15 • H2: ${h2Done}/10 • H3: ${h3Done}/15)`;
   }
 
   const roadmapGrid = document.getElementById('roadmap55Grid');
   if (roadmapGrid) {
     const cardsHtml = [];
-    // Đặt ô Sổ tay Quy tắc Tổng hợp & PDF ngay đầu danh sách các buổi học
+    // Ô Sổ tay Quy tắc Tổng hợp & PDF ngay đầu lộ trình
     cardsHtml.push(`
-      <button type="button" onclick="openRulesHandbookTab()" class="p-3.5 rounded-2xl border-2 border-indigo-300 bg-gradient-to-br from-indigo-50 to-amber-50 hover:border-indigo-600 text-left transition flex flex-col justify-between gap-2 shadow-sm hover:shadow-md">
-        <div>
-          <div class="flex items-center justify-between gap-1">
-            <span class="px-2 py-0.5 rounded-md text-[11px] font-black bg-indigo-600 text-white">📚 Sổ tay</span>
-            <span class="text-[10px] font-extrabold text-chineseRed">PDF A4</span>
+      <button type="button" onclick="openRulesHandbookTab()" class="col-span-full p-3.5 rounded-2xl border-2 border-indigo-300 bg-gradient-to-r from-indigo-50 via-white to-amber-50 hover:border-indigo-600 text-left transition flex flex-wrap items-center justify-between gap-2 shadow-sm hover:shadow-md">
+        <div class="flex items-center gap-2.5">
+          <span class="px-2.5 py-1 rounded-lg text-xs font-black bg-indigo-600 text-white">📚 Sổ tay Quy tắc</span>
+          <div>
+            <div class="font-extrabold text-slate-900 text-xs sm:text-sm">Sổ tay Quy tắc Tổng hợp (H1 - Bài 1 → ${formatLessonLabel((allLessons[allLessons.length - 1] || { id: 1 }).id)})</div>
+            <div class="text-[11px] font-medium text-indigo-800">Phát âm • Quy tắc viết • Ngữ pháp • Bảng chiết tự • Hỗ trợ in PDF A4</div>
           </div>
-          <div class="font-extrabold text-slate-900 text-xs mt-1.5 leading-snug">Sổ tay Quy tắc Tổng hợp (Buổi 1–${(allLessons || []).length})</div>
         </div>
-        <div class="text-[10px] font-bold text-indigo-800 pt-1 border-t border-indigo-200/60 flex items-center justify-between">
-          <span>Viết • Phát âm • Ngữ pháp</span>
-          <i class="fa-solid fa-print text-chineseRed"></i>
-        </div>
+        <span class="px-2.5 py-1 rounded-lg bg-red-50 text-chineseRed text-xs font-extrabold border border-red-200"><i class="fa-solid fa-print mr-1"></i>Xem &amp; In PDF</span>
       </button>
     `);
-    for (let slot = 1; slot <= 55; slot++) {
-      const ls = (allLessons || []).find(l => l.id === slot);
-      if (ls) {
-        const vocabArr = ls.vocabulary || [];
-        const vTotal = Math.max(1, vocabArr.length);
-        let srsReviewed = 0;
-        let spkPassedLesson = 0;
-        vocabArr.forEach(v => {
-          const k = getVocabUniqueKey(ls.id, v.word);
-          if (srsStateMap[k] && srsStateMap[k].reps >= 1) srsReviewed++;
-          const spk = speakingScoresMap[getSpeakingScoreKey(ls.id, v.word)];
-          if (spk && spk.score >= 85) spkPassedLesson++;
-        });
 
-        const lessonExams = examHistoryList.filter(e => e.lessonId === ls.id);
-        const bestLessonExam = lessonExams.length > 0 ? Math.max(...lessonExams.map(e => Number(e.score) || 0)) : null;
+    HSK_CURRICULUM_GROUPS.forEach(group => {
+      const groupLoaded = (allLessons || []).filter(l => l.id >= group.start && l.id <= group.end).length;
+      const tierStyle = group.level === 'H1'
+        ? 'bg-red-50 border-red-200 text-red-900'
+        : (group.level === 'H2' ? 'bg-blue-50 border-blue-200 text-blue-900' : 'bg-emerald-50 border-emerald-200 text-emerald-900');
+      const badgeBg = group.level === 'H1'
+        ? 'bg-red-100 text-red-800'
+        : (group.level === 'H2' ? 'bg-blue-100 text-blue-800' : 'bg-emerald-100 text-emerald-800');
 
-        const srsRatio = srsReviewed / vTotal;
-        const spkRatio = spkPassedLesson / vTotal;
-        const examRatio = bestLessonExam !== null ? (bestLessonExam / 100) : 0;
-        const completionPct = Math.min(100, Math.round((srsRatio * 30 + spkRatio * 35 + examRatio * 35)));
+      cardsHtml.push(`
+        <div class="col-span-full mt-2 px-3.5 py-2 rounded-xl border ${tierStyle} flex items-center justify-between">
+          <span class="font-black text-xs sm:text-sm">${group.badge}</span>
+          <span class="text-[11px] font-extrabold opacity-85">Đã nạp: ${groupLoaded} / ${group.count} bài</span>
+        </div>
+      `);
 
-        const shortTitle = ls.title.includes(':') ? ls.title.split(':')[1].split('(')[0].trim() : ls.title;
-        const isCurrent = ls.id === currentLessonId;
+      for (let slot = group.start; slot <= group.end; slot++) {
+        const meta = getLessonSlotMeta(slot);
+        const ls = (allLessons || []).find(l => l.id === slot);
+        if (ls) {
+          const vocabArr = ls.vocabulary || [];
+          const vTotal = Math.max(1, vocabArr.length);
+          let srsReviewed = 0;
+          let spkPassedLesson = 0;
+          vocabArr.forEach(v => {
+            const k = getVocabUniqueKey(ls.id, v.word);
+            if (srsStateMap[k] && srsStateMap[k].reps >= 1) srsReviewed++;
+            const spk = speakingScoresMap[getSpeakingScoreKey(ls.id, v.word)];
+            if (spk && spk.score >= 85) spkPassedLesson++;
+          });
 
-        cardsHtml.push(`
-          <button type="button" onclick="selectLessonFromRoadmap(${ls.id})" class="p-3.5 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-2 shadow-sm hover:shadow-md ${isCurrent ? 'border-chineseRed bg-red-50/50 ring-2 ring-red-100' : 'border-emerald-200 bg-white hover:border-chineseRed'}">
-            <div>
-              <div class="flex items-center justify-between gap-1">
-                <span class="px-2 py-0.5 rounded-md text-[11px] font-black ${isCurrent ? 'bg-chineseRed text-white' : 'bg-emerald-100 text-emerald-800'}">Buổi ${slot}</span>
-                <span class="text-[10px] font-bold text-slate-500">${vocabArr.length} từ</span>
+          const lessonExams = examHistoryList.filter(e => e.lessonId === ls.id);
+          const bestLessonExam = lessonExams.length > 0 ? Math.max(...lessonExams.map(e => Number(e.score) || 0)) : null;
+
+          const srsRatio = srsReviewed / vTotal;
+          const spkRatio = spkPassedLesson / vTotal;
+          const examRatio = bestLessonExam !== null ? (bestLessonExam / 100) : 0;
+          const completionPct = Math.min(100, Math.round((srsRatio * 30 + spkRatio * 35 + examRatio * 35)));
+
+          const shortTitle = ls.title.includes(':') ? ls.title.split(':').slice(1).join(':').split('(')[0].trim() : ls.title;
+          const isCurrent = ls.id === currentLessonId;
+
+          cardsHtml.push(`
+            <button type="button" onclick="selectLessonFromRoadmap(${ls.id})" class="p-3.5 rounded-2xl border-2 text-left transition flex flex-col justify-between gap-2 shadow-sm hover:shadow-md ${isCurrent ? 'border-chineseRed bg-red-50/50 ring-2 ring-red-100' : 'border-emerald-200 bg-white hover:border-chineseRed'}">
+              <div>
+                <div class="flex items-center justify-between gap-1">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-black ${isCurrent ? 'bg-chineseRed text-white' : badgeBg}">${meta.label}</span>
+                  <span class="text-[10px] font-bold text-slate-500">${vocabArr.length} từ</span>
+                </div>
+                <div class="font-extrabold text-slate-900 text-xs mt-1.5 line-clamp-2 leading-snug">${shortTitle}</div>
               </div>
-              <div class="font-extrabold text-slate-900 text-xs mt-1.5 line-clamp-2 leading-snug">${shortTitle}</div>
-            </div>
-            <div class="space-y-1.5 w-full pt-1">
-              <div class="flex items-center justify-between text-[10px] font-semibold text-slate-600">
-                <span title="Số từ phát âm đạt chuẩn">🎤 ${spkPassedLesson}/${vocabArr.length}</span>
-                <span title="Điểm kiểm tra cao nhất">🏆 ${bestLessonExam !== null ? `${bestLessonExam}đ` : '—'}</span>
+              <div class="space-y-1.5 w-full pt-1">
+                <div class="flex items-center justify-between text-[10px] font-semibold text-slate-600">
+                  <span title="Số từ phát âm đạt chuẩn">🎤 ${spkPassedLesson}/${vocabArr.length}</span>
+                  <span title="Điểm kiểm tra cao nhất">🏆 ${bestLessonExam !== null ? `${bestLessonExam}đ` : '—'}</span>
+                </div>
+                <div class="w-full h-1.5 rounded-full bg-slate-100 overflow-hidden">
+                  <div class="h-full rounded-full ${completionPct >= 80 ? 'bg-emerald-500' : (completionPct >= 30 ? 'bg-amber-500' : 'bg-chineseRed')}" style="width: ${Math.max(6, completionPct)}%"></div>
+                </div>
               </div>
-              <div class="w-full h-1.5 rounded-full bg-slate-100 overflow-hidden">
-                <div class="h-full rounded-full ${completionPct >= 80 ? 'bg-emerald-500' : (completionPct >= 30 ? 'bg-amber-500' : 'bg-chineseRed')}" style="width: ${Math.max(6, completionPct)}%"></div>
+            </button>
+          `);
+        } else {
+          cardsHtml.push(`
+            <div class="p-3 rounded-2xl border border-dashed border-slate-200 bg-slate-50/60 flex flex-col justify-between gap-2 opacity-75 select-none">
+              <div class="flex items-center justify-between">
+                <span class="text-[11px] font-bold text-slate-400">${meta.label}</span>
+                <i class="fa-solid fa-lock text-[10px] text-slate-300"></i>
               </div>
+              <div class="text-[11px] text-slate-400 font-medium">Chờ nạp slide</div>
             </div>
-          </button>
-        `);
-      } else {
-        cardsHtml.push(`
-          <div class="p-3 rounded-2xl border border-dashed border-slate-200 bg-slate-50/60 flex flex-col justify-between gap-2 opacity-75 select-none">
-            <div class="flex items-center justify-between">
-              <span class="text-[11px] font-bold text-slate-400">Buổi ${slot}</span>
-              <i class="fa-solid fa-lock text-[10px] text-slate-300"></i>
-            </div>
-            <div class="text-[11px] text-slate-400 font-medium">Chờ nạp slide</div>
-          </div>
-        `);
+          `);
+        }
       }
-    }
+    });
     roadmapGrid.innerHTML = cardsHtml.join('');
   }
 
@@ -30568,7 +31857,7 @@ function renderProgressDashboard() {
         return `
           <tr class="hover:bg-slate-50 transition">
             <td class="p-3 text-xs text-slate-500 whitespace-nowrap">${timeStr}</td>
-            <td class="p-3 font-bold text-slate-800">${item.lessonTitle || `Buổi ${item.lessonId}`}</td>
+            <td class="p-3 font-bold text-slate-800">${item.lessonTitle || `${formatLessonLabel(item.lessonId)}`}</td>
             <td class="p-3 text-xs text-slate-600">${item.modeLabel || 'Đề Toàn diện'}</td>
             <td class="p-3 text-center">
               <span class="px-2.5 py-0.5 rounded-full border font-black text-xs ${badgeCls}">${sc} / 100</span>
@@ -30609,7 +31898,7 @@ function getLessonGrammarRules(lesson) {
     return lesson.grammarRules;
   }
 
-  // Fallback tự động trích xuất quy tắc ngữ pháp & mẫu câu cho bất kỳ buổi học mới nào được nạp thêm sau này
+  // Fallback tự động trích xuất quy tắc ngữ pháp & mẫu câu cho bất kỳ bài học mới nào được nạp thêm sau này
   const autoRules = [];
   const seenTitles = new Set();
 
@@ -30657,32 +31946,32 @@ function getLessonGrammarRules(lesson) {
 
 const CORE_PHONETICS_GROUPS = [
   {
-    group: 'Nhóm âm hai môi & môi-răng (Buổi 1)',
+    group: 'Nhóm âm hai môi & môi-răng (H1 - Bài 1)',
     sounds: 'b, p, m, f',
     guide: 'b (không bật hơi, như "p" nhẹ), p (bật hơi mạnh ra ngoài), m (hai môi mím nhẹ), f (răng trên chạm nhẹ môi dưới).'
   },
   {
-    group: 'Nhóm âm đầu lưỡi giữa (Buổi 1)',
+    group: 'Nhóm âm đầu lưỡi giữa (H1 - Bài 1)',
     sounds: 'd, t, n, l',
     guide: 'd (đọc như "t" tiếng Việt, không bật hơi), t (đọc như "th" tiếng Việt có luồng hơi bật mạnh), n (âm mũi), l (âm bên).'
   },
   {
-    group: 'Nhóm âm gốc lưỡi (Buổi 1)',
+    group: 'Nhóm âm gốc lưỡi (H1 - Bài 1)',
     sounds: 'g, k, h',
     guide: 'g (đọc như "c/k" tiếng Việt, không bật hơi), k (đọc như "kh" bật hơi mạnh từ cuống họng), h (ma sát nhẹ ở gốc lưỡi).'
   },
   {
-    group: 'Nhóm âm mặt lưỡi (Buổi 2)',
+    group: 'Nhóm âm mặt lưỡi (H1 - Bài 2)',
     sounds: 'j, q, x',
     guide: 'Đầu lưỡi hạ xuống chạm mặt sau răng dưới, mặt lưỡi nâng sát vòm cứng: j (không bật hơi), q (bật hơi mạnh), x (xát nhẹ). Chỉ ghép với i và ü (khi ghép với ü bỏ 2 dấu chấm: ju, qu, xu).'
   },
   {
-    group: 'Nhóm âm đầu lưỡi trước — Âm thẳng lưỡi (Buổi 3)',
+    group: 'Nhóm âm đầu lưỡi trước — Âm thẳng lưỡi (H1 - Bài 3)',
     sounds: 'z, c, s',
     guide: 'Đầu lưỡi chạm mặt sau răng cửa trên, lưỡi duỗi thẳng: z (không bật hơi), c (bật hơi mạnh), s (xát nhẹ). Khi đi với -i đọc âm đầu lưỡi [ɿ] (ư nhẹ giữ nguyên vị trí lưỡi).'
   },
   {
-    group: 'Nhóm âm đầu lưỡi sau — Âm cong lưỡi (Buổi 3)',
+    group: 'Nhóm âm đầu lưỡi sau — Âm cong lưỡi (H1 - Bài 3)',
     sounds: 'zh, ch, sh, r',
     guide: 'Uốn cong đầu lưỡi chạm ngạc cứng phía trên: zh (không bật hơi), ch (bật hơi mạnh), sh (xát cong lưỡi), r (rung nhẹ dây thanh). Khi đi với -i đọc âm cong lưỡi [ʅ].'
   }
@@ -30746,14 +32035,14 @@ function populateHandbookLessonScopeOptions() {
 
   const optAll = document.createElement('option');
   optAll.value = 'all';
-  optAll.textContent = `Tổng hợp tất cả các buổi (Buổi 1 → Buổi ${allLessons.length})`;
+  optAll.textContent = `Tổng hợp tất cả các bài (H1 - Bài 1 → ${formatLessonLabel((allLessons[allLessons.length - 1] || { id: 1 }).id)})`;
   sel.appendChild(optAll);
 
   allLessons.forEach(ls => {
     const opt = document.createElement('option');
     opt.value = String(ls.id);
     const shortTitle = ls.title.includes(':') ? ls.title.split(':')[1].trim() : ls.title;
-    opt.textContent = `Chỉ xem Buổi ${ls.id}: ${shortTitle}`;
+    opt.textContent = `Chỉ xem ${formatLessonLabel(ls.id)}: ${shortTitle}`;
     sel.appendChild(opt);
   });
 
@@ -30791,7 +32080,7 @@ function renderRulesHandbook() {
     totalVocabCount += Array.isArray(ls.vocabulary) ? ls.vocabulary.length : 0;
   });
   if (syncBadge) {
-    syncBadge.textContent = `Tự động cập nhật: Buổi 1 → Buổi ${allLessons.length} (${totalToneRules + totalStrokeRules + totalGrammarRules} quy tắc • ${totalVocabCount} từ)`;
+    syncBadge.textContent = `Tự động cập nhật: H1 - Bài 1 → ${formatLessonLabel((allLessons[allLessons.length - 1] || { id: 1 }).id)} (${totalToneRules + totalStrokeRules + totalGrammarRules} quy tắc • ${totalVocabCount} từ)`;
   }
 
   const targetLessons = handbookLessonScope === 'all'
@@ -30817,14 +32106,14 @@ function renderRulesHandbook() {
           const exNote = ex.note || (ex.written && ex.spoken ? `Viết: ${ex.written} → Đọc: ${ex.spoken}${ex.meaning ? ' (' + ex.meaning + ')' : ''}` : '');
           return { char: exChar, note: exNote };
         });
-        const searchableText = `Buổi ${ls.id} ${ls.title} ${tr.badge || ''} ${tr.formula || ''} ${tr.name || ''} ${tr.rule || ''} ${exList.map(e => e.char + ' ' + e.note).join(' ')}`;
+        const searchableText = `${formatLessonLabel(ls.id)} ${ls.title} ${tr.badge || ''} ${tr.formula || ''} ${tr.name || ''} ${tr.rule || ''} ${exList.map(e => e.char + ' ' + e.note).join(' ')}`;
         if (!matchesHandbookSearch(searchableText)) return;
 
         lessonToneRuleCards.push(`
           <div class="p-4 sm:p-5 rounded-2xl border border-amber-200 bg-gradient-to-br from-amber-50/70 to-white shadow-sm space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-full bg-chineseRed text-white text-[11px] font-black uppercase">Buổi ${ls.id}</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-chineseRed text-white text-[11px] font-black uppercase">${formatLessonLabel(ls.id)}</span>
                 <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-extrabold">${tr.badge || `Quy tắc ${idx + 1}`}</span>
               </div>
               <span class="px-3 py-1 rounded-xl bg-slate-900 text-amber-300 font-black text-xs sm:text-sm">${tr.formula || ''}</span>
@@ -30850,13 +32139,13 @@ function renderRulesHandbook() {
 
       // Bổ sung Quy tắc biến điệu chữ 一 (yī) ngay tại Buổi 1 (vì Buổi 1 học chữ 一 yī)
       if (ls.id === 1) {
-        const yiSearch = 'Buổi 1 Biến điệu của chữ 一 (yī) yī yí yì 一号 一起 一天 一般';
+        const yiSearch = 'H1 - Bài 1 Biến điệu của chữ 一 (yī) yī yí yì 一号 一起 一天 一般';
         if (matchesHandbookSearch(yiSearch)) {
           lessonToneRuleCards.push(`
             <div class="p-4 sm:p-5 rounded-2xl border border-amber-200 bg-gradient-to-br from-amber-50/70 to-white shadow-sm space-y-2.5">
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <div class="flex items-center gap-2">
-                  <span class="px-2.5 py-0.5 rounded-full bg-chineseRed text-white text-[11px] font-black uppercase">Buổi 1 (Mở rộng)</span>
+                  <span class="px-2.5 py-0.5 rounded-full bg-chineseRed text-white text-[11px] font-black uppercase">H1 - Bài 1 (Mở rộng)</span>
                   <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-extrabold">Quy tắc biến điệu 一 (yī)</span>
                 </div>
                 <span class="px-3 py-1 rounded-xl bg-slate-900 text-amber-300 font-black text-xs sm:text-sm">一 + T4 → yì | 一 + T1/2/3 → yí</span>
@@ -30877,7 +32166,7 @@ function renderRulesHandbook() {
       const p = ls.phonetics || {};
       return `
         <tr class="border-b border-slate-100">
-          <td class="p-2.5 font-extrabold text-chineseRed whitespace-nowrap">Buổi ${ls.id}</td>
+          <td class="p-2.5 font-extrabold text-chineseRed whitespace-nowrap">${formatLessonLabel(ls.id)}</td>
           <td class="p-2.5 font-bold text-slate-900">${(p.initials || []).join(', ') || '—'}</td>
           <td class="p-2.5 font-semibold text-indigo-900">${(p.finals || []).join(', ') || '—'}</td>
           <td class="p-2.5 text-xs text-slate-600">${(p.drills || []).slice(0, 6).map(d => `${d.char} (${d.pinyin})`).join(', ')}</td>
@@ -30899,13 +32188,13 @@ function renderRulesHandbook() {
         <div>
           <h5 class="font-extrabold text-slate-800 text-sm mb-2 flex items-center gap-1.5">
             <i class="fa-solid fa-table-list text-chineseRed"></i>
-            1. Hệ thống Thanh mẫu (Initials) &amp; Vận mẫu (Finals) theo từng buổi học
+            1. Hệ thống Thanh mẫu (Initials) &amp; Vận mẫu (Finals) theo từng bài học
           </h5>
           <div class="overflow-x-auto rounded-xl border border-slate-200">
             <table class="w-full text-left border-collapse text-xs sm:text-sm">
               <thead>
                 <tr class="bg-slate-100 text-slate-700 font-extrabold uppercase text-[11px]">
-                  <th class="p-2.5">Buổi</th>
+                  <th class="p-2.5">Bài</th>
                   <th class="p-2.5">Thanh mẫu (Phụ âm đầu)</th>
                   <th class="p-2.5">Vận mẫu (Vần)</th>
                   <th class="p-2.5">Từ luyện âm tiêu biểu</th>
@@ -30941,7 +32230,7 @@ function renderRulesHandbook() {
         <div>
           <h5 class="font-extrabold text-slate-800 text-sm mb-2.5 flex items-center gap-1.5">
             <i class="fa-solid fa-wand-magic-sparkles text-chineseGold"></i>
-            3. Chi tiết các Quy tắc Biến điệu &amp; Quy tắc viết Chính tả Pinyin qua các buổi
+            3. Chi tiết các Quy tắc Biến điệu &amp; Quy tắc viết Chính tả Pinyin qua các bài
           </h5>
           <div class="grid grid-cols-1 gap-3.5">
             ${lessonToneRuleCards.join('') || '<div class="text-xs text-slate-400 py-3">Không có quy tắc phát âm nào khớp với từ khóa tìm kiếm.</div>'}
@@ -30961,18 +32250,18 @@ function renderRulesHandbook() {
         const rName = sr.rule || sr.ruleName || `Quy tắc viết ${idx + 1}`;
         const rChar = sr.char || sr.exampleChar || '';
         const rDesc = sr.desc || sr.description || '';
-        const searchStr = `Buổi ${ls.id} ${rName} ${rChar} ${rDesc}`;
+        const searchStr = `${formatLessonLabel(ls.id)} ${rName} ${rChar} ${rDesc}`;
         if (!matchesHandbookSearch(searchStr)) return;
 
         strokeCards.push(`
           <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 flex items-start gap-3.5">
             <button type="button" onclick="playTTS('${escapeJsSingleQuote(rChar)}')" class="w-14 h-14 rounded-2xl bg-white border-2 border-chineseRed text-chineseRed flex flex-col items-center justify-center shrink-0 shadow-sm hover:bg-red-50 transition" title="Bấm để nghe phát âm chữ ${rChar}">
               <span class="chinese-char text-2xl font-black leading-none">${rChar}</span>
-              <span class="text-[9px] font-bold text-slate-400 mt-0.5">Buổi ${ls.id}</span>
+              <span class="text-[9px] font-bold text-slate-400 mt-0.5">${formatLessonLabel(ls.id)}</span>
             </button>
             <div class="space-y-1 min-w-0 flex-1">
               <div class="flex items-center gap-2 flex-wrap">
-                <span class="px-2 py-0.5 rounded bg-slate-800 text-white text-[10px] font-bold">Buổi ${ls.id}</span>
+                <span class="px-2 py-0.5 rounded bg-slate-800 text-white text-[10px] font-bold">${formatLessonLabel(ls.id)}</span>
                 <h6 class="font-extrabold text-slate-900 text-xs sm:text-sm">${rName}</h6>
               </div>
               <p class="text-xs text-slate-600 leading-relaxed">${rDesc}</p>
@@ -31015,7 +32304,7 @@ function renderRulesHandbook() {
         <div>
           <h5 class="font-extrabold text-slate-800 text-sm mb-2.5 flex items-center gap-1.5">
             <i class="fa-solid fa-cubes text-chineseRed"></i>
-            2. Phân tích Kết cấu chữ &amp; Lưu ý viết nét theo từng buổi học
+            2. Phân tích Kết cấu chữ &amp; Lưu ý viết nét theo từng bài học
           </h5>
           <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
             ${strokeCards.join('') || '<div class="text-xs text-slate-400 py-3">Không có quy tắc viết nào khớp với từ khóa tìm kiếm.</div>'}
@@ -31034,14 +32323,14 @@ function renderRulesHandbook() {
       const gRules = getLessonGrammarRules(ls);
       gRules.forEach((gr, idx) => {
         const exArr = Array.isArray(gr.examples) ? gr.examples : [];
-        const searchStr = `Buổi ${ls.id} ${ls.title} ${gr.badge || ''} ${gr.title || ''} ${gr.formula || ''} ${gr.explanation || ''} ${gr.note || ''} ${exArr.map(e => `${e.chinese} ${e.pinyin} ${e.meaning}`).join(' ')}`;
+        const searchStr = `${formatLessonLabel(ls.id)} ${ls.title} ${gr.badge || ''} ${gr.title || ''} ${gr.formula || ''} ${gr.explanation || ''} ${gr.note || ''} ${exArr.map(e => `${e.chinese} ${e.pinyin} ${e.meaning}`).join(' ')}`;
         if (!matchesHandbookSearch(searchStr)) return;
 
         grammarCards.push(`
           <div class="p-4 sm:p-5 rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50/50 to-white shadow-sm space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-full bg-indigo-700 text-white text-[11px] font-black uppercase">Buổi ${ls.id}</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-indigo-700 text-white text-[11px] font-black uppercase">${formatLessonLabel(ls.id)}</span>
                 <span class="px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-900 text-[11px] font-extrabold">${gr.badge || `Ngữ pháp ${idx + 1}`}</span>
               </div>
               <span class="text-xs font-bold text-slate-500">${ls.title.split('(')[0].trim()}</span>
@@ -31087,7 +32376,7 @@ function renderRulesHandbook() {
         <div class="flex items-center justify-between border-b border-slate-200 pb-3">
           <h4 class="font-black text-slate-900 text-lg sm:text-xl flex items-center gap-2">
             <span class="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center text-sm font-black">III</span>
-            <span>Quy Tắc Ngữ Pháp &amp; Mẫu Câu Trọng Tâm Theo Từng Buổi (核心语法与句型汇总)</span>
+            <span>Quy Tắc Ngữ Pháp &amp; Mẫu Câu Trọng Tâm Theo Từng Bài (核心语法与句型汇总)</span>
           </h4>
           <span class="text-xs font-bold text-indigo-800 bg-indigo-50 px-3 py-1 rounded-full border border-indigo-200">${grammarCards.length} chủ điểm ngữ pháp</span>
         </div>
@@ -31111,7 +32400,7 @@ function renderRulesHandbook() {
       return `
         <div class="space-y-2">
           <div class="flex items-center justify-between bg-slate-900 text-white px-4 py-2.5 rounded-xl">
-            <span class="font-extrabold text-xs sm:text-sm">Buổi ${ls.id}: ${ls.title}</span>
+            <span class="font-extrabold text-xs sm:text-sm">${formatLessonLabel(ls.id)}: ${ls.title}</span>
             <span class="text-xs font-bold text-amber-300">${filteredVocab.length} từ</span>
           </div>
           <div class="overflow-x-auto rounded-xl border border-slate-200">
@@ -31147,7 +32436,7 @@ function renderRulesHandbook() {
         <div class="flex items-center justify-between border-b border-slate-200 pb-3">
           <h4 class="font-black text-slate-900 text-lg sm:text-xl flex items-center gap-2">
             <span class="w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-sm font-black">IV</span>
-            <span>Phân Biệt Từ Dễ Nhầm Lẫn &amp; Bảng Tổng Hợp Chiết Tự Các Buổi</span>
+            <span>Phân Biệt Từ Dễ Nhầm Lẫn &amp; Bảng Tổng Hợp Chiết Tự Các Bài</span>
           </h4>
           <span class="text-xs font-bold text-emerald-800 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">Mẹo nhớ nhanh</span>
         </div>
@@ -31177,7 +32466,7 @@ function renderRulesHandbook() {
           <div class="space-y-4 pt-2">
             <h5 class="font-extrabold text-slate-800 text-sm flex items-center gap-1.5">
               <i class="fa-solid fa-book-open-reader text-chineseRed"></i>
-              2. Bảng Tổng Hợp Toàn Bộ Từ Vựng, Bộ Thủ &amp; Chiết Tự Theo Từng Buổi
+              2. Bảng Tổng Hợp Toàn Bộ Từ Vựng, Bộ Thủ &amp; Chiết Tự Theo Từng Bài
             </h5>
             ${vocabTablesHtml}
           </div>
@@ -31197,8 +32486,8 @@ function buildPrintableHandbookHtmlDocument() {
   const now = new Date();
   const dateStr = `${String(now.getDate()).padStart(2, '0')}/${String(now.getMonth() + 1).padStart(2, '0')}/${now.getFullYear()}`;
   const scopeTitle = handbookLessonScope === 'all'
-    ? `Tổng hợp Buổi 1 → Buổi ${allLessons.length}`
-    : `Buổi ${handbookLessonScope}`;
+    ? `Tổng hợp H1 - Bài 1 → ${formatLessonLabel((allLessons[allLessons.length - 1] || { id: 1 }).id)}`
+    : `${formatLessonLabel(handbookLessonScope)}`;
 
   // Build Phonetics Rules HTML
   const toneRulesHtml = targetLessons.map(ls => {
@@ -31211,7 +32500,7 @@ function buildPrintableHandbookHtmlDocument() {
       return `
         <div class="rule-card">
           <div class="rule-head">
-            <span class="badge-red">Buổi ${ls.id} • ${tr.badge || `Quy tắc ${idx + 1}`}</span>
+            <span class="badge-red">${formatLessonLabel(ls.id)} • ${tr.badge || `Quy tắc ${idx + 1}`}</span>
             <span class="formula-pill">${tr.formula || ''}</span>
           </div>
           <div class="rule-title">${tr.name || ''}</div>
@@ -31224,7 +32513,7 @@ function buildPrintableHandbookHtmlDocument() {
     const extraYi = ls.id === 1 ? `
       <div class="rule-card">
         <div class="rule-head">
-          <span class="badge-red">Buổi 1 • Quy tắc biến điệu 一 (yī)</span>
+          <span class="badge-red">H1 - Bài 1 • Quy tắc biến điệu 一 (yī)</span>
           <span class="formula-pill">一 + T4 → yì | 一 + T1/2/3 → yí | Đếm số → yī</span>
         </div>
         <div class="rule-title">Quy tắc biến điệu của chữ 一 (yī - Số 1)</div>
@@ -31234,7 +32523,7 @@ function buildPrintableHandbookHtmlDocument() {
 
     return `
       <div class="lesson-subhead">
-        <strong>Buổi ${ls.id}: ${ls.title}</strong> — Thanh mẫu: <b>${(phon.initials || []).join(', ') || '—'}</b> | Vận mẫu: <b>${(phon.finals || []).join(', ') || '—'}</b>
+        <strong>${formatLessonLabel(ls.id)}: ${ls.title}</strong> — Thanh mẫu: <b>${(phon.initials || []).join(', ') || '—'}</b> | Vận mẫu: <b>${(phon.finals || []).join(', ') || '—'}</b>
       </div>
       ${rules}
       ${extraYi}
@@ -31253,7 +32542,7 @@ function buildPrintableHandbookHtmlDocument() {
   const lessonStrokesHtml = targetLessons.map(ls => {
     return (ls.strokeRules || []).map(sr => `
       <tr>
-        <td style="font-weight:800; color:#b91c1c; white-space:nowrap;">Buổi ${ls.id}</td>
+        <td style="font-weight:800; color:#b91c1c; white-space:nowrap;">${formatLessonLabel(ls.id)}</td>
         <td style="font-weight:900; font-size:14pt; text-align:center;">${sr.char || sr.exampleChar || ''}</td>
         <td style="font-weight:700;">${sr.rule || sr.ruleName || ''}</td>
         <td>${sr.desc || sr.description || ''}</td>
@@ -31269,7 +32558,7 @@ function buildPrintableHandbookHtmlDocument() {
       return `
         <div class="rule-card">
           <div class="rule-head">
-            <span class="badge-indigo">Buổi ${ls.id} • ${gr.badge || `Ngữ pháp ${idx + 1}`}</span>
+            <span class="badge-indigo">${formatLessonLabel(ls.id)} • ${gr.badge || `Ngữ pháp ${idx + 1}`}</span>
             <span class="formula-pill">${gr.formula || ''}</span>
           </div>
           <div class="rule-title">${gr.title || ''}</div>
@@ -31293,7 +32582,7 @@ function buildPrintableHandbookHtmlDocument() {
   // Build Vocab & Mnemonics Summary Tables per Lesson
   const vocabTablesHtml = handbookIncludeVocabTable ? targetLessons.map(ls => `
     <div class="lesson-vocab-block">
-      <div class="lesson-subhead">Bảng tổng hợp Từ vựng, Bộ thủ &amp; Chiết tự — Buổi ${ls.id}: ${ls.title} (${(ls.vocabulary || []).length} từ)</div>
+      <div class="lesson-subhead">Bảng tổng hợp Từ vựng, Bộ thủ &amp; Chiết tự — ${formatLessonLabel(ls.id)}: ${ls.title} (${(ls.vocabulary || []).length} từ)</div>
       <table>
         <thead>
           <tr>
@@ -31502,11 +32791,11 @@ function buildPrintableHandbookHtmlDocument() {
   </div>
   <div class="doc-header">
     <div>
-      <h1 class="doc-title">SỔ TAY TỔNG HỢP QUY TẮC TIẾNG TRUNG 55 BUỔI</h1>
+      <h1 class="doc-title">SỔ TAY TỔNG HỢP QUY TẮC TIẾNG TRUNG HSK 1–3 (40 BÀI)</h1>
       <div class="doc-sub">Tổng hợp Quy tắc Phát âm &amp; Biến điệu • Quy tắc Bút thuận Chữ Hán • Ngữ pháp &amp; Chiết tự (${scopeTitle})</div>
     </div>
     <div style="text-align:right; font-size:8.5pt; color:#64748b; font-weight:700;">
-      Cập nhật tự động: ${dateStr}<br>Số buổi đã tổng hợp: ${targetLessons.length} buổi
+      Cập nhật tự động: ${dateStr}<br>Số bài đã tổng hợp: ${targetLessons.length} bài
     </div>
   </div>
 
@@ -31545,7 +32834,7 @@ function buildPrintableHandbookHtmlDocument() {
   <table>
     <thead>
       <tr>
-        <th style="width:10%;">Buổi</th>
+        <th style="width:12%;">Bài</th>
         <th style="width:12%;">Chữ mẫu</th>
         <th style="width:32%;">Quy tắc kết cấu &amp; Bộ thủ</th>
         <th>Hướng dẫn viết chi tiết</th>
@@ -31840,7 +33129,7 @@ function setupEventListeners() {
         initSpeakingSessionForLesson(true);
       } else {
         const lesson = getCurrentLesson();
-        if (lesson && confirm(`Bạn có muốn xóa điểm kiểm tra nói của Buổi ${lesson.id} để đọc lại từ đầu không?`)) {
+        if (lesson && confirm(`Bạn có muốn xóa điểm kiểm tra nói của ${formatLessonLabel(lesson.id)} để đọc lại từ đầu không?`)) {
           Object.keys(speakingScoresMap).forEach(k => {
             if (k.startsWith(`L${lesson.id}_`)) delete speakingScoresMap[k];
           });
@@ -32265,7 +33554,7 @@ function setupEventListeners() {
       renderLessonSelector();
       currentLessonId = newLesson.id;
       renderCurrentLesson();
-      alert(`Đã lưu thành công bài học Buổi ${newLesson.id}!`);
+      alert(`Đã lưu thành công bài học ${formatLessonLabel(newLesson.id)}!`);
       modal.classList.add('hidden');
       document.getElementById('newLessonJSON').value = '';
     } catch (err) {
@@ -52369,6 +53658,1211 @@ function getDefaultLesson15() {
       ],
       "answerIndex": 1,
       "explanation": "Hỏi thời lượng di chuyển dùng mẫu [从 A 到 B (Phương tiện) 要几个小时？]."
+    }
+  ]
+};
+}
+
+function getDefaultLesson16() {
+  return {
+  "id": 16,
+  "level": "H2",
+  "lessonNum": 1,
+  "shortLabel": "H2 - Bài 1",
+  "wordFamilySorted": true,
+  "title": "H2 - Bài 1: Tôi lần đầu tiên đến Bắc Kinh du lịch (第一课 我是第一次来北京旅游)",
+  "subtitle": "Cấu trúc nhấn mạnh “是……的” · Câu kiêm ngữ (请/叫/让/使) · Số xấp xỉ với 多 · 6 cách dùng Phó từ 就",
+  "theme": "Du lịch Bắc Kinh, Cố Cung, vịt quay Bắc Kinh & Giao tiếp nhờ giúp đỡ",
+  "phonetics": {
+    "initials": [
+      "c",
+      "l",
+      "j",
+      "b",
+      "m",
+      "w",
+      "d",
+      "r",
+      "sh"
+    ],
+    "finals": [
+      "i",
+      "ü",
+      "ou",
+      "ie",
+      "ao",
+      "ang",
+      "eng",
+      "iu"
+    ],
+    "toneRules": [
+      {
+        "badge": "Trọng tâm 1",
+        "name": "Biến điệu chữ 不 trong 不好意思 & 不太懂",
+        "formula": "不好意思 (bù hǎoyìsi) | 不太懂 (bú tài dǒng) | 不是 (bú shì)",
+        "rule": "Trước thanh 3 (好 hǎo) chữ 不 đọc nguyên thanh 4 (bù hǎoyìsi); trước thanh 4 (太 tài, 是 shì) chữ 不 biến thành thanh 2 (bú). Chú ý 思 trong 意思 đọc thanh nhẹ (yìsi).",
+        "examples": [
+          {
+            "char": "不好意思",
+            "written": "bù hǎo yì si",
+            "spoken": "bù hǎoyìsi",
+            "meaning": "thật ngại quá, xin lỗi"
+          },
+          {
+            "char": "意思",
+            "written": "yì sī",
+            "spoken": "yìsi",
+            "meaning": "ý nghĩa"
+          },
+          {
+            "char": "第一次",
+            "written": "dì yī cì",
+            "spoken": "dì-yī cì",
+            "meaning": "lần thứ nhất (一 đọc thanh 1)"
+          }
+        ]
+      },
+      {
+        "badge": "Trọng tâm 2",
+        "name": "Âm 啊 (a) cuối câu & Biến điệu 一 trong 一万名, 一间, 一下",
+        "formula": "一万 (yí wàn) | 一间 (yì jiān) | 好啊 (hǎo a) | 是啊 (shì a)",
+        "rule": "一 đứng trước thanh 4 (万 wàn) đổi thành thanh 2 (yí wàn); đứng trước thanh 1 (间 jiān) đổi thành thanh 4 (yì jiān). Trợ từ ngữ khí 啊 (a) luôn đọc thanh nhẹ, hòa âm nhẹ nhàng cuối câu.",
+        "examples": [
+          {
+            "char": "一万名",
+            "written": "yī wàn míng",
+            "spoken": "yí wàn míng",
+            "meaning": "10.000 người"
+          },
+          {
+            "char": "一间教室",
+            "written": "yī jiān jiàoshì",
+            "spoken": "yì jiān jiàoshì",
+            "meaning": "một phòng học"
+          },
+          {
+            "char": "好啊",
+            "written": "hǎo a",
+            "spoken": "hǎo a",
+            "meaning": "được thôi"
+          }
+        ]
+      }
+    ]
+  },
+  "strokeRules": [
+    {
+      "id": "sr16_1",
+      "rule": "Chữ 旅 (lǚ - du lịch): Trái trước phải sau — Phương (方) + bộ Nhân nằm + phần dưới",
+      "char": "旅",
+      "desc": "Viết bộ Phương (方 - 4 nét) bên trái trước, sau đó viết phẩy, ngang ở góc trên phải rồi viết phần dưới (phẩy → sổ hất → phẩy → mác) — tổng 10 nét."
+    },
+    {
+      "id": "sr16_2",
+      "rule": "Chữ 帮 (bāng - giúp đỡ): Trên trước dưới sau — 邦 (trên) + Cân 巾 (dưới)",
+      "char": "帮",
+      "desc": "Viết phần trên 邦 (ngang → ngang → ngang → phẩy, rồi bộ Ấp 阝 phải) trước, cuối cùng viết bộ Cân 巾 (sổ → ngang gập móc → sổ giữa) ở dưới — tổng 9 nét."
+    },
+    {
+      "id": "sr16_3",
+      "rule": "Chữ 等 (děng - đợi): Trên bộ Trúc (竹), dưới chữ Tự (寺)",
+      "char": "等",
+      "desc": "Viết bộ Trúc ⺮ (6 nét) ở trên trước, sau đó viết 土 (Thổ) rồi 寸 (Thốn) ở dưới — tổng 12 nét."
+    },
+    {
+      "id": "sr16_4",
+      "rule": "Chữ 就 (jiù - liền, chính là): Trái trước phải sau — Kinh (京) + Vưu (尤)",
+      "char": "就",
+      "desc": "Viết chữ 京 (8 nét) bên trái trước, sau đó viết chữ 尤 (ngang → phẩy → sổ cong móc → chấm) bên phải — tổng 12 nét."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "v16_1",
+      "word": "次",
+      "pinyin": "cì",
+      "hanviet": "Thứ",
+      "pos": "lượng từ",
+      "meaning": "Lần (lượng từ động lượng chỉ số lần xảy ra của hành động: 第一次 lần đầu, 两次 2 lần, 几次 mấy lần)",
+      "radical": "冫 (Băng) / 欠 (Khiếm)",
+      "radicalMeaning": "Thứ tự, số lần lặp lại",
+      "strokeCount": 6,
+      "mnemonic": "Hai chấm băng (冫) + Khiếm (欠) -> Thứ tự, số lần (第一次 lần thứ nhất).",
+      "example": "你去北京几次了？— 这是第一次。",
+      "examplePinyin": "Nǐ qù Běijīng jǐ cì le? — Zhè shì dì-yī cì.",
+      "exampleMeaning": "Bạn đi Bắc Kinh mấy lần rồi? — Đây là lần đầu tiên."
+    },
+    {
+      "id": "v16_2",
+      "word": "旅游",
+      "pinyin": "lǚyóu",
+      "hanviet": "Lữ du",
+      "pos": "động từ",
+      "meaning": "Du lịch, đi du lịch (去北京旅游 đi Bắc Kinh du lịch)",
+      "radical": "方 (Phương) / 氵 (Thủy)",
+      "radicalMeaning": "Đi xa chu du bốn phương",
+      "strokeCount": 22,
+      "mnemonic": "Lữ (旅 - lữ hành, bộ Phương bốn phương) + Du (游 - dạo chơi, có bộ Thủy) -> Đi du lịch.",
+      "example": "我是第一次来北京旅游的。",
+      "examplePinyin": "Wǒ shì dì-yī cì lái Běijīng lǚyóu de.",
+      "exampleMeaning": "Tôi là lần đầu tiên đến Bắc Kinh du lịch."
+    },
+    {
+      "id": "v16_3",
+      "word": "介绍",
+      "pinyin": "jièshào",
+      "hanviet": "Giới thiệu",
+      "pos": "động từ / danh từ",
+      "meaning": "Giới thiệu; lời giới thiệu (cấu trúc: 给 + Ai + 介绍 + Cái gì)",
+      "radical": "人 (Nhân) / 纟 (Mịch)",
+      "radicalMeaning": "Kết nối con người với nhau",
+      "strokeCount": 12,
+      "mnemonic": "Giới (介 - ở giữa làm cầu nối) + Thiệu (绍 - sợi tơ 纟 nối kết) -> Giới thiệu.",
+      "example": "我想给你们介绍我的女朋友。谢谢你的介绍！",
+      "examplePinyin": "Wǒ xiǎng gěi nǐmen jièshào wǒ de nǚpéngyou. Xièxie nǐ de jièshào!",
+      "exampleMeaning": "Con muốn giới thiệu bạn gái con với bố mẹ. Cảm ơn lời giới thiệu của bạn!"
+    },
+    {
+      "id": "v16_4",
+      "word": "帮忙",
+      "pinyin": "bāngmáng",
+      "hanviet": "Bang mang",
+      "pos": "động từ ly hợp / danh từ",
+      "meaning": "Giúp đỡ (là ĐỘNG TỪ LY HỢP: không trực tiếp mang tân ngữ phía sau! Khi tách: 帮个忙, 帮我的忙)",
+      "radical": "巾 (Cân) / 忄 (Tâm đứng)",
+      "radicalMeaning": "Đỡ đần lúc người khác đang bận rộn",
+      "strokeCount": 15,
+      "mnemonic": "Bang (帮 - giúp) + Mang (忙 - bận rộn) -> Giúp lúc bận. Lưu ý tách ly hợp: 请你帮个忙 (không nói ×帮忙我).",
+      "example": "我想请你帮个忙。有件事需要你帮忙。",
+      "examplePinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng. Yǒu jiàn shì xūyào nǐ bāngmáng.",
+      "exampleMeaning": "Mình muốn nhờ bạn giúp một việc. Có việc này cần bạn giúp đỡ."
+    },
+    {
+      "id": "v16_5",
+      "word": "帮",
+      "pinyin": "bāng",
+      "hanviet": "Bang",
+      "pos": "động từ",
+      "meaning": "Giúp, giúp đỡ (mang tân ngữ trực tiếp: 帮我 giúp tôi, 帮我看一下 giúp tôi xem một chút)",
+      "radical": "巾 (Cân)",
+      "radicalMeaning": "Trợ giúp, hỗ trợ",
+      "strokeCount": 9,
+      "mnemonic": "Khác với 帮忙 (ly hợp không mang O sau), đơn âm tiết 帮 đi trực tiếp với người: 帮我, 帮他.",
+      "example": "你能帮我吗？请问，你可以帮我看这个吗？",
+      "examplePinyin": "Nǐ néng bāng wǒ ma? Qǐngwèn, nǐ kěyǐ bāng wǒ kàn zhège ma?",
+      "exampleMeaning": "Bạn có thể giúp mình không? Xin hỏi bạn có thể xem giúp tôi cái này không?"
+    },
+    {
+      "id": "v16_6",
+      "word": "不好意思",
+      "pinyin": "bù hǎoyìsi",
+      "hanviet": "Bất hảo ý tứ",
+      "pos": "cụm từ giao tiếp",
+      "meaning": "Thật ngại quá; xin lỗi (nhẹ nhàng hơn 对不起, dùng khi làm phiền, từ chối hoặc bối rối)",
+      "radical": "女 (Nữ) / 心 (Tâm)",
+      "radicalMeaning": "Cảm giác áy náy, ngại ngùng trong lòng",
+      "strokeCount": 32,
+      "mnemonic": "Không (不) + tốt (好) + ý tứ (意思) -> Ngại quá, xin lỗi (khi từ chối hoặc nhờ vả).",
+      "example": "不好意思，我已经出门了。",
+      "examplePinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le.",
+      "exampleMeaning": "Thật ngại quá, mình đã ra ngoài mất rồi."
+    },
+    {
+      "id": "v16_7",
+      "word": "啊",
+      "pinyin": "a",
+      "hanviet": "A",
+      "pos": "trợ từ ngữ khí",
+      "meaning": "À, nhé, đấy, cơ đấy (đặt cuối câu biểu thị cảm thán, tán thưởng, đồng tình hoặc làm mềm ngữ khí)",
+      "radical": "口 (Khẩu)",
+      "radicalMeaning": "Âm thanh cảm thán bật ra từ miệng",
+      "strokeCount": 10,
+      "mnemonic": "Bộ Khẩu (口) + chữ 阿 (a) -> Trợ từ ngữ khí \"a / à / nhé\": 好啊, 是啊, 真大啊!",
+      "example": "好啊，小林。我们学校真大啊！",
+      "examplePinyin": "Hǎo a, Xiǎolín. Wǒmen xuéxiào zhēn dà a!",
+      "exampleMeaning": "Được thôi, Tiểu Lâm. Trường chúng ta to thật đấy!"
+    },
+    {
+      "id": "v16_8",
+      "word": "名",
+      "pinyin": "míng",
+      "hanviet": "Danh",
+      "pos": "lượng từ / danh từ",
+      "meaning": "Lượng từ trang trọng dùng cho người (一名学生, 一万名学生, 三百多名外国学生); còn nghĩa là tên/thứ hạng",
+      "radical": "口 (Khẩu)",
+      "radicalMeaning": "Gọi tên một người trong danh sách",
+      "strokeCount": 6,
+      "mnemonic": "Buổi tối (夕) dùng miệng (口) xưng tên -> Danh (名). Khi là lượng từ cho người mang sắc thái trang trọng hơn 个.",
+      "example": "我们学校有一万名学生，三百多名外国学生。",
+      "examplePinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuésheng, sānbǎi duō míng wàiguó xuésheng.",
+      "exampleMeaning": "Trường chúng tôi có 10.000 sinh viên và hơn 300 sinh viên nước ngoài."
+    },
+    {
+      "id": "v16_9",
+      "word": "网上",
+      "pinyin": "wǎngshang",
+      "hanviet": "Võng thượng",
+      "pos": "danh từ chỉ nơi chốn",
+      "meaning": "Trên mạng, trực tuyến (在网上 trên mạng, 在网上买东西 mua đồ trên mạng)",
+      "radical": "冂 (Quynh) / 一 (Nhất)",
+      "radicalMeaning": "Trên mạng lưới Internet",
+      "strokeCount": 9,
+      "mnemonic": "Võng (网 - mạng lưới, hình tấm lưới có 2 dấu ×) + Thượng (上 - trên) -> Trên mạng.",
+      "example": "我在网上买东西。是在网上说的。",
+      "examplePinyin": "Wǒ zài wǎngshang mǎi dōngxi. Shì zài wǎngshang shuō de.",
+      "exampleMeaning": "Tôi mua đồ trên mạng. Là nói ở trên mạng đấy."
+    },
+    {
+      "id": "v16_10",
+      "word": "有时",
+      "pinyin": "yǒushí",
+      "hanviet": "Hữu thời",
+      "pos": "phó từ",
+      "meaning": "Có lúc, thỉnh thoảng (= 有时候 yǒushíhou)",
+      "radical": "月 (Nguyệt) / 日 (Nhật)",
+      "radicalMeaning": "Có những thời điểm nhất định",
+      "strokeCount": 13,
+      "mnemonic": "Hữu (有 - có) + Thời (时 - lúc/thời điểm) -> Có lúc, thỉnh thoảng.",
+      "example": "他们的中文不太好，有时不太懂姐姐的意思。",
+      "examplePinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+      "exampleMeaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái."
+    },
+    {
+      "id": "v16_11",
+      "word": "懂",
+      "pinyin": "dǒng",
+      "hanviet": "Đổng",
+      "pos": "động từ",
+      "meaning": "Hiểu, am hiểu (懂中文 hiểu tiếng Trung; bổ ngữ kết quả: 听懂 nghe hiểu, 看懂 đọc hiểu)",
+      "radical": "忄 (Tâm đứng)",
+      "radicalMeaning": "Hiểu thấu trong tâm trí",
+      "strokeCount": 15,
+      "mnemonic": "Bộ Tâm đứng (忄 - tâm trí) + chữ 董 (đổng) -> Hiểu thấu (懂).",
+      "example": "不好意思，我是外国人，我不懂中文。",
+      "examplePinyin": "Bù hǎoyìsi, wǒ shì wàiguó rén, wǒ bù dǒng Zhōngwén.",
+      "exampleMeaning": "Xin lỗi, tôi là người nước ngoài, tôi không hiểu tiếng Trung."
+    },
+    {
+      "id": "v16_12",
+      "word": "意思",
+      "pinyin": "yìsi",
+      "hanviet": "Ý tứ",
+      "pos": "danh từ",
+      "meaning": "Ý nghĩa, ý định, ý tứ (什么意思啊？ Nghĩa là gì thế?; 有意思 thú vị)",
+      "radical": "心 (Tâm)",
+      "radicalMeaning": "Suy nghĩ, hàm ý trong lòng",
+      "strokeCount": 22,
+      "mnemonic": "Ý (意 - âm thanh 音 phát ra từ tim 心) + Tư (思 - suy nghĩ trong tim 心) -> Ý nghĩa.",
+      "example": "我不懂你的意思。这是什么意思啊？",
+      "examplePinyin": "Wǒ bù dǒng nǐ de yìsi. Zhè shì shénme yìsi a?",
+      "exampleMeaning": "Tôi không hiểu ý của bạn. Cái này có nghĩa là gì thế?"
+    },
+    {
+      "id": "v16_13",
+      "word": "等",
+      "pinyin": "děng",
+      "hanviet": "Đẳng",
+      "pos": "động từ",
+      "meaning": "Đợi, chờ đợi (等一下 đợi một chút, 等你的电话 đợi điện thoại của bạn)",
+      "radical": "⺮ (Trúc)",
+      "radicalMeaning": "Ngồi đợi dưới bóng trúc / sắp xếp thứ tự",
+      "strokeCount": 12,
+      "mnemonic": "Trên là bộ Trúc (⺮), dưới là chùa (寺) -> Đứng đợi dưới hàng trúc trước chùa = Chờ đợi (等).",
+      "example": "那我等你的电话。再等一会儿就好了。",
+      "examplePinyin": "Nà wǒ děng nǐ de diànhuà. Zài děng yíhuìr jiù hǎo le.",
+      "exampleMeaning": "Vậy mình đợi điện thoại của bạn nhé. Đợi thêm một lát nữa là xong ngay."
+    },
+    {
+      "id": "v16_14",
+      "word": "北京烤鸭",
+      "pinyin": "Běijīng kǎoyā",
+      "hanviet": "Bắc Kinh khảo áp",
+      "pos": "danh từ",
+      "meaning": "Vịt quay Bắc Kinh (烤鸭 kǎoyā = vịt quay; món đặc sản nổi tiếng nhất của Bắc Kinh)",
+      "radical": "火 (Hỏa) / 鸟 (Điểu)",
+      "radicalMeaning": "Dùng lửa quay loài chim/vịt",
+      "strokeCount": 33,
+      "mnemonic": "Khảo (烤 - có bộ Hỏa 火 là nướng/quay) + Áp (鸭 - có bộ Điểu 鸟 là con vịt) -> Vịt quay Bắc Kinh.",
+      "example": "小林的姐姐还请他们吃了北京烤鸭。",
+      "examplePinyin": "Xiǎolín de jiějie hái qǐng tāmen chī le Běijīng kǎoyā.",
+      "exampleMeaning": "Chị gái Tiểu Lâm còn mời họ ăn vịt quay Bắc Kinh."
+    },
+    {
+      "id": "v16_15",
+      "word": "故宫",
+      "pinyin": "Gùgōng",
+      "hanviet": "Cố Cung",
+      "pos": "danh từ riêng (địa danh)",
+      "meaning": "Cố Cung / Tử Cấm Thành (紫禁城 — cung điện hoàng gia nổi tiếng tại Bắc Kinh)",
+      "radical": "攵 (Phộc) / 宀 (Miên)",
+      "radicalMeaning": "Cung điện cổ xưa",
+      "strokeCount": 18,
+      "mnemonic": "Cố (故 - xưa cũ) + Cung (宫 - mái nhà 宀 có hai gian phòng lớn 吕) -> Cố Cung.",
+      "example": "你去故宫了吗？— 没有，我想明天去。",
+      "examplePinyin": "Nǐ qù Gùgōng le ma? — Méiyǒu, wǒ xiǎng míngtiān qù.",
+      "exampleMeaning": "Bạn đã đi Cố Cung chưa? — Chưa, tôi định ngày mai đi."
+    },
+    {
+      "id": "v16_16",
+      "word": "就",
+      "pinyin": "jiù",
+      "hanviet": "Tựu",
+      "pos": "phó từ",
+      "meaning": "Liền, ngay, đã, là, chính là (6 cách dùng trọng tâm HSK2: nối tiếp nhanh, sớm/ít, nhấn mạnh \"chính là\", thỏa hiệp)",
+      "radical": "尢 (Uông)",
+      "radicalMeaning": "Tiến tới ngay lập tức, hoàn thành nhanh",
+      "strokeCount": 12,
+      "mnemonic": "Phó từ vạn năng của HSK2: 回家后就给你打电话 (về nhà liền gọi ngay), 他就是韩国人 (anh ấy chính là người Hàn).",
+      "example": "我回家后，就给你打电话。骑车20分钟就到了。",
+      "examplePinyin": "Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà. Qíchē èrshí fēnzhōng jiù dào le.",
+      "exampleMeaning": "Sau khi về nhà mình sẽ gọi cho bạn ngay. Đạp xe 20 phút là tới rồi."
+    },
+    {
+      "id": "v16_17",
+      "word": "让",
+      "pinyin": "ràng",
+      "hanviet": "Nhượng",
+      "pos": "động từ",
+      "meaning": "1. Khiến, bảo, để cho, cho phép (câu kiêm ngữ: 老师让我写汉字, 妈妈不让我去玩儿).\n2. Nhường (你让你妹妹吧).",
+      "radical": "讠 (Ngôn)",
+      "radicalMeaning": "Lời nói nhường nhịn hoặc yêu cầu",
+      "strokeCount": 5,
+      "mnemonic": "Bộ Ngôn (讠 - lời nói) + chữ 上 (thượng - nhường phần hơn) -> Nhường / Bảo / Cho phép (让).",
+      "example": "老师让我写汉字。妈妈不让我去玩儿。",
+      "examplePinyin": "Lǎoshī ràng wǒ xiě Hànzì. Māma bú ràng wǒ qù wánr.",
+      "exampleMeaning": "Thầy giáo bảo tôi viết chữ Hán. Mẹ không cho tôi đi chơi."
+    },
+    {
+      "id": "v16_18",
+      "word": "使",
+      "pinyin": "shǐ",
+      "hanviet": "Sử",
+      "pos": "động từ",
+      "meaning": "Khiến cho, làm cho (thường dùng trong văn viết, đi với cảm xúc/khái niệm trừu tượng: 这件事使我很高兴)",
+      "radical": "亻 (Nhân đứng)",
+      "radicalMeaning": "Tác động khiến người khác thay đổi trạng thái",
+      "strokeCount": 8,
+      "mnemonic": "Bộ Nhân đứng (亻) + chữ 吏 (quan lại sai khiến) -> Khiến cho, làm cho (使 - sắc thái trang trọng hơn 让/叫).",
+      "example": "这件事使我很高兴。这本书使我开心。",
+      "examplePinyin": "Zhè jiàn shì shǐ wǒ hěn gāoxìng. Zhè běn shū shǐ wǒ kāixīn.",
+      "exampleMeaning": "Chuyện này khiến tôi rất vui. Quyển sách này làm tôi thấy vui vẻ."
+    },
+    {
+      "id": "v16_19",
+      "word": "感谢",
+      "pinyin": "gǎnxiè",
+      "hanviet": "Cảm tạ",
+      "pos": "động từ / danh từ",
+      "meaning": "Cảm ơn, cảm kích (trang trọng và sâu sắc hơn 谢谢; có thể đi với phó từ mức độ: 很感谢, 非常感谢)",
+      "radical": "心 (Tâm) / 讠 (Ngôn)",
+      "radicalMeaning": "Lời cảm ơn xuất phát từ tấm lòng",
+      "strokeCount": 25,
+      "mnemonic": "Cảm (感 - cảm động trong tim 心) + Tạ (谢 - lời cảm ơn 讠) -> Cảm ơn chân thành.",
+      "example": "好的，很感谢！非常感谢您的帮助。",
+      "examplePinyin": "Hǎo de, hěn gǎnxiè! Fēicháng gǎnxiè nín de bāngzhù.",
+      "exampleMeaning": "Được rồi, cảm ơn bạn nhiều lắm! Vô cùng cảm ơn sự giúp đỡ của ngài."
+    },
+    {
+      "id": "v16_20",
+      "word": "听说",
+      "pinyin": "tīngshuō",
+      "hanviet": "Thính thuyết",
+      "pos": "động từ",
+      "meaning": "Nghe nói (dẫn nguồn thông tin nghe được từ người khác hoặc trên mạng)",
+      "radical": "口 (Khẩu) / 讠 (Ngôn)",
+      "radicalMeaning": "Nghe người khác nói lại",
+      "strokeCount": 16,
+      "mnemonic": "Thính (听 - nghe) + Thuyết (说 - nói) -> Nghe nói (我也听说了).",
+      "example": "是啊，我也听说了。听说北京烤鸭很好吃。",
+      "examplePinyin": "Shì a, wǒ yě tīngshuō le. Tīngshuō Běijīng kǎoyā hěn hǎochī.",
+      "exampleMeaning": "Đúng vậy, mình cũng nghe nói rồi. Nghe nói vịt quay Bắc Kinh rất ngon."
+    },
+    {
+      "id": "v16_21",
+      "word": "马上",
+      "pinyin": "mǎshàng",
+      "hanviet": "Mã thượng",
+      "pos": "phó từ",
+      "meaning": "Ngay lập tức, lập tức, sắp sửa (thường kết hợp với 就: 我马上就来)",
+      "radical": "马 (Mã) / 一 (Nhất)",
+      "radicalMeaning": "Nhanh như phi trên lưng ngựa",
+      "strokeCount": 6,
+      "mnemonic": "Mã (马 - ngựa) + Thượng (上 - ở trên) -> Nhảy lên lưng ngựa phi đi ngay = Ngay lập tức (马上).",
+      "example": "我马上就来，你等我一下吧！",
+      "examplePinyin": "Wǒ mǎshàng jiù lái, nǐ děng wǒ yíxià ba!",
+      "exampleMeaning": "Tôi đến ngay lập tức đây, bạn đợi tôi một chút nhé!"
+    },
+    {
+      "id": "v16_22",
+      "word": "上周",
+      "pinyin": "shàngzhōu",
+      "hanviet": "Thượng chu",
+      "pos": "danh từ thời gian",
+      "meaning": "Tuần trước (= 上个星期; đối ứng: 这周 tuần này, 下周 tuần sau)",
+      "radical": "一 (Nhất) / 冂 (Quynh)",
+      "radicalMeaning": "Chu kỳ tuần lễ ngay trước đó",
+      "strokeCount": 11,
+      "mnemonic": "Thượng (上 - trước) + Chu (周 - tuần lễ) -> Tuần trước.",
+      "example": "小林和小李上周去北京玩了。",
+      "examplePinyin": "Xiǎolín hé Xiǎolǐ shàngzhōu qù Běijīng wán le.",
+      "exampleMeaning": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi."
+    }
+  ],
+  "grammarRules": [
+    {
+      "id": "g16_1",
+      "title": "Cấu trúc nhấn mạnh “是……的” (Thời gian, Địa điểm, Phương thức, Chủ thể, Mục đích)",
+      "rule": "1. Chức năng: Dùng cho sự việc ĐÃ XẢY RA để nhấn mạnh các yếu tố: Thời gian, Địa điểm, Phương thức, Chủ thể gây ra hành động hoặc Mục đích.\n2. Công thức: [S + (是) + Thời gian / Địa điểm / Phương thức / Chủ thể + Cụm V + 的]\n   - Yếu tố cần nhấn mạnh bắt buộc đặt ngay sau 是 (giữa 是 và 的).\n3. Quy tắc lược bỏ 是 (QUAN TRỌNG):\n   - Trong câu khẳng định và nghi vấn: CÓ THỂ lược bỏ 是 (他(是)在超市买的 / 你(是)怎么知道的？).\n   - Trong câu phủ định: KHÔNG ĐƯỢC lược bỏ 是, đặt 不 trước 是 -> [S + 不是 + ... + V + 的].",
+      "examples": [
+        {
+          "chinese": "我是昨天到北京的。",
+          "pinyin": "Wǒ shì zuótiān dào Běijīng de.",
+          "meaning": "Tôi đến Bắc Kinh vào ngày hôm qua. (nhấn mạnh thời gian)"
+        },
+        {
+          "chinese": "他是在哪儿买手机的？— 他是在超市买的。",
+          "pinyin": "Tā shì zài nǎr mǎi shǒujī de? — Tā shì zài chāoshì mǎi de.",
+          "meaning": "Anh ấy mua điện thoại ở đâu vậy? — Mua ở siêu thị đấy. (nhấn mạnh địa điểm)"
+        },
+        {
+          "chinese": "我们不是坐飞机来的。",
+          "pinyin": "Wǒmen bú shì zuò fēijī lái de.",
+          "meaning": "Chúng tôi không phải đi bằng máy bay đến đây. (phủ định không bỏ 是)"
+        },
+        {
+          "chinese": "是谁跟你说这件事的？",
+          "pinyin": "Shì shéi gēn nǐ shuō zhè jiàn shì de?",
+          "meaning": "Ai là người đã nói với bạn chuyện này vậy? (nhấn mạnh chủ thể)"
+        }
+      ]
+    },
+    {
+      "id": "g16_2",
+      "title": "Câu kiêm ngữ (兼语句) với động từ sai khiến: 请 · 叫 · 让 · 使",
+      "rule": "1. Cấu trúc: [Chủ ngữ + Động từ 1 (sai khiến) + Kiêm ngữ (O1 = S2) + Động từ 2 (+ Tân ngữ)]\n   - Tân ngữ của Động từ 1 đồng thời là Chủ ngữ thực hiện Động từ 2.\n2. Phân biệt sắc thái 4 động từ sai khiến (Slide 38):\n   - 请 (qǐng): Mời, nhờ một cách lịch sự (我想请你帮个忙 / 请你去看电影).\n   - 叫 (jiào): Bảo, sai khiến — dùng trong văn nói, quan hệ trên-dưới hoặc thân mật (爸爸叫我回家吃饭).\n   - 让 (ràng): Bảo, để cho, cho phép — dùng phổ biến cả văn nói & viết (老师让我写汉字 / 妈妈不让我去玩儿).\n   - 使 (shǐ): Khiến cho, làm cho — thiên về văn viết, đi với cảm xúc/tính từ trừu tượng (这件事使我很高兴).",
+      "examples": [
+        {
+          "chinese": "我想请你帮个忙。",
+          "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng.",
+          "meaning": "Tôi muốn nhờ bạn giúp một việc."
+        },
+        {
+          "chinese": "老师叫我说汉语。",
+          "pinyin": "Lǎoshī jiào wǒ shuō Hànyǔ.",
+          "meaning": "Thầy giáo bảo tôi nói tiếng Trung."
+        },
+        {
+          "chinese": "妈妈不让我去玩儿。",
+          "pinyin": "Māma bú ràng wǒ qù wánr.",
+          "meaning": "Mẹ không cho tôi đi chơi."
+        },
+        {
+          "chinese": "这本书使我很开心。",
+          "pinyin": "Zhè běn shū shǐ wǒ hěn kāixīn.",
+          "meaning": "Quyển sách này khiến tôi rất vui vẻ."
+        }
+      ]
+    },
+    {
+      "id": "g16_3",
+      "title": "Dùng 多 (duō) biểu thị số lượng xấp xỉ (“hơn...”)",
+      "rule": "Vị trí của chữ 多 phụ thuộc vào con số đứng trước có TRÒN CHỤC (10, 20, 100, 1000, 10000) hay KHÔNG (1–9, 12, 25...):\n1. Số tròn chục (từ 10 trở lên, tận cùng bằng 0): 多 đứng TRƯỚC lượng từ:\n   - [Số từ tròn chục + 多 + Lượng từ + Danh từ]\n   - VD: 十多个包子 (hơn 10 cái bánh bao), 三十多岁 (hơn 30 tuổi), 一万多名学生 (hơn 1 vạn sinh viên), 三百多名外国学生 (hơn 300 sinh viên nước ngoài).\n2. Số KHÔNG tròn chục (1–9 hoặc lẻ đơn vị): 多 đứng SAU lượng từ:\n   - [Số từ + Lượng từ + 多 + Danh từ]\n   - VD: 两斤多水果 (hơn 2 cân trái cây), 五岁多 (hơn 5 tuổi), 三个多小时 (hơn 3 tiếng đồng hồ).",
+      "examples": [
+        {
+          "chinese": "我们学校有一万多名学生。",
+          "pinyin": "Wǒmen xuéxiào yǒu yí wàn duō míng xuésheng.",
+          "meaning": "Trường chúng tôi có hơn 10.000 sinh viên. (số tròn chục -> 多 trước lượng từ)"
+        },
+        {
+          "chinese": "他吃了十多个包子。",
+          "pinyin": "Tā chī le shí duō gè bāozi.",
+          "meaning": "Anh ấy đã ăn hơn mười cái bánh bao."
+        },
+        {
+          "chinese": "我买了两斤多水果。",
+          "pinyin": "Wǒ mǎi le liǎng jīn duō shuǐguǒ.",
+          "meaning": "Tôi đã mua hơn 2 cân tàu hoa quả. (số < 10 -> 多 sau lượng từ)"
+        },
+        {
+          "chinese": "他每天学习三个多小时。",
+          "pinyin": "Tā měitiān xuéxí sān gè duō xiǎoshí.",
+          "meaning": "Mỗi ngày anh ấy học hơn 3 tiếng đồng hồ."
+        }
+      ]
+    },
+    {
+      "id": "g16_4",
+      "title": "6 cách dùng cốt lõi của Phó từ 就 (jiù) trong HSK2",
+      "rule": "1. Hành động 2 xảy ra NGAY SAU hành động 1 ([V1 + 了/后 + 就 + V2]): 下了班就去超市 / 回家后就给你打电话.\n2. Xảy ra/kết thúc trong thời gian RẤT NGẮN (đi với 马上, 一会儿): 我马上就来 / 再等一会儿就好了.\n3. Nhấn mạnh thời gian NGẮN hoặc số lượng ÍT (\"là...\"): 几块钱就能买一斤 / 骑车20分钟就到了.\n4. Sự việc xảy ra SỚM hơn dự tính (thường có 了 cuối câu: \"đã...\"): 作业早就写完了 / 他十五岁就去工作了.\n5. Nhấn mạnh sự khẳng định (\"chính là\"): 他就是韩国人 / 那边就有一间新教室.\n6. Đặt giữa 2 thành phần giống nhau biểu thị THỎA HIỆP (\"thì... vậy\"): 贵点儿就贵点儿吧.",
+      "examples": [
+        {
+          "chinese": "我回家后，就给你打电话。",
+          "pinyin": "Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà.",
+          "meaning": "Sau khi về nhà, mình sẽ gọi điện cho bạn ngay. (nối tiếp ngay)"
+        },
+        {
+          "chinese": "我马上就来。再等一会儿就好了。",
+          "pinyin": "Wǒ mǎshàng jiù lái. Zài děng yíhuìr jiù hǎo le.",
+          "meaning": "Tôi đến ngay đây. Đợi thêm một lát nữa là xong ngay. (nhanh chóng)"
+        },
+        {
+          "chinese": "骑车二十分钟就到了。",
+          "pinyin": "Qíchē èrshí fēnzhōng jiù dào le.",
+          "meaning": "Đạp xe 20 phút là tới nơi rồi. (thời gian ngắn)"
+        },
+        {
+          "chinese": "他就是韩国人。贵点儿就贵点儿吧。",
+          "pinyin": "Tā jiù shì Hánguó rén. Guì diǎnr jiù guì diǎnr ba.",
+          "meaning": "Anh ấy chính là người Hàn Quốc. Đắt chút thì đắt chút vậy. (nhấn mạnh & thỏa hiệp)"
+        }
+      ]
+    },
+    {
+      "id": "g16_5",
+      "title": "Cấu trúc “给 + Ai + 介绍 + Cái gì” & Động từ ly hợp 帮忙 (帮个忙 vs 帮我)",
+      "rule": "1. Giới thiệu cái gì/ai cho ai: [S + 给 + Người nghe + 介绍 + Đối tượng được giới thiệu]\n   - VD: 姐姐给他们介绍了很多北京的地方 (Chị gái giới thiệu cho họ nhiều nơi ở Bắc Kinh).\n2. Phân biệt 帮忙 (động từ ly hợp) và 帮 (động từ thường):\n   - 帮忙 KHÔNG mang trực tiếp tân ngữ phía sau (SAI: ×帮忙我) -> Phải tách: 帮我的忙 / 帮个忙 / 帮一下忙.\n   - 帮 mang trực tiếp tân ngữ chỉ người: 帮我, 帮朋友, 帮我看这个.",
+      "examples": [
+        {
+          "chinese": "我想给你们介绍我的女朋友。",
+          "pinyin": "Wǒ xiǎng gěi nǐmen jièshào wǒ de nǚpéngyou.",
+          "meaning": "Con muốn giới thiệu bạn gái con cho bố mẹ."
+        },
+        {
+          "chinese": "姐姐给他们介绍了很多北京的地方。",
+          "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+          "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh."
+        },
+        {
+          "chinese": "我想请你帮个忙，你能帮我吗？",
+          "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng, nǐ néng bāng wǒ ma?",
+          "meaning": "Mình muốn nhờ bạn giúp một việc, bạn có thể giúp mình không?"
+        }
+      ]
+    }
+  ],
+  "dialogueSections": [
+    {
+      "title": "Bài khóa 1: Lần đầu tiên đến Bắc Kinh du lịch (课文一 你是第一次来北京吗？)",
+      "lines": [
+        {
+          "speaker": "小刚",
+          "role": "小刚",
+          "chinese": "你是第一次来北京吗？",
+          "pinyin": "Nǐ shì dì-yī cì lái Běijīng ma?",
+          "meaning": "Bạn là lần đầu tiên đến Bắc Kinh à?",
+          "vietnamese": "Bạn là lần đầu tiên đến Bắc Kinh à?"
+        },
+        {
+          "speaker": "小丽",
+          "role": "小丽",
+          "chinese": "是的，是第一次来北京旅游的。",
+          "pinyin": "Shì de, shì dì-yī cì lái Běijīng lǚyóu de.",
+          "meaning": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy.",
+          "vietnamese": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy."
+        },
+        {
+          "speaker": "小刚",
+          "role": "小刚",
+          "chinese": "你去故宫了吗？",
+          "pinyin": "Nǐ qù Gùgōng le ma?",
+          "meaning": "Bạn đã đi Cố Cung chưa?",
+          "vietnamese": "Bạn đã đi Cố Cung chưa?"
+        },
+        {
+          "speaker": "小丽",
+          "role": "小丽",
+          "chinese": "没有，我想明天去。",
+          "pinyin": "Méiyǒu, wǒ xiǎng míngtiān qù.",
+          "meaning": "Chưa, tôi định ngày mai đi.",
+          "vietnamese": "Chưa, tôi định ngày mai đi."
+        },
+        {
+          "speaker": "小刚",
+          "role": "小刚",
+          "chinese": "北京很好玩，喜欢旅游的人都喜欢这里。",
+          "pinyin": "Běijīng hěn hǎowán, xǐhuan lǚyóu de rén dōu xǐhuan zhèlǐ.",
+          "meaning": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này.",
+          "vietnamese": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này."
+        },
+        {
+          "speaker": "小丽",
+          "role": "小丽",
+          "chinese": "太好了！谢谢你的介绍。",
+          "pinyin": "Tài hǎo le! Xièxie nǐ de jièshào.",
+          "meaning": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn.",
+          "vietnamese": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn."
+        }
+      ]
+    },
+    {
+      "title": "Bài khóa 2: Nhờ bạn giúp đỡ đi chơi Bắc Kinh (课文二 我想请你帮个忙)",
+      "lines": [
+        {
+          "speaker": "小林",
+          "role": "小林",
+          "chinese": "小丽，你好！我想请你帮个忙。",
+          "pinyin": "Xiǎolì, nǐ hǎo! Wǒ xiǎng qǐng nǐ bāng ge máng.",
+          "meaning": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc.",
+          "vietnamese": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc."
+        },
+        {
+          "speaker": "小丽",
+          "role": "小丽",
+          "chinese": "好啊，小林。你说。",
+          "pinyin": "Hǎo a, Xiǎolín. Nǐ shuō.",
+          "meaning": "Được thôi, Tiểu Lâm. Bạn nói đi.",
+          "vietnamese": "Được thôi, Tiểu Lâm. Bạn nói đi."
+        },
+        {
+          "speaker": "小林",
+          "role": "小林",
+          "chinese": "我来北京旅游了。我不知道去哪里玩，你能帮我吗？",
+          "pinyin": "Wǒ lái Běijīng lǚyóu le. Wǒ bù zhīdào qù nǎlǐ wán, nǐ néng bāng wǒ ma?",
+          "meaning": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?",
+          "vietnamese": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?"
+        },
+        {
+          "speaker": "小丽",
+          "role": "小丽",
+          "chinese": "不好意思，我已经出门了。我回家后，就给你打电话，好吗？",
+          "pinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le. Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà, hǎo ma?",
+          "meaning": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?",
+          "vietnamese": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?"
+        },
+        {
+          "speaker": "小林",
+          "role": "小林",
+          "chinese": "好的，很感谢！那我等你的电话。",
+          "pinyin": "Hǎo de, hěn gǎnxiè! Nà wǒ děng nǐ de diànhuà.",
+          "meaning": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé.",
+          "vietnamese": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé."
+        }
+      ]
+    },
+    {
+      "title": "Bài khóa 3: Trường mình có một vạn sinh viên! (课文三 我们学校有一万名学生啊！)",
+      "lines": [
+        {
+          "speaker": "小刚",
+          "role": "小刚",
+          "chinese": "我们学校有一万名学生啊！",
+          "pinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuésheng a!",
+          "meaning": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!",
+          "vietnamese": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!"
+        },
+        {
+          "speaker": "小丽",
+          "role": "小丽",
+          "chinese": "是啊，我也听说了。",
+          "pinyin": "Shì a, wǒ yě tīngshuō le.",
+          "meaning": "Đúng vậy, mình cũng nghe nói rồi.",
+          "vietnamese": "Đúng vậy, mình cũng nghe nói rồi."
+        },
+        {
+          "speaker": "小刚",
+          "role": "小刚",
+          "chinese": "你是怎么知道的？",
+          "pinyin": "Nǐ shì zěnme zhīdào de?",
+          "meaning": "Bạn biết bằng cách nào thế?",
+          "vietnamese": "Bạn biết bằng cách nào thế?"
+        },
+        {
+          "speaker": "小丽",
+          "role": "小丽",
+          "chinese": "在网上说的，网上还说我们学校有三百多名外国学生呢。",
+          "pinyin": "Zài wǎngshang shuō de, wǎngshang hái shuō wǒmen xuéxiào yǒu sānbǎi duō míng wàiguó xuésheng ne.",
+          "meaning": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+          "vietnamese": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ."
+        },
+        {
+          "speaker": "小丽",
+          "role": "小丽",
+          "chinese": "真的吗？我们学校真大啊！",
+          "pinyin": "Zhēn de ma? Wǒmen xuéxiào zhēn dà a!",
+          "meaning": "Thật không? Trường chúng ta to thật đấy!",
+          "vietnamese": "Thật không? Trường chúng ta to thật đấy!"
+        },
+        {
+          "speaker": "小刚",
+          "role": "小刚",
+          "chinese": "是啊，那边就有一间新教室，我们去看一下吧。",
+          "pinyin": "Shì a, nàbian jiù yǒu yì jiān xīn jiàoshì, wǒmen qù kàn yíxià ba.",
+          "meaning": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi.",
+          "vietnamese": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi."
+        },
+        {
+          "speaker": "小丽",
+          "role": "小丽",
+          "chinese": "好的，走吧。",
+          "pinyin": "Hǎo de, zǒu ba.",
+          "meaning": "Được rồi, đi thôi.",
+          "vietnamese": "Được rồi, đi thôi."
+        }
+      ]
+    },
+    {
+      "title": "Bài khóa 4: Tuần trước đi Bắc Kinh ăn vịt quay (课文四 上周去北京玩了)",
+      "lines": [
+        {
+          "speaker": "Đoạn văn",
+          "role": "Đoạn văn",
+          "chinese": "小林和小李上周去北京玩了。",
+          "pinyin": "Xiǎolín hé Xiǎolǐ shàngzhōu qù Běijīng wán le.",
+          "meaning": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi.",
+          "vietnamese": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi."
+        },
+        {
+          "speaker": "Đoạn văn",
+          "role": "Đoạn văn",
+          "chinese": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+          "pinyin": "Xiǎolín de jiějie qù jiē tāmen, hái qǐng tāmen chī le Běijīng kǎoyā.",
+          "meaning": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+          "vietnamese": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh."
+        },
+        {
+          "speaker": "Đoạn văn",
+          "role": "Đoạn văn",
+          "chinese": "姐姐给他们介绍了很多北京的地方。",
+          "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+          "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+          "vietnamese": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh."
+        },
+        {
+          "speaker": "Đoạn văn",
+          "role": "Đoạn văn",
+          "chinese": "他们的中文不太好，有时不太懂姐姐的意思。",
+          "pinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+          "meaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+          "vietnamese": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái."
+        }
+      ]
+    }
+  ],
+  "dialogue": [
+    {
+      "speaker": "小刚",
+      "role": "小刚",
+      "chinese": "你是第一次来北京吗？",
+      "pinyin": "Nǐ shì dì-yī cì lái Běijīng ma?",
+      "meaning": "Bạn là lần đầu tiên đến Bắc Kinh à?",
+      "vietnamese": "Bạn là lần đầu tiên đến Bắc Kinh à?"
+    },
+    {
+      "speaker": "小丽",
+      "role": "小丽",
+      "chinese": "是的，是第一次来北京旅游的。",
+      "pinyin": "Shì de, shì dì-yī cì lái Běijīng lǚyóu de.",
+      "meaning": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy.",
+      "vietnamese": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy."
+    },
+    {
+      "speaker": "小刚",
+      "role": "小刚",
+      "chinese": "你去故宫了吗？",
+      "pinyin": "Nǐ qù Gùgōng le ma?",
+      "meaning": "Bạn đã đi Cố Cung chưa?",
+      "vietnamese": "Bạn đã đi Cố Cung chưa?"
+    },
+    {
+      "speaker": "小丽",
+      "role": "小丽",
+      "chinese": "没有，我想明天去。",
+      "pinyin": "Méiyǒu, wǒ xiǎng míngtiān qù.",
+      "meaning": "Chưa, tôi định ngày mai đi.",
+      "vietnamese": "Chưa, tôi định ngày mai đi."
+    },
+    {
+      "speaker": "小刚",
+      "role": "小刚",
+      "chinese": "北京很好玩，喜欢旅游的人都喜欢这里。",
+      "pinyin": "Běijīng hěn hǎowán, xǐhuan lǚyóu de rén dōu xǐhuan zhèlǐ.",
+      "meaning": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này.",
+      "vietnamese": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này."
+    },
+    {
+      "speaker": "小丽",
+      "role": "小丽",
+      "chinese": "太好了！谢谢你的介绍。",
+      "pinyin": "Tài hǎo le! Xièxie nǐ de jièshào.",
+      "meaning": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn.",
+      "vietnamese": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn."
+    },
+    {
+      "speaker": "小林",
+      "role": "小林",
+      "chinese": "小丽，你好！我想请你帮个忙。",
+      "pinyin": "Xiǎolì, nǐ hǎo! Wǒ xiǎng qǐng nǐ bāng ge máng.",
+      "meaning": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc.",
+      "vietnamese": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc."
+    },
+    {
+      "speaker": "小丽",
+      "role": "小丽",
+      "chinese": "好啊，小林。你说。",
+      "pinyin": "Hǎo a, Xiǎolín. Nǐ shuō.",
+      "meaning": "Được thôi, Tiểu Lâm. Bạn nói đi.",
+      "vietnamese": "Được thôi, Tiểu Lâm. Bạn nói đi."
+    },
+    {
+      "speaker": "小林",
+      "role": "小林",
+      "chinese": "我来北京旅游了。我不知道去哪里玩，你能帮我吗？",
+      "pinyin": "Wǒ lái Běijīng lǚyóu le. Wǒ bù zhīdào qù nǎlǐ wán, nǐ néng bāng wǒ ma?",
+      "meaning": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?",
+      "vietnamese": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?"
+    },
+    {
+      "speaker": "小丽",
+      "role": "小丽",
+      "chinese": "不好意思，我已经出门了。我回家后，就给你打电话，好吗？",
+      "pinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le. Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà, hǎo ma?",
+      "meaning": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?",
+      "vietnamese": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?"
+    },
+    {
+      "speaker": "小林",
+      "role": "小林",
+      "chinese": "好的，很感谢！那我等你的电话。",
+      "pinyin": "Hǎo de, hěn gǎnxiè! Nà wǒ děng nǐ de diànhuà.",
+      "meaning": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé.",
+      "vietnamese": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé."
+    },
+    {
+      "speaker": "小刚",
+      "role": "小刚",
+      "chinese": "我们学校有一万名学生啊！",
+      "pinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuésheng a!",
+      "meaning": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!",
+      "vietnamese": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!"
+    },
+    {
+      "speaker": "小丽",
+      "role": "小丽",
+      "chinese": "是啊，我也听说了。",
+      "pinyin": "Shì a, wǒ yě tīngshuō le.",
+      "meaning": "Đúng vậy, mình cũng nghe nói rồi.",
+      "vietnamese": "Đúng vậy, mình cũng nghe nói rồi."
+    },
+    {
+      "speaker": "小刚",
+      "role": "小刚",
+      "chinese": "你是怎么知道的？",
+      "pinyin": "Nǐ shì zěnme zhīdào de?",
+      "meaning": "Bạn biết bằng cách nào thế?",
+      "vietnamese": "Bạn biết bằng cách nào thế?"
+    },
+    {
+      "speaker": "小丽",
+      "role": "小丽",
+      "chinese": "在网上说的，网上还说我们学校有三百多名外国学生呢。",
+      "pinyin": "Zài wǎngshang shuō de, wǎngshang hái shuō wǒmen xuéxiào yǒu sānbǎi duō míng wàiguó xuésheng ne.",
+      "meaning": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+      "vietnamese": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ."
+    },
+    {
+      "speaker": "小丽",
+      "role": "小丽",
+      "chinese": "真的吗？我们学校真大啊！",
+      "pinyin": "Zhēn de ma? Wǒmen xuéxiào zhēn dà a!",
+      "meaning": "Thật không? Trường chúng ta to thật đấy!",
+      "vietnamese": "Thật không? Trường chúng ta to thật đấy!"
+    },
+    {
+      "speaker": "小刚",
+      "role": "小刚",
+      "chinese": "是啊，那边就有一间新教室，我们去看一下吧。",
+      "pinyin": "Shì a, nàbian jiù yǒu yì jiān xīn jiàoshì, wǒmen qù kàn yíxià ba.",
+      "meaning": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi.",
+      "vietnamese": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi."
+    },
+    {
+      "speaker": "小丽",
+      "role": "小丽",
+      "chinese": "好的，走吧。",
+      "pinyin": "Hǎo de, zǒu ba.",
+      "meaning": "Được rồi, đi thôi.",
+      "vietnamese": "Được rồi, đi thôi."
+    },
+    {
+      "speaker": "Đoạn văn",
+      "role": "Đoạn văn",
+      "chinese": "小林和小李上周去北京玩了。",
+      "pinyin": "Xiǎolín hé Xiǎolǐ shàngzhōu qù Běijīng wán le.",
+      "meaning": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi.",
+      "vietnamese": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi."
+    },
+    {
+      "speaker": "Đoạn văn",
+      "role": "Đoạn văn",
+      "chinese": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+      "pinyin": "Xiǎolín de jiějie qù jiē tāmen, hái qǐng tāmen chī le Běijīng kǎoyā.",
+      "meaning": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+      "vietnamese": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh."
+    },
+    {
+      "speaker": "Đoạn văn",
+      "role": "Đoạn văn",
+      "chinese": "姐姐给他们介绍了很多北京的地方。",
+      "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+      "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+      "vietnamese": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh."
+    },
+    {
+      "speaker": "Đoạn văn",
+      "role": "Đoạn văn",
+      "chinese": "他们的中文不太好，有时不太懂姐姐的意思。",
+      "pinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+      "meaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+      "vietnamese": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái."
+    }
+  ],
+  "sentenceBank": [
+    {
+      "id": "sb16_1",
+      "hanzi": "我是第一次来北京旅游的。",
+      "chinese": "我是第一次来北京旅游的。",
+      "pinyin": "Wǒ shì dì-yī cì lái Běijīng lǚyóu de.",
+      "vietnamese": "Tôi là lần đầu tiên đến Bắc Kinh du lịch.",
+      "meaning": "Tôi là lần đầu tiên đến Bắc Kinh du lịch.",
+      "hint": "Cấu trúc 是……的"
+    },
+    {
+      "id": "sb16_2",
+      "hanzi": "你去故宫了吗？— 没有，我想明天去。",
+      "chinese": "你去故宫了吗？— 没有，我想明天去。",
+      "pinyin": "Nǐ qù Gùgōng le ma? — Méiyǒu, wǒ xiǎng míngtiān qù.",
+      "vietnamese": "Bạn đã đi Cố Cung chưa? — Chưa, tôi định ngày mai đi.",
+      "meaning": "Bạn đã đi Cố Cung chưa? — Chưa, tôi định ngày mai đi.",
+      "hint": "故宫"
+    },
+    {
+      "id": "sb16_3",
+      "hanzi": "我想请你帮个忙。",
+      "chinese": "我想请你帮个忙。",
+      "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng.",
+      "vietnamese": "Mình muốn nhờ bạn giúp một việc.",
+      "meaning": "Mình muốn nhờ bạn giúp một việc.",
+      "hint": "Câu kiêm ngữ 请 + 帮个忙"
+    },
+    {
+      "id": "sb16_4",
+      "hanzi": "不好意思，我已经出门了。",
+      "chinese": "不好意思，我已经出门了。",
+      "pinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le.",
+      "vietnamese": "Ngại quá, mình đã ra ngoài rồi.",
+      "meaning": "Ngại quá, mình đã ra ngoài rồi.",
+      "hint": "不好意思"
+    },
+    {
+      "id": "sb16_5",
+      "hanzi": "我回家后，就给你打电话，好吗？",
+      "chinese": "我回家后，就给你打电话，好吗？",
+      "pinyin": "Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà, hǎo ma?",
+      "vietnamese": "Sau khi về nhà mình sẽ gọi điện cho bạn ngay, được không?",
+      "meaning": "Sau khi về nhà mình sẽ gọi điện cho bạn ngay, được không?",
+      "hint": "Phó từ 就 nối tiếp"
+    },
+    {
+      "id": "sb16_6",
+      "hanzi": "我们学校有一万多名学生。",
+      "chinese": "我们学校有一万多名学生。",
+      "pinyin": "Wǒmen xuéxiào yǒu yí wàn duō míng xuésheng.",
+      "vietnamese": "Trường chúng tôi có hơn một vạn sinh viên.",
+      "meaning": "Trường chúng tôi có hơn một vạn sinh viên.",
+      "hint": "Số tròn chục + 多 + 名"
+    },
+    {
+      "id": "sb16_7",
+      "hanzi": "网上还说我们学校有三百多名外国学生呢。",
+      "chinese": "网上还说我们学校有三百多名外国学生呢。",
+      "pinyin": "Wǎngshang hái shuō wǒmen xuéxiào yǒu sānbǎi duō míng wàiguó xuésheng ne.",
+      "vietnamese": "Trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+      "meaning": "Trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+      "hint": "网上 / 三百多名"
+    },
+    {
+      "id": "sb16_8",
+      "hanzi": "那边就有一间新教室，我们去看一下吧。",
+      "chinese": "那边就有一间新教室，我们去看一下吧。",
+      "pinyin": "Nàbian jiù yǒu yì jiān xīn jiàoshì, wǒmen qù kàn yíxià ba.",
+      "vietnamese": "Bên kia có ngay một phòng học mới, chúng ta qua xem một chút đi.",
+      "meaning": "Bên kia có ngay một phòng học mới, chúng ta qua xem một chút đi.",
+      "hint": "一间教室"
+    },
+    {
+      "id": "sb16_9",
+      "hanzi": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+      "chinese": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+      "pinyin": "Xiǎolín de jiějie qù jiē tāmen, hái qǐng tāmen chī le Běijīng kǎoyā.",
+      "vietnamese": "Chị gái Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+      "meaning": "Chị gái Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+      "hint": "北京烤鸭"
+    },
+    {
+      "id": "sb16_10",
+      "hanzi": "姐姐给他们介绍了很多北京的地方。",
+      "chinese": "姐姐给他们介绍了很多北京的地方。",
+      "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+      "vietnamese": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+      "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+      "hint": "给 + Ai + 介绍"
+    },
+    {
+      "id": "sb16_11",
+      "hanzi": "他们的中文不太好，有时不太懂姐姐的意思。",
+      "chinese": "他们的中文不太好，有时不太懂姐姐的意思。",
+      "pinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+      "vietnamese": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+      "meaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+      "hint": "有时 / 懂 / 意思"
+    },
+    {
+      "id": "sb16_12",
+      "hanzi": "我们不是坐飞机来的。",
+      "chinese": "我们不是坐飞机来的。",
+      "pinyin": "Wǒmen bú shì zuò fēijī lái de.",
+      "vietnamese": "Chúng tôi không phải đi bằng máy bay đến đây.",
+      "meaning": "Chúng tôi không phải đi bằng máy bay đến đây.",
+      "hint": "Phủ định 不是……的"
+    },
+    {
+      "id": "sb16_13",
+      "hanzi": "老师让我写汉字，妈妈不让我去玩儿。",
+      "chinese": "老师让我写汉字，妈妈不让我去玩儿。",
+      "pinyin": "Lǎoshī ràng wǒ xiě Hànzì, māma bú ràng wǒ qù wánr.",
+      "vietnamese": "Thầy giáo bảo tôi viết chữ Hán, mẹ không cho tôi đi chơi.",
+      "meaning": "Thầy giáo bảo tôi viết chữ Hán, mẹ không cho tôi đi chơi.",
+      "hint": "Câu kiêm ngữ với 让"
+    },
+    {
+      "id": "sb16_14",
+      "hanzi": "我买了两斤多水果，骑车二十分钟就到了。",
+      "chinese": "我买了两斤多水果，骑车二十分钟就到了。",
+      "pinyin": "Wǒ mǎi le liǎng jīn duō shuǐguǒ, qíchē èrshí fēnzhōng jiù dào le.",
+      "vietnamese": "Tôi mua hơn 2 cân tàu hoa quả, đạp xe 20 phút là tới rồi.",
+      "meaning": "Tôi mua hơn 2 cân tàu hoa quả, đạp xe 20 phút là tới rồi.",
+      "hint": "两斤多 + 就"
+    },
+    {
+      "id": "sb16_15",
+      "hanzi": "我马上就来，再等一会儿就好了。",
+      "chinese": "我马上就来，再等一会儿就好了。",
+      "pinyin": "Wǒ mǎshàng jiù lái, zài děng yíhuìr jiù hǎo le.",
+      "vietnamese": "Tôi đến ngay lập tức đây, đợi thêm một lát nữa là xong ngay.",
+      "meaning": "Tôi đến ngay lập tức đây, đợi thêm một lát nữa là xong ngay.",
+      "hint": "马上就..."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Dùng cấu trúc “是……的” để nói \"Chúng tôi KHÔNG PHẢI đi bằng máy bay đến đây\":",
+      "options": [
+        "我们不坐飞机来的。",
+        "我们不是坐飞机来的。",
+        "我们没是坐飞机来的。",
+        "我们是坐飞机不来的。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Trong câu phủ định với cấu trúc nhấn mạnh 是……的, KHÔNG ĐƯỢC lược bỏ 是: 我们不是坐飞机来的。"
+    },
+    {
+      "question": "Chọn vị trí ĐÚNG của chữ 多 để nói \"hơn 3 tiếng đồng hồ\" (số không tròn chục):",
+      "options": [
+        "三多个小时",
+        "三个多小时",
+        "多三个小时",
+        "三个小时多"
+      ],
+      "answerIndex": 1,
+      "explanation": "Khi số lượng KHÔNG tròn chục (như 3), 多 đứng SAU lượng từ: 三个多小时."
+    },
+    {
+      "question": "Chọn vị trí ĐÚNG của chữ 多 để nói \"hơn 20 học sinh\" (số tròn chục):",
+      "options": [
+        "二十个多学生",
+        "二十多个学生",
+        "多二十个学生",
+        "二十学生多个"
+      ],
+      "answerIndex": 1,
+      "explanation": "Khi số lượng TRÒN CHỤC (10, 20, 100...), 多 đứng TRƯỚC lượng từ: 二十多个学生."
+    },
+    {
+      "question": "Câu kiêm ngữ nào diễn đạt ĐÚNG nghĩa \"Mẹ không cho tôi đi chơi\"?",
+      "options": [
+        "妈妈不让我去玩儿。",
+        "妈妈让我不去玩儿。",
+        "妈妈不使我去玩儿。",
+        "妈妈没请我去玩儿。"
+      ],
+      "answerIndex": 0,
+      "explanation": "Câu kiêm ngữ phủ định đặt 不 trước động từ sai khiến thứ nhất: 妈妈不让我去玩儿。"
+    },
+    {
+      "question": "Trong các câu sau, câu nào dùng ĐÚNG động từ ly hợp 帮忙?",
+      "options": [
+        "你能帮忙我吗？",
+        "我想请你帮个忙。",
+        "他帮忙了我很多。",
+        "你可以帮忙我看一下吗？"
+      ],
+      "answerIndex": 1,
+      "explanation": "帮忙 là động từ ly hợp không mang tân ngữ trực tiếp phía sau; muốn nói \"giúp một việc\" tách thành 帮个忙 (hoặc dùng 帮我)."
+    },
+    {
+      "question": "Phó từ 就 trong câu \"骑车20分钟就到了。\" biểu thị sắc thái gì?",
+      "options": [
+        "Thời gian rất dài",
+        "Thời gian ngắn / đến rất nhanh (\"là đã tới\")",
+        "Sự thỏa hiệp miễn cưỡng",
+        "Phủ định hành động"
+      ],
+      "answerIndex": 1,
+      "explanation": "就 đặt sau cụm thời gian/số lượng biểu thị thời gian ngắn hoặc số lượng ít (\"chỉ mất 20 phút là tới rồi\")."
+    },
+    {
+      "question": "Động từ sai khiến nào thiên về văn viết, thường đi với cảm xúc/khái niệm trừu tượng (VD: \"Chuyện này khiến tôi rất vui\")?",
+      "options": [
+        "叫",
+        "请",
+        "使",
+        "问"
+      ],
+      "answerIndex": 2,
+      "explanation": "使 (shǐ) thường dùng trong văn viết đi với tính từ/cảm xúc trừu tượng: 这件事使我很高兴。"
+    },
+    {
+      "question": "Cụm \"不好意思，我已经出门了。\" có nghĩa là gì?",
+      "options": [
+        "Không có ý nghĩa gì, tôi đã ra ngoài rồi.",
+        "Thật ngại quá, tôi đã ra ngoài rồi.",
+        "Đừng khách sáo, tôi sắp ra ngoài rồi.",
+        "Xin hỏi, bạn đã ra ngoài chưa?"
+      ],
+      "answerIndex": 1,
+      "explanation": "不好意思 (bù hǎoyìsi) = thật ngại quá, xin lỗi (khi từ chối hoặc làm phiền ai)."
+    },
+    {
+      "question": "Để nói \"Chị gái giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh\", dùng cấu trúc nào?",
+      "options": [
+        "姐姐介绍给他们很多北京的地方。",
+        "姐姐给他们介绍了很多北京的地方。",
+        "姐姐在他们介绍了北京的地方。",
+        "姐姐让介绍他们北京的地方。"
+      ],
+      "answerIndex": 1,
+      "explanation": "Cấu trúc chuẩn trong slide: [S + 给 + Ai + 介绍 + Cái gì] -> 姐姐给他们介绍了很多北京的地方。"
+    },
+    {
+      "question": "Lượng từ nào dùng trang trọng cho người trong câu \"我们学校有一万___学生\"?",
+      "options": [
+        "间 (jiān)",
+        "次 (cì)",
+        "名 (míng)",
+        "本 (běn)"
+      ],
+      "answerIndex": 2,
+      "explanation": "名 (míng) là lượng từ trang trọng chuyên dùng đếm người (一名学生, 一万名学生)."
     }
   ]
 };

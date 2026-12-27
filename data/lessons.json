@@ -830,7 +830,10 @@
           }
         ]
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 1,
+    "shortLabel": "H1 - Bài 1"
   },
   {
     "id": 2,
@@ -2367,7 +2370,10 @@
           }
         ]
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 2,
+    "shortLabel": "H1 - Bài 2"
   },
   {
     "id": 3,
@@ -4230,7 +4236,10 @@
           }
         ]
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 3,
+    "shortLabel": "H1 - Bài 3"
   },
   {
     "id": 4,
@@ -5838,7 +5847,10 @@
           }
         ]
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 4,
+    "shortLabel": "H1 - Bài 4"
   },
   {
     "id": 5,
@@ -7546,7 +7558,10 @@
         "explanation": "Sau Thứ Bảy là Chủ nhật, trong tiếng Trung gọi là '星期日' (xīngqīrì) hoặc '星期天' (xīngqītiān).",
         "answerIndex": 2
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 5,
+    "shortLabel": "H1 - Bài 5"
   },
   {
     "id": 6,
@@ -9402,7 +9417,10 @@
         "explanation": "'奶茶' (nǎichá) là trà sữa (ghép từ 奶 nǎi - sữa + 茶 chá - trà).",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 6,
+    "shortLabel": "H1 - Bài 6"
   },
   {
     "id": 7,
@@ -10949,7 +10967,10 @@
         "explanation": "Trật tự chuẩn câu tiếng Trung: Chủ ngữ (我) + Thời gian (晚上八点) + Nơi chốn (去医院) + Hành động (上班).",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 7,
+    "shortLabel": "H1 - Bài 7"
   },
   {
     "id": 8,
@@ -12337,7 +12358,10 @@
         "explanation": "Cấu trúc chỉ vị trí chuẩn: Chủ ngữ (小猫) + 在 + Danh từ địa điểm & phương vị từ (桌子下) + 呢.",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 8,
+    "shortLabel": "H1 - Bài 8"
   },
   {
     "id": 9,
@@ -13493,7 +13517,10 @@
         "explanation": "Câu tồn hiện theo cấu trúc: Nơi chốn (学校后面) + 有 + Cụm số lượng từ + Danh từ (一个公园).",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 9,
+    "shortLabel": "H1 - Bài 9"
   },
   {
     "id": 10,
@@ -14762,7 +14789,10 @@
         "explanation": "Bộ Bối (贝 - vỏ sò cổ đại dùng làm tiền tệ) biểu thị tài sản, tiền bạc, giá trị mua bán.",
         "answerIndex": 1
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 10,
+    "shortLabel": "H1 - Bài 10"
   },
   {
     "id": 11,
@@ -15940,7 +15970,10 @@
         "answerIndex": 0,
         "explanation": "Vế 1 biểu thị đang học bài dùng 正在; vế 2 rủ đi chỗ kia chơi dùng 那里 (câu trần thuật đề nghị, không phải câu hỏi vị trí)."
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 11,
+    "shortLabel": "H1 - Bài 11"
   },
   {
     "id": 12,
@@ -17028,7 +17061,10 @@
         "answerIndex": 1,
         "explanation": "Chữ 冷 (lạnh) có bộ Băng 2 chấm (冫) ở bên trái biểu thị băng giá, lạnh lẽo."
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 12,
+    "shortLabel": "H1 - Bài 12"
   },
   {
     "id": 13,
@@ -17996,7 +18032,10 @@
         "answerIndex": 0,
         "explanation": "Xin phép ngồi dùng \"我可以坐这儿吗？\", đáp lại lịch sự dùng \"没问题，请坐！\""
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 13,
+    "shortLabel": "H1 - Bài 13"
   },
   {
     "id": 14,
@@ -19071,7 +19110,10 @@
         "answerIndex": 0,
         "explanation": "早 (sớm) + 起 (dậy) = 早起 (dậy sớm); 晚 (muộn) + 睡 (ngủ) = 晚睡 (ngủ muộn)."
       }
-    ]
+    ],
+    "level": "H1",
+    "lessonNum": 14,
+    "shortLabel": "H1 - Bài 14"
   },
   {
     "id": 15,
@@ -19985,6 +20027,1211 @@
         ],
         "answerIndex": 1,
         "explanation": "Hỏi thời lượng di chuyển dùng mẫu [从 A 到 B (Phương tiện) 要几个小时？]."
+      }
+    ],
+    "level": "H1",
+    "lessonNum": 15,
+    "shortLabel": "H1 - Bài 15"
+  },
+  {
+    "id": 16,
+    "level": "H2",
+    "lessonNum": 1,
+    "shortLabel": "H2 - Bài 1",
+    "wordFamilySorted": true,
+    "title": "H2 - Bài 1: Tôi lần đầu tiên đến Bắc Kinh du lịch (第一课 我是第一次来北京旅游)",
+    "subtitle": "Cấu trúc nhấn mạnh “是……的” · Câu kiêm ngữ (请/叫/让/使) · Số xấp xỉ với 多 · 6 cách dùng Phó từ 就",
+    "theme": "Du lịch Bắc Kinh, Cố Cung, vịt quay Bắc Kinh & Giao tiếp nhờ giúp đỡ",
+    "phonetics": {
+      "initials": [
+        "c",
+        "l",
+        "j",
+        "b",
+        "m",
+        "w",
+        "d",
+        "r",
+        "sh"
+      ],
+      "finals": [
+        "i",
+        "ü",
+        "ou",
+        "ie",
+        "ao",
+        "ang",
+        "eng",
+        "iu"
+      ],
+      "toneRules": [
+        {
+          "badge": "Trọng tâm 1",
+          "name": "Biến điệu chữ 不 trong 不好意思 & 不太懂",
+          "formula": "不好意思 (bù hǎoyìsi) | 不太懂 (bú tài dǒng) | 不是 (bú shì)",
+          "rule": "Trước thanh 3 (好 hǎo) chữ 不 đọc nguyên thanh 4 (bù hǎoyìsi); trước thanh 4 (太 tài, 是 shì) chữ 不 biến thành thanh 2 (bú). Chú ý 思 trong 意思 đọc thanh nhẹ (yìsi).",
+          "examples": [
+            {
+              "char": "不好意思",
+              "written": "bù hǎo yì si",
+              "spoken": "bù hǎoyìsi",
+              "meaning": "thật ngại quá, xin lỗi"
+            },
+            {
+              "char": "意思",
+              "written": "yì sī",
+              "spoken": "yìsi",
+              "meaning": "ý nghĩa"
+            },
+            {
+              "char": "第一次",
+              "written": "dì yī cì",
+              "spoken": "dì-yī cì",
+              "meaning": "lần thứ nhất (一 đọc thanh 1)"
+            }
+          ]
+        },
+        {
+          "badge": "Trọng tâm 2",
+          "name": "Âm 啊 (a) cuối câu & Biến điệu 一 trong 一万名, 一间, 一下",
+          "formula": "一万 (yí wàn) | 一间 (yì jiān) | 好啊 (hǎo a) | 是啊 (shì a)",
+          "rule": "一 đứng trước thanh 4 (万 wàn) đổi thành thanh 2 (yí wàn); đứng trước thanh 1 (间 jiān) đổi thành thanh 4 (yì jiān). Trợ từ ngữ khí 啊 (a) luôn đọc thanh nhẹ, hòa âm nhẹ nhàng cuối câu.",
+          "examples": [
+            {
+              "char": "一万名",
+              "written": "yī wàn míng",
+              "spoken": "yí wàn míng",
+              "meaning": "10.000 người"
+            },
+            {
+              "char": "一间教室",
+              "written": "yī jiān jiàoshì",
+              "spoken": "yì jiān jiàoshì",
+              "meaning": "một phòng học"
+            },
+            {
+              "char": "好啊",
+              "written": "hǎo a",
+              "spoken": "hǎo a",
+              "meaning": "được thôi"
+            }
+          ]
+        }
+      ]
+    },
+    "strokeRules": [
+      {
+        "id": "sr16_1",
+        "rule": "Chữ 旅 (lǚ - du lịch): Trái trước phải sau — Phương (方) + bộ Nhân nằm + phần dưới",
+        "char": "旅",
+        "desc": "Viết bộ Phương (方 - 4 nét) bên trái trước, sau đó viết phẩy, ngang ở góc trên phải rồi viết phần dưới (phẩy → sổ hất → phẩy → mác) — tổng 10 nét."
+      },
+      {
+        "id": "sr16_2",
+        "rule": "Chữ 帮 (bāng - giúp đỡ): Trên trước dưới sau — 邦 (trên) + Cân 巾 (dưới)",
+        "char": "帮",
+        "desc": "Viết phần trên 邦 (ngang → ngang → ngang → phẩy, rồi bộ Ấp 阝 phải) trước, cuối cùng viết bộ Cân 巾 (sổ → ngang gập móc → sổ giữa) ở dưới — tổng 9 nét."
+      },
+      {
+        "id": "sr16_3",
+        "rule": "Chữ 等 (děng - đợi): Trên bộ Trúc (竹), dưới chữ Tự (寺)",
+        "char": "等",
+        "desc": "Viết bộ Trúc ⺮ (6 nét) ở trên trước, sau đó viết 土 (Thổ) rồi 寸 (Thốn) ở dưới — tổng 12 nét."
+      },
+      {
+        "id": "sr16_4",
+        "rule": "Chữ 就 (jiù - liền, chính là): Trái trước phải sau — Kinh (京) + Vưu (尤)",
+        "char": "就",
+        "desc": "Viết chữ 京 (8 nét) bên trái trước, sau đó viết chữ 尤 (ngang → phẩy → sổ cong móc → chấm) bên phải — tổng 12 nét."
+      }
+    ],
+    "vocabulary": [
+      {
+        "id": "v16_1",
+        "word": "次",
+        "pinyin": "cì",
+        "hanviet": "Thứ",
+        "pos": "lượng từ",
+        "meaning": "Lần (lượng từ động lượng chỉ số lần xảy ra của hành động: 第一次 lần đầu, 两次 2 lần, 几次 mấy lần)",
+        "radical": "冫 (Băng) / 欠 (Khiếm)",
+        "radicalMeaning": "Thứ tự, số lần lặp lại",
+        "strokeCount": 6,
+        "mnemonic": "Hai chấm băng (冫) + Khiếm (欠) -> Thứ tự, số lần (第一次 lần thứ nhất).",
+        "example": "你去北京几次了？— 这是第一次。",
+        "examplePinyin": "Nǐ qù Běijīng jǐ cì le? — Zhè shì dì-yī cì.",
+        "exampleMeaning": "Bạn đi Bắc Kinh mấy lần rồi? — Đây là lần đầu tiên."
+      },
+      {
+        "id": "v16_2",
+        "word": "旅游",
+        "pinyin": "lǚyóu",
+        "hanviet": "Lữ du",
+        "pos": "động từ",
+        "meaning": "Du lịch, đi du lịch (去北京旅游 đi Bắc Kinh du lịch)",
+        "radical": "方 (Phương) / 氵 (Thủy)",
+        "radicalMeaning": "Đi xa chu du bốn phương",
+        "strokeCount": 22,
+        "mnemonic": "Lữ (旅 - lữ hành, bộ Phương bốn phương) + Du (游 - dạo chơi, có bộ Thủy) -> Đi du lịch.",
+        "example": "我是第一次来北京旅游的。",
+        "examplePinyin": "Wǒ shì dì-yī cì lái Běijīng lǚyóu de.",
+        "exampleMeaning": "Tôi là lần đầu tiên đến Bắc Kinh du lịch."
+      },
+      {
+        "id": "v16_3",
+        "word": "介绍",
+        "pinyin": "jièshào",
+        "hanviet": "Giới thiệu",
+        "pos": "động từ / danh từ",
+        "meaning": "Giới thiệu; lời giới thiệu (cấu trúc: 给 + Ai + 介绍 + Cái gì)",
+        "radical": "人 (Nhân) / 纟 (Mịch)",
+        "radicalMeaning": "Kết nối con người với nhau",
+        "strokeCount": 12,
+        "mnemonic": "Giới (介 - ở giữa làm cầu nối) + Thiệu (绍 - sợi tơ 纟 nối kết) -> Giới thiệu.",
+        "example": "我想给你们介绍我的女朋友。谢谢你的介绍！",
+        "examplePinyin": "Wǒ xiǎng gěi nǐmen jièshào wǒ de nǚpéngyou. Xièxie nǐ de jièshào!",
+        "exampleMeaning": "Con muốn giới thiệu bạn gái con với bố mẹ. Cảm ơn lời giới thiệu của bạn!"
+      },
+      {
+        "id": "v16_4",
+        "word": "帮忙",
+        "pinyin": "bāngmáng",
+        "hanviet": "Bang mang",
+        "pos": "động từ ly hợp / danh từ",
+        "meaning": "Giúp đỡ (là ĐỘNG TỪ LY HỢP: không trực tiếp mang tân ngữ phía sau! Khi tách: 帮个忙, 帮我的忙)",
+        "radical": "巾 (Cân) / 忄 (Tâm đứng)",
+        "radicalMeaning": "Đỡ đần lúc người khác đang bận rộn",
+        "strokeCount": 15,
+        "mnemonic": "Bang (帮 - giúp) + Mang (忙 - bận rộn) -> Giúp lúc bận. Lưu ý tách ly hợp: 请你帮个忙 (không nói ×帮忙我).",
+        "example": "我想请你帮个忙。有件事需要你帮忙。",
+        "examplePinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng. Yǒu jiàn shì xūyào nǐ bāngmáng.",
+        "exampleMeaning": "Mình muốn nhờ bạn giúp một việc. Có việc này cần bạn giúp đỡ."
+      },
+      {
+        "id": "v16_5",
+        "word": "帮",
+        "pinyin": "bāng",
+        "hanviet": "Bang",
+        "pos": "động từ",
+        "meaning": "Giúp, giúp đỡ (mang tân ngữ trực tiếp: 帮我 giúp tôi, 帮我看一下 giúp tôi xem một chút)",
+        "radical": "巾 (Cân)",
+        "radicalMeaning": "Trợ giúp, hỗ trợ",
+        "strokeCount": 9,
+        "mnemonic": "Khác với 帮忙 (ly hợp không mang O sau), đơn âm tiết 帮 đi trực tiếp với người: 帮我, 帮他.",
+        "example": "你能帮我吗？请问，你可以帮我看这个吗？",
+        "examplePinyin": "Nǐ néng bāng wǒ ma? Qǐngwèn, nǐ kěyǐ bāng wǒ kàn zhège ma?",
+        "exampleMeaning": "Bạn có thể giúp mình không? Xin hỏi bạn có thể xem giúp tôi cái này không?"
+      },
+      {
+        "id": "v16_6",
+        "word": "不好意思",
+        "pinyin": "bù hǎoyìsi",
+        "hanviet": "Bất hảo ý tứ",
+        "pos": "cụm từ giao tiếp",
+        "meaning": "Thật ngại quá; xin lỗi (nhẹ nhàng hơn 对不起, dùng khi làm phiền, từ chối hoặc bối rối)",
+        "radical": "女 (Nữ) / 心 (Tâm)",
+        "radicalMeaning": "Cảm giác áy náy, ngại ngùng trong lòng",
+        "strokeCount": 32,
+        "mnemonic": "Không (不) + tốt (好) + ý tứ (意思) -> Ngại quá, xin lỗi (khi từ chối hoặc nhờ vả).",
+        "example": "不好意思，我已经出门了。",
+        "examplePinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le.",
+        "exampleMeaning": "Thật ngại quá, mình đã ra ngoài mất rồi."
+      },
+      {
+        "id": "v16_7",
+        "word": "啊",
+        "pinyin": "a",
+        "hanviet": "A",
+        "pos": "trợ từ ngữ khí",
+        "meaning": "À, nhé, đấy, cơ đấy (đặt cuối câu biểu thị cảm thán, tán thưởng, đồng tình hoặc làm mềm ngữ khí)",
+        "radical": "口 (Khẩu)",
+        "radicalMeaning": "Âm thanh cảm thán bật ra từ miệng",
+        "strokeCount": 10,
+        "mnemonic": "Bộ Khẩu (口) + chữ 阿 (a) -> Trợ từ ngữ khí \"a / à / nhé\": 好啊, 是啊, 真大啊!",
+        "example": "好啊，小林。我们学校真大啊！",
+        "examplePinyin": "Hǎo a, Xiǎolín. Wǒmen xuéxiào zhēn dà a!",
+        "exampleMeaning": "Được thôi, Tiểu Lâm. Trường chúng ta to thật đấy!"
+      },
+      {
+        "id": "v16_8",
+        "word": "名",
+        "pinyin": "míng",
+        "hanviet": "Danh",
+        "pos": "lượng từ / danh từ",
+        "meaning": "Lượng từ trang trọng dùng cho người (一名学生, 一万名学生, 三百多名外国学生); còn nghĩa là tên/thứ hạng",
+        "radical": "口 (Khẩu)",
+        "radicalMeaning": "Gọi tên một người trong danh sách",
+        "strokeCount": 6,
+        "mnemonic": "Buổi tối (夕) dùng miệng (口) xưng tên -> Danh (名). Khi là lượng từ cho người mang sắc thái trang trọng hơn 个.",
+        "example": "我们学校有一万名学生，三百多名外国学生。",
+        "examplePinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuésheng, sānbǎi duō míng wàiguó xuésheng.",
+        "exampleMeaning": "Trường chúng tôi có 10.000 sinh viên và hơn 300 sinh viên nước ngoài."
+      },
+      {
+        "id": "v16_9",
+        "word": "网上",
+        "pinyin": "wǎngshang",
+        "hanviet": "Võng thượng",
+        "pos": "danh từ chỉ nơi chốn",
+        "meaning": "Trên mạng, trực tuyến (在网上 trên mạng, 在网上买东西 mua đồ trên mạng)",
+        "radical": "冂 (Quynh) / 一 (Nhất)",
+        "radicalMeaning": "Trên mạng lưới Internet",
+        "strokeCount": 9,
+        "mnemonic": "Võng (网 - mạng lưới, hình tấm lưới có 2 dấu ×) + Thượng (上 - trên) -> Trên mạng.",
+        "example": "我在网上买东西。是在网上说的。",
+        "examplePinyin": "Wǒ zài wǎngshang mǎi dōngxi. Shì zài wǎngshang shuō de.",
+        "exampleMeaning": "Tôi mua đồ trên mạng. Là nói ở trên mạng đấy."
+      },
+      {
+        "id": "v16_10",
+        "word": "有时",
+        "pinyin": "yǒushí",
+        "hanviet": "Hữu thời",
+        "pos": "phó từ",
+        "meaning": "Có lúc, thỉnh thoảng (= 有时候 yǒushíhou)",
+        "radical": "月 (Nguyệt) / 日 (Nhật)",
+        "radicalMeaning": "Có những thời điểm nhất định",
+        "strokeCount": 13,
+        "mnemonic": "Hữu (有 - có) + Thời (时 - lúc/thời điểm) -> Có lúc, thỉnh thoảng.",
+        "example": "他们的中文不太好，有时不太懂姐姐的意思。",
+        "examplePinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+        "exampleMeaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái."
+      },
+      {
+        "id": "v16_11",
+        "word": "懂",
+        "pinyin": "dǒng",
+        "hanviet": "Đổng",
+        "pos": "động từ",
+        "meaning": "Hiểu, am hiểu (懂中文 hiểu tiếng Trung; bổ ngữ kết quả: 听懂 nghe hiểu, 看懂 đọc hiểu)",
+        "radical": "忄 (Tâm đứng)",
+        "radicalMeaning": "Hiểu thấu trong tâm trí",
+        "strokeCount": 15,
+        "mnemonic": "Bộ Tâm đứng (忄 - tâm trí) + chữ 董 (đổng) -> Hiểu thấu (懂).",
+        "example": "不好意思，我是外国人，我不懂中文。",
+        "examplePinyin": "Bù hǎoyìsi, wǒ shì wàiguó rén, wǒ bù dǒng Zhōngwén.",
+        "exampleMeaning": "Xin lỗi, tôi là người nước ngoài, tôi không hiểu tiếng Trung."
+      },
+      {
+        "id": "v16_12",
+        "word": "意思",
+        "pinyin": "yìsi",
+        "hanviet": "Ý tứ",
+        "pos": "danh từ",
+        "meaning": "Ý nghĩa, ý định, ý tứ (什么意思啊？ Nghĩa là gì thế?; 有意思 thú vị)",
+        "radical": "心 (Tâm)",
+        "radicalMeaning": "Suy nghĩ, hàm ý trong lòng",
+        "strokeCount": 22,
+        "mnemonic": "Ý (意 - âm thanh 音 phát ra từ tim 心) + Tư (思 - suy nghĩ trong tim 心) -> Ý nghĩa.",
+        "example": "我不懂你的意思。这是什么意思啊？",
+        "examplePinyin": "Wǒ bù dǒng nǐ de yìsi. Zhè shì shénme yìsi a?",
+        "exampleMeaning": "Tôi không hiểu ý của bạn. Cái này có nghĩa là gì thế?"
+      },
+      {
+        "id": "v16_13",
+        "word": "等",
+        "pinyin": "děng",
+        "hanviet": "Đẳng",
+        "pos": "động từ",
+        "meaning": "Đợi, chờ đợi (等一下 đợi một chút, 等你的电话 đợi điện thoại của bạn)",
+        "radical": "⺮ (Trúc)",
+        "radicalMeaning": "Ngồi đợi dưới bóng trúc / sắp xếp thứ tự",
+        "strokeCount": 12,
+        "mnemonic": "Trên là bộ Trúc (⺮), dưới là chùa (寺) -> Đứng đợi dưới hàng trúc trước chùa = Chờ đợi (等).",
+        "example": "那我等你的电话。再等一会儿就好了。",
+        "examplePinyin": "Nà wǒ děng nǐ de diànhuà. Zài děng yíhuìr jiù hǎo le.",
+        "exampleMeaning": "Vậy mình đợi điện thoại của bạn nhé. Đợi thêm một lát nữa là xong ngay."
+      },
+      {
+        "id": "v16_14",
+        "word": "北京烤鸭",
+        "pinyin": "Běijīng kǎoyā",
+        "hanviet": "Bắc Kinh khảo áp",
+        "pos": "danh từ",
+        "meaning": "Vịt quay Bắc Kinh (烤鸭 kǎoyā = vịt quay; món đặc sản nổi tiếng nhất của Bắc Kinh)",
+        "radical": "火 (Hỏa) / 鸟 (Điểu)",
+        "radicalMeaning": "Dùng lửa quay loài chim/vịt",
+        "strokeCount": 33,
+        "mnemonic": "Khảo (烤 - có bộ Hỏa 火 là nướng/quay) + Áp (鸭 - có bộ Điểu 鸟 là con vịt) -> Vịt quay Bắc Kinh.",
+        "example": "小林的姐姐还请他们吃了北京烤鸭。",
+        "examplePinyin": "Xiǎolín de jiějie hái qǐng tāmen chī le Běijīng kǎoyā.",
+        "exampleMeaning": "Chị gái Tiểu Lâm còn mời họ ăn vịt quay Bắc Kinh."
+      },
+      {
+        "id": "v16_15",
+        "word": "故宫",
+        "pinyin": "Gùgōng",
+        "hanviet": "Cố Cung",
+        "pos": "danh từ riêng (địa danh)",
+        "meaning": "Cố Cung / Tử Cấm Thành (紫禁城 — cung điện hoàng gia nổi tiếng tại Bắc Kinh)",
+        "radical": "攵 (Phộc) / 宀 (Miên)",
+        "radicalMeaning": "Cung điện cổ xưa",
+        "strokeCount": 18,
+        "mnemonic": "Cố (故 - xưa cũ) + Cung (宫 - mái nhà 宀 có hai gian phòng lớn 吕) -> Cố Cung.",
+        "example": "你去故宫了吗？— 没有，我想明天去。",
+        "examplePinyin": "Nǐ qù Gùgōng le ma? — Méiyǒu, wǒ xiǎng míngtiān qù.",
+        "exampleMeaning": "Bạn đã đi Cố Cung chưa? — Chưa, tôi định ngày mai đi."
+      },
+      {
+        "id": "v16_16",
+        "word": "就",
+        "pinyin": "jiù",
+        "hanviet": "Tựu",
+        "pos": "phó từ",
+        "meaning": "Liền, ngay, đã, là, chính là (6 cách dùng trọng tâm HSK2: nối tiếp nhanh, sớm/ít, nhấn mạnh \"chính là\", thỏa hiệp)",
+        "radical": "尢 (Uông)",
+        "radicalMeaning": "Tiến tới ngay lập tức, hoàn thành nhanh",
+        "strokeCount": 12,
+        "mnemonic": "Phó từ vạn năng của HSK2: 回家后就给你打电话 (về nhà liền gọi ngay), 他就是韩国人 (anh ấy chính là người Hàn).",
+        "example": "我回家后，就给你打电话。骑车20分钟就到了。",
+        "examplePinyin": "Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà. Qíchē èrshí fēnzhōng jiù dào le.",
+        "exampleMeaning": "Sau khi về nhà mình sẽ gọi cho bạn ngay. Đạp xe 20 phút là tới rồi."
+      },
+      {
+        "id": "v16_17",
+        "word": "让",
+        "pinyin": "ràng",
+        "hanviet": "Nhượng",
+        "pos": "động từ",
+        "meaning": "1. Khiến, bảo, để cho, cho phép (câu kiêm ngữ: 老师让我写汉字, 妈妈不让我去玩儿).\n2. Nhường (你让你妹妹吧).",
+        "radical": "讠 (Ngôn)",
+        "radicalMeaning": "Lời nói nhường nhịn hoặc yêu cầu",
+        "strokeCount": 5,
+        "mnemonic": "Bộ Ngôn (讠 - lời nói) + chữ 上 (thượng - nhường phần hơn) -> Nhường / Bảo / Cho phép (让).",
+        "example": "老师让我写汉字。妈妈不让我去玩儿。",
+        "examplePinyin": "Lǎoshī ràng wǒ xiě Hànzì. Māma bú ràng wǒ qù wánr.",
+        "exampleMeaning": "Thầy giáo bảo tôi viết chữ Hán. Mẹ không cho tôi đi chơi."
+      },
+      {
+        "id": "v16_18",
+        "word": "使",
+        "pinyin": "shǐ",
+        "hanviet": "Sử",
+        "pos": "động từ",
+        "meaning": "Khiến cho, làm cho (thường dùng trong văn viết, đi với cảm xúc/khái niệm trừu tượng: 这件事使我很高兴)",
+        "radical": "亻 (Nhân đứng)",
+        "radicalMeaning": "Tác động khiến người khác thay đổi trạng thái",
+        "strokeCount": 8,
+        "mnemonic": "Bộ Nhân đứng (亻) + chữ 吏 (quan lại sai khiến) -> Khiến cho, làm cho (使 - sắc thái trang trọng hơn 让/叫).",
+        "example": "这件事使我很高兴。这本书使我开心。",
+        "examplePinyin": "Zhè jiàn shì shǐ wǒ hěn gāoxìng. Zhè běn shū shǐ wǒ kāixīn.",
+        "exampleMeaning": "Chuyện này khiến tôi rất vui. Quyển sách này làm tôi thấy vui vẻ."
+      },
+      {
+        "id": "v16_19",
+        "word": "感谢",
+        "pinyin": "gǎnxiè",
+        "hanviet": "Cảm tạ",
+        "pos": "động từ / danh từ",
+        "meaning": "Cảm ơn, cảm kích (trang trọng và sâu sắc hơn 谢谢; có thể đi với phó từ mức độ: 很感谢, 非常感谢)",
+        "radical": "心 (Tâm) / 讠 (Ngôn)",
+        "radicalMeaning": "Lời cảm ơn xuất phát từ tấm lòng",
+        "strokeCount": 25,
+        "mnemonic": "Cảm (感 - cảm động trong tim 心) + Tạ (谢 - lời cảm ơn 讠) -> Cảm ơn chân thành.",
+        "example": "好的，很感谢！非常感谢您的帮助。",
+        "examplePinyin": "Hǎo de, hěn gǎnxiè! Fēicháng gǎnxiè nín de bāngzhù.",
+        "exampleMeaning": "Được rồi, cảm ơn bạn nhiều lắm! Vô cùng cảm ơn sự giúp đỡ của ngài."
+      },
+      {
+        "id": "v16_20",
+        "word": "听说",
+        "pinyin": "tīngshuō",
+        "hanviet": "Thính thuyết",
+        "pos": "động từ",
+        "meaning": "Nghe nói (dẫn nguồn thông tin nghe được từ người khác hoặc trên mạng)",
+        "radical": "口 (Khẩu) / 讠 (Ngôn)",
+        "radicalMeaning": "Nghe người khác nói lại",
+        "strokeCount": 16,
+        "mnemonic": "Thính (听 - nghe) + Thuyết (说 - nói) -> Nghe nói (我也听说了).",
+        "example": "是啊，我也听说了。听说北京烤鸭很好吃。",
+        "examplePinyin": "Shì a, wǒ yě tīngshuō le. Tīngshuō Běijīng kǎoyā hěn hǎochī.",
+        "exampleMeaning": "Đúng vậy, mình cũng nghe nói rồi. Nghe nói vịt quay Bắc Kinh rất ngon."
+      },
+      {
+        "id": "v16_21",
+        "word": "马上",
+        "pinyin": "mǎshàng",
+        "hanviet": "Mã thượng",
+        "pos": "phó từ",
+        "meaning": "Ngay lập tức, lập tức, sắp sửa (thường kết hợp với 就: 我马上就来)",
+        "radical": "马 (Mã) / 一 (Nhất)",
+        "radicalMeaning": "Nhanh như phi trên lưng ngựa",
+        "strokeCount": 6,
+        "mnemonic": "Mã (马 - ngựa) + Thượng (上 - ở trên) -> Nhảy lên lưng ngựa phi đi ngay = Ngay lập tức (马上).",
+        "example": "我马上就来，你等我一下吧！",
+        "examplePinyin": "Wǒ mǎshàng jiù lái, nǐ děng wǒ yíxià ba!",
+        "exampleMeaning": "Tôi đến ngay lập tức đây, bạn đợi tôi một chút nhé!"
+      },
+      {
+        "id": "v16_22",
+        "word": "上周",
+        "pinyin": "shàngzhōu",
+        "hanviet": "Thượng chu",
+        "pos": "danh từ thời gian",
+        "meaning": "Tuần trước (= 上个星期; đối ứng: 这周 tuần này, 下周 tuần sau)",
+        "radical": "一 (Nhất) / 冂 (Quynh)",
+        "radicalMeaning": "Chu kỳ tuần lễ ngay trước đó",
+        "strokeCount": 11,
+        "mnemonic": "Thượng (上 - trước) + Chu (周 - tuần lễ) -> Tuần trước.",
+        "example": "小林和小李上周去北京玩了。",
+        "examplePinyin": "Xiǎolín hé Xiǎolǐ shàngzhōu qù Běijīng wán le.",
+        "exampleMeaning": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi."
+      }
+    ],
+    "grammarRules": [
+      {
+        "id": "g16_1",
+        "title": "Cấu trúc nhấn mạnh “是……的” (Thời gian, Địa điểm, Phương thức, Chủ thể, Mục đích)",
+        "rule": "1. Chức năng: Dùng cho sự việc ĐÃ XẢY RA để nhấn mạnh các yếu tố: Thời gian, Địa điểm, Phương thức, Chủ thể gây ra hành động hoặc Mục đích.\n2. Công thức: [S + (是) + Thời gian / Địa điểm / Phương thức / Chủ thể + Cụm V + 的]\n   - Yếu tố cần nhấn mạnh bắt buộc đặt ngay sau 是 (giữa 是 và 的).\n3. Quy tắc lược bỏ 是 (QUAN TRỌNG):\n   - Trong câu khẳng định và nghi vấn: CÓ THỂ lược bỏ 是 (他(是)在超市买的 / 你(是)怎么知道的？).\n   - Trong câu phủ định: KHÔNG ĐƯỢC lược bỏ 是, đặt 不 trước 是 -> [S + 不是 + ... + V + 的].",
+        "examples": [
+          {
+            "chinese": "我是昨天到北京的。",
+            "pinyin": "Wǒ shì zuótiān dào Běijīng de.",
+            "meaning": "Tôi đến Bắc Kinh vào ngày hôm qua. (nhấn mạnh thời gian)"
+          },
+          {
+            "chinese": "他是在哪儿买手机的？— 他是在超市买的。",
+            "pinyin": "Tā shì zài nǎr mǎi shǒujī de? — Tā shì zài chāoshì mǎi de.",
+            "meaning": "Anh ấy mua điện thoại ở đâu vậy? — Mua ở siêu thị đấy. (nhấn mạnh địa điểm)"
+          },
+          {
+            "chinese": "我们不是坐飞机来的。",
+            "pinyin": "Wǒmen bú shì zuò fēijī lái de.",
+            "meaning": "Chúng tôi không phải đi bằng máy bay đến đây. (phủ định không bỏ 是)"
+          },
+          {
+            "chinese": "是谁跟你说这件事的？",
+            "pinyin": "Shì shéi gēn nǐ shuō zhè jiàn shì de?",
+            "meaning": "Ai là người đã nói với bạn chuyện này vậy? (nhấn mạnh chủ thể)"
+          }
+        ]
+      },
+      {
+        "id": "g16_2",
+        "title": "Câu kiêm ngữ (兼语句) với động từ sai khiến: 请 · 叫 · 让 · 使",
+        "rule": "1. Cấu trúc: [Chủ ngữ + Động từ 1 (sai khiến) + Kiêm ngữ (O1 = S2) + Động từ 2 (+ Tân ngữ)]\n   - Tân ngữ của Động từ 1 đồng thời là Chủ ngữ thực hiện Động từ 2.\n2. Phân biệt sắc thái 4 động từ sai khiến (Slide 38):\n   - 请 (qǐng): Mời, nhờ một cách lịch sự (我想请你帮个忙 / 请你去看电影).\n   - 叫 (jiào): Bảo, sai khiến — dùng trong văn nói, quan hệ trên-dưới hoặc thân mật (爸爸叫我回家吃饭).\n   - 让 (ràng): Bảo, để cho, cho phép — dùng phổ biến cả văn nói & viết (老师让我写汉字 / 妈妈不让我去玩儿).\n   - 使 (shǐ): Khiến cho, làm cho — thiên về văn viết, đi với cảm xúc/tính từ trừu tượng (这件事使我很高兴).",
+        "examples": [
+          {
+            "chinese": "我想请你帮个忙。",
+            "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng.",
+            "meaning": "Tôi muốn nhờ bạn giúp một việc."
+          },
+          {
+            "chinese": "老师叫我说汉语。",
+            "pinyin": "Lǎoshī jiào wǒ shuō Hànyǔ.",
+            "meaning": "Thầy giáo bảo tôi nói tiếng Trung."
+          },
+          {
+            "chinese": "妈妈不让我去玩儿。",
+            "pinyin": "Māma bú ràng wǒ qù wánr.",
+            "meaning": "Mẹ không cho tôi đi chơi."
+          },
+          {
+            "chinese": "这本书使我很开心。",
+            "pinyin": "Zhè běn shū shǐ wǒ hěn kāixīn.",
+            "meaning": "Quyển sách này khiến tôi rất vui vẻ."
+          }
+        ]
+      },
+      {
+        "id": "g16_3",
+        "title": "Dùng 多 (duō) biểu thị số lượng xấp xỉ (“hơn...”)",
+        "rule": "Vị trí của chữ 多 phụ thuộc vào con số đứng trước có TRÒN CHỤC (10, 20, 100, 1000, 10000) hay KHÔNG (1–9, 12, 25...):\n1. Số tròn chục (từ 10 trở lên, tận cùng bằng 0): 多 đứng TRƯỚC lượng từ:\n   - [Số từ tròn chục + 多 + Lượng từ + Danh từ]\n   - VD: 十多个包子 (hơn 10 cái bánh bao), 三十多岁 (hơn 30 tuổi), 一万多名学生 (hơn 1 vạn sinh viên), 三百多名外国学生 (hơn 300 sinh viên nước ngoài).\n2. Số KHÔNG tròn chục (1–9 hoặc lẻ đơn vị): 多 đứng SAU lượng từ:\n   - [Số từ + Lượng từ + 多 + Danh từ]\n   - VD: 两斤多水果 (hơn 2 cân trái cây), 五岁多 (hơn 5 tuổi), 三个多小时 (hơn 3 tiếng đồng hồ).",
+        "examples": [
+          {
+            "chinese": "我们学校有一万多名学生。",
+            "pinyin": "Wǒmen xuéxiào yǒu yí wàn duō míng xuésheng.",
+            "meaning": "Trường chúng tôi có hơn 10.000 sinh viên. (số tròn chục -> 多 trước lượng từ)"
+          },
+          {
+            "chinese": "他吃了十多个包子。",
+            "pinyin": "Tā chī le shí duō gè bāozi.",
+            "meaning": "Anh ấy đã ăn hơn mười cái bánh bao."
+          },
+          {
+            "chinese": "我买了两斤多水果。",
+            "pinyin": "Wǒ mǎi le liǎng jīn duō shuǐguǒ.",
+            "meaning": "Tôi đã mua hơn 2 cân tàu hoa quả. (số < 10 -> 多 sau lượng từ)"
+          },
+          {
+            "chinese": "他每天学习三个多小时。",
+            "pinyin": "Tā měitiān xuéxí sān gè duō xiǎoshí.",
+            "meaning": "Mỗi ngày anh ấy học hơn 3 tiếng đồng hồ."
+          }
+        ]
+      },
+      {
+        "id": "g16_4",
+        "title": "6 cách dùng cốt lõi của Phó từ 就 (jiù) trong HSK2",
+        "rule": "1. Hành động 2 xảy ra NGAY SAU hành động 1 ([V1 + 了/后 + 就 + V2]): 下了班就去超市 / 回家后就给你打电话.\n2. Xảy ra/kết thúc trong thời gian RẤT NGẮN (đi với 马上, 一会儿): 我马上就来 / 再等一会儿就好了.\n3. Nhấn mạnh thời gian NGẮN hoặc số lượng ÍT (\"là...\"): 几块钱就能买一斤 / 骑车20分钟就到了.\n4. Sự việc xảy ra SỚM hơn dự tính (thường có 了 cuối câu: \"đã...\"): 作业早就写完了 / 他十五岁就去工作了.\n5. Nhấn mạnh sự khẳng định (\"chính là\"): 他就是韩国人 / 那边就有一间新教室.\n6. Đặt giữa 2 thành phần giống nhau biểu thị THỎA HIỆP (\"thì... vậy\"): 贵点儿就贵点儿吧.",
+        "examples": [
+          {
+            "chinese": "我回家后，就给你打电话。",
+            "pinyin": "Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà.",
+            "meaning": "Sau khi về nhà, mình sẽ gọi điện cho bạn ngay. (nối tiếp ngay)"
+          },
+          {
+            "chinese": "我马上就来。再等一会儿就好了。",
+            "pinyin": "Wǒ mǎshàng jiù lái. Zài děng yíhuìr jiù hǎo le.",
+            "meaning": "Tôi đến ngay đây. Đợi thêm một lát nữa là xong ngay. (nhanh chóng)"
+          },
+          {
+            "chinese": "骑车二十分钟就到了。",
+            "pinyin": "Qíchē èrshí fēnzhōng jiù dào le.",
+            "meaning": "Đạp xe 20 phút là tới nơi rồi. (thời gian ngắn)"
+          },
+          {
+            "chinese": "他就是韩国人。贵点儿就贵点儿吧。",
+            "pinyin": "Tā jiù shì Hánguó rén. Guì diǎnr jiù guì diǎnr ba.",
+            "meaning": "Anh ấy chính là người Hàn Quốc. Đắt chút thì đắt chút vậy. (nhấn mạnh & thỏa hiệp)"
+          }
+        ]
+      },
+      {
+        "id": "g16_5",
+        "title": "Cấu trúc “给 + Ai + 介绍 + Cái gì” & Động từ ly hợp 帮忙 (帮个忙 vs 帮我)",
+        "rule": "1. Giới thiệu cái gì/ai cho ai: [S + 给 + Người nghe + 介绍 + Đối tượng được giới thiệu]\n   - VD: 姐姐给他们介绍了很多北京的地方 (Chị gái giới thiệu cho họ nhiều nơi ở Bắc Kinh).\n2. Phân biệt 帮忙 (động từ ly hợp) và 帮 (động từ thường):\n   - 帮忙 KHÔNG mang trực tiếp tân ngữ phía sau (SAI: ×帮忙我) -> Phải tách: 帮我的忙 / 帮个忙 / 帮一下忙.\n   - 帮 mang trực tiếp tân ngữ chỉ người: 帮我, 帮朋友, 帮我看这个.",
+        "examples": [
+          {
+            "chinese": "我想给你们介绍我的女朋友。",
+            "pinyin": "Wǒ xiǎng gěi nǐmen jièshào wǒ de nǚpéngyou.",
+            "meaning": "Con muốn giới thiệu bạn gái con cho bố mẹ."
+          },
+          {
+            "chinese": "姐姐给他们介绍了很多北京的地方。",
+            "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+            "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh."
+          },
+          {
+            "chinese": "我想请你帮个忙，你能帮我吗？",
+            "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng, nǐ néng bāng wǒ ma?",
+            "meaning": "Mình muốn nhờ bạn giúp một việc, bạn có thể giúp mình không?"
+          }
+        ]
+      }
+    ],
+    "dialogueSections": [
+      {
+        "title": "Bài khóa 1: Lần đầu tiên đến Bắc Kinh du lịch (课文一 你是第一次来北京吗？)",
+        "lines": [
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "你是第一次来北京吗？",
+            "pinyin": "Nǐ shì dì-yī cì lái Běijīng ma?",
+            "meaning": "Bạn là lần đầu tiên đến Bắc Kinh à?",
+            "vietnamese": "Bạn là lần đầu tiên đến Bắc Kinh à?"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "是的，是第一次来北京旅游的。",
+            "pinyin": "Shì de, shì dì-yī cì lái Běijīng lǚyóu de.",
+            "meaning": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy.",
+            "vietnamese": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy."
+          },
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "你去故宫了吗？",
+            "pinyin": "Nǐ qù Gùgōng le ma?",
+            "meaning": "Bạn đã đi Cố Cung chưa?",
+            "vietnamese": "Bạn đã đi Cố Cung chưa?"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "没有，我想明天去。",
+            "pinyin": "Méiyǒu, wǒ xiǎng míngtiān qù.",
+            "meaning": "Chưa, tôi định ngày mai đi.",
+            "vietnamese": "Chưa, tôi định ngày mai đi."
+          },
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "北京很好玩，喜欢旅游的人都喜欢这里。",
+            "pinyin": "Běijīng hěn hǎowán, xǐhuan lǚyóu de rén dōu xǐhuan zhèlǐ.",
+            "meaning": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này.",
+            "vietnamese": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này."
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "太好了！谢谢你的介绍。",
+            "pinyin": "Tài hǎo le! Xièxie nǐ de jièshào.",
+            "meaning": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn.",
+            "vietnamese": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn."
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 2: Nhờ bạn giúp đỡ đi chơi Bắc Kinh (课文二 我想请你帮个忙)",
+        "lines": [
+          {
+            "speaker": "小林",
+            "role": "小林",
+            "chinese": "小丽，你好！我想请你帮个忙。",
+            "pinyin": "Xiǎolì, nǐ hǎo! Wǒ xiǎng qǐng nǐ bāng ge máng.",
+            "meaning": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc.",
+            "vietnamese": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc."
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "好啊，小林。你说。",
+            "pinyin": "Hǎo a, Xiǎolín. Nǐ shuō.",
+            "meaning": "Được thôi, Tiểu Lâm. Bạn nói đi.",
+            "vietnamese": "Được thôi, Tiểu Lâm. Bạn nói đi."
+          },
+          {
+            "speaker": "小林",
+            "role": "小林",
+            "chinese": "我来北京旅游了。我不知道去哪里玩，你能帮我吗？",
+            "pinyin": "Wǒ lái Běijīng lǚyóu le. Wǒ bù zhīdào qù nǎlǐ wán, nǐ néng bāng wǒ ma?",
+            "meaning": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?",
+            "vietnamese": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "不好意思，我已经出门了。我回家后，就给你打电话，好吗？",
+            "pinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le. Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà, hǎo ma?",
+            "meaning": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?",
+            "vietnamese": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?"
+          },
+          {
+            "speaker": "小林",
+            "role": "小林",
+            "chinese": "好的，很感谢！那我等你的电话。",
+            "pinyin": "Hǎo de, hěn gǎnxiè! Nà wǒ děng nǐ de diànhuà.",
+            "meaning": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé.",
+            "vietnamese": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé."
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 3: Trường mình có một vạn sinh viên! (课文三 我们学校有一万名学生啊！)",
+        "lines": [
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "我们学校有一万名学生啊！",
+            "pinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuésheng a!",
+            "meaning": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!",
+            "vietnamese": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "是啊，我也听说了。",
+            "pinyin": "Shì a, wǒ yě tīngshuō le.",
+            "meaning": "Đúng vậy, mình cũng nghe nói rồi.",
+            "vietnamese": "Đúng vậy, mình cũng nghe nói rồi."
+          },
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "你是怎么知道的？",
+            "pinyin": "Nǐ shì zěnme zhīdào de?",
+            "meaning": "Bạn biết bằng cách nào thế?",
+            "vietnamese": "Bạn biết bằng cách nào thế?"
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "在网上说的，网上还说我们学校有三百多名外国学生呢。",
+            "pinyin": "Zài wǎngshang shuō de, wǎngshang hái shuō wǒmen xuéxiào yǒu sānbǎi duō míng wàiguó xuésheng ne.",
+            "meaning": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+            "vietnamese": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ."
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "真的吗？我们学校真大啊！",
+            "pinyin": "Zhēn de ma? Wǒmen xuéxiào zhēn dà a!",
+            "meaning": "Thật không? Trường chúng ta to thật đấy!",
+            "vietnamese": "Thật không? Trường chúng ta to thật đấy!"
+          },
+          {
+            "speaker": "小刚",
+            "role": "小刚",
+            "chinese": "是啊，那边就有一间新教室，我们去看一下吧。",
+            "pinyin": "Shì a, nàbian jiù yǒu yì jiān xīn jiàoshì, wǒmen qù kàn yíxià ba.",
+            "meaning": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi.",
+            "vietnamese": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi."
+          },
+          {
+            "speaker": "小丽",
+            "role": "小丽",
+            "chinese": "好的，走吧。",
+            "pinyin": "Hǎo de, zǒu ba.",
+            "meaning": "Được rồi, đi thôi.",
+            "vietnamese": "Được rồi, đi thôi."
+          }
+        ]
+      },
+      {
+        "title": "Bài khóa 4: Tuần trước đi Bắc Kinh ăn vịt quay (课文四 上周去北京玩了)",
+        "lines": [
+          {
+            "speaker": "Đoạn văn",
+            "role": "Đoạn văn",
+            "chinese": "小林和小李上周去北京玩了。",
+            "pinyin": "Xiǎolín hé Xiǎolǐ shàngzhōu qù Běijīng wán le.",
+            "meaning": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi.",
+            "vietnamese": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi."
+          },
+          {
+            "speaker": "Đoạn văn",
+            "role": "Đoạn văn",
+            "chinese": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+            "pinyin": "Xiǎolín de jiějie qù jiē tāmen, hái qǐng tāmen chī le Běijīng kǎoyā.",
+            "meaning": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+            "vietnamese": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh."
+          },
+          {
+            "speaker": "Đoạn văn",
+            "role": "Đoạn văn",
+            "chinese": "姐姐给他们介绍了很多北京的地方。",
+            "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+            "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+            "vietnamese": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh."
+          },
+          {
+            "speaker": "Đoạn văn",
+            "role": "Đoạn văn",
+            "chinese": "他们的中文不太好，有时不太懂姐姐的意思。",
+            "pinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+            "meaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+            "vietnamese": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái."
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "你是第一次来北京吗？",
+        "pinyin": "Nǐ shì dì-yī cì lái Běijīng ma?",
+        "meaning": "Bạn là lần đầu tiên đến Bắc Kinh à?",
+        "vietnamese": "Bạn là lần đầu tiên đến Bắc Kinh à?"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "是的，是第一次来北京旅游的。",
+        "pinyin": "Shì de, shì dì-yī cì lái Běijīng lǚyóu de.",
+        "meaning": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy.",
+        "vietnamese": "Đúng vậy, là lần đầu tiên đến Bắc Kinh du lịch đấy."
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "你去故宫了吗？",
+        "pinyin": "Nǐ qù Gùgōng le ma?",
+        "meaning": "Bạn đã đi Cố Cung chưa?",
+        "vietnamese": "Bạn đã đi Cố Cung chưa?"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "没有，我想明天去。",
+        "pinyin": "Méiyǒu, wǒ xiǎng míngtiān qù.",
+        "meaning": "Chưa, tôi định ngày mai đi.",
+        "vietnamese": "Chưa, tôi định ngày mai đi."
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "北京很好玩，喜欢旅游的人都喜欢这里。",
+        "pinyin": "Běijīng hěn hǎowán, xǐhuan lǚyóu de rén dōu xǐhuan zhèlǐ.",
+        "meaning": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này.",
+        "vietnamese": "Bắc Kinh rất vui, những người thích du lịch đều thích nơi này."
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "太好了！谢谢你的介绍。",
+        "pinyin": "Tài hǎo le! Xièxie nǐ de jièshào.",
+        "meaning": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn.",
+        "vietnamese": "Tuyệt quá! Cảm ơn lời giới thiệu của bạn."
+      },
+      {
+        "speaker": "小林",
+        "role": "小林",
+        "chinese": "小丽，你好！我想请你帮个忙。",
+        "pinyin": "Xiǎolì, nǐ hǎo! Wǒ xiǎng qǐng nǐ bāng ge máng.",
+        "meaning": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc.",
+        "vietnamese": "Tiểu Lệ, chào bạn! Mình muốn nhờ bạn giúp một việc."
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "好啊，小林。你说。",
+        "pinyin": "Hǎo a, Xiǎolín. Nǐ shuō.",
+        "meaning": "Được thôi, Tiểu Lâm. Bạn nói đi.",
+        "vietnamese": "Được thôi, Tiểu Lâm. Bạn nói đi."
+      },
+      {
+        "speaker": "小林",
+        "role": "小林",
+        "chinese": "我来北京旅游了。我不知道去哪里玩，你能帮我吗？",
+        "pinyin": "Wǒ lái Běijīng lǚyóu le. Wǒ bù zhīdào qù nǎlǐ wán, nǐ néng bāng wǒ ma?",
+        "meaning": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?",
+        "vietnamese": "Mình đến Bắc Kinh du lịch rồi. Mình không biết đi đâu chơi cả, bạn giúp mình được không?"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "不好意思，我已经出门了。我回家后，就给你打电话，好吗？",
+        "pinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le. Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà, hǎo ma?",
+        "meaning": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?",
+        "vietnamese": "Ngại quá, mình đã ra ngoài mất rồi. Sau khi về nhà, mình sẽ gọi điện cho bạn ngay, được không?"
+      },
+      {
+        "speaker": "小林",
+        "role": "小林",
+        "chinese": "好的，很感谢！那我等你的电话。",
+        "pinyin": "Hǎo de, hěn gǎnxiè! Nà wǒ děng nǐ de diànhuà.",
+        "meaning": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé.",
+        "vietnamese": "Được rồi, cảm ơn bạn nhiều lắm! Vậy mình đợi điện thoại của bạn nhé."
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "我们学校有一万名学生啊！",
+        "pinyin": "Wǒmen xuéxiào yǒu yí wàn míng xuésheng a!",
+        "meaning": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!",
+        "vietnamese": "Trường chúng ta có một vạn (10.000) sinh viên cơ đấy!"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "是啊，我也听说了。",
+        "pinyin": "Shì a, wǒ yě tīngshuō le.",
+        "meaning": "Đúng vậy, mình cũng nghe nói rồi.",
+        "vietnamese": "Đúng vậy, mình cũng nghe nói rồi."
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "你是怎么知道的？",
+        "pinyin": "Nǐ shì zěnme zhīdào de?",
+        "meaning": "Bạn biết bằng cách nào thế?",
+        "vietnamese": "Bạn biết bằng cách nào thế?"
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "在网上说的，网上还说我们学校有三百多名外国学生呢。",
+        "pinyin": "Zài wǎngshang shuō de, wǎngshang hái shuō wǒmen xuéxiào yǒu sānbǎi duō míng wàiguó xuésheng ne.",
+        "meaning": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+        "vietnamese": "Trên mạng nói đấy, trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ."
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "真的吗？我们学校真大啊！",
+        "pinyin": "Zhēn de ma? Wǒmen xuéxiào zhēn dà a!",
+        "meaning": "Thật không? Trường chúng ta to thật đấy!",
+        "vietnamese": "Thật không? Trường chúng ta to thật đấy!"
+      },
+      {
+        "speaker": "小刚",
+        "role": "小刚",
+        "chinese": "是啊，那边就有一间新教室，我们去看一下吧。",
+        "pinyin": "Shì a, nàbian jiù yǒu yì jiān xīn jiàoshì, wǒmen qù kàn yíxià ba.",
+        "meaning": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi.",
+        "vietnamese": "Đúng thế, bên kia chính là có một phòng học mới đấy, chúng ta sang xem một chút đi."
+      },
+      {
+        "speaker": "小丽",
+        "role": "小丽",
+        "chinese": "好的，走吧。",
+        "pinyin": "Hǎo de, zǒu ba.",
+        "meaning": "Được rồi, đi thôi.",
+        "vietnamese": "Được rồi, đi thôi."
+      },
+      {
+        "speaker": "Đoạn văn",
+        "role": "Đoạn văn",
+        "chinese": "小林和小李上周去北京玩了。",
+        "pinyin": "Xiǎolín hé Xiǎolǐ shàngzhōu qù Běijīng wán le.",
+        "meaning": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi.",
+        "vietnamese": "Tiểu Lâm và Tiểu Lý tuần trước đã đi Bắc Kinh chơi."
+      },
+      {
+        "speaker": "Đoạn văn",
+        "role": "Đoạn văn",
+        "chinese": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+        "pinyin": "Xiǎolín de jiějie qù jiē tāmen, hái qǐng tāmen chī le Běijīng kǎoyā.",
+        "meaning": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+        "vietnamese": "Chị gái của Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh."
+      },
+      {
+        "speaker": "Đoạn văn",
+        "role": "Đoạn văn",
+        "chinese": "姐姐给他们介绍了很多北京的地方。",
+        "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+        "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+        "vietnamese": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh."
+      },
+      {
+        "speaker": "Đoạn văn",
+        "role": "Đoạn văn",
+        "chinese": "他们的中文不太好，有时不太懂姐姐的意思。",
+        "pinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+        "meaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+        "vietnamese": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái."
+      }
+    ],
+    "sentenceBank": [
+      {
+        "id": "sb16_1",
+        "hanzi": "我是第一次来北京旅游的。",
+        "chinese": "我是第一次来北京旅游的。",
+        "pinyin": "Wǒ shì dì-yī cì lái Běijīng lǚyóu de.",
+        "vietnamese": "Tôi là lần đầu tiên đến Bắc Kinh du lịch.",
+        "meaning": "Tôi là lần đầu tiên đến Bắc Kinh du lịch.",
+        "hint": "Cấu trúc 是……的"
+      },
+      {
+        "id": "sb16_2",
+        "hanzi": "你去故宫了吗？— 没有，我想明天去。",
+        "chinese": "你去故宫了吗？— 没有，我想明天去。",
+        "pinyin": "Nǐ qù Gùgōng le ma? — Méiyǒu, wǒ xiǎng míngtiān qù.",
+        "vietnamese": "Bạn đã đi Cố Cung chưa? — Chưa, tôi định ngày mai đi.",
+        "meaning": "Bạn đã đi Cố Cung chưa? — Chưa, tôi định ngày mai đi.",
+        "hint": "故宫"
+      },
+      {
+        "id": "sb16_3",
+        "hanzi": "我想请你帮个忙。",
+        "chinese": "我想请你帮个忙。",
+        "pinyin": "Wǒ xiǎng qǐng nǐ bāng ge máng.",
+        "vietnamese": "Mình muốn nhờ bạn giúp một việc.",
+        "meaning": "Mình muốn nhờ bạn giúp một việc.",
+        "hint": "Câu kiêm ngữ 请 + 帮个忙"
+      },
+      {
+        "id": "sb16_4",
+        "hanzi": "不好意思，我已经出门了。",
+        "chinese": "不好意思，我已经出门了。",
+        "pinyin": "Bù hǎoyìsi, wǒ yǐjīng chūmén le.",
+        "vietnamese": "Ngại quá, mình đã ra ngoài rồi.",
+        "meaning": "Ngại quá, mình đã ra ngoài rồi.",
+        "hint": "不好意思"
+      },
+      {
+        "id": "sb16_5",
+        "hanzi": "我回家后，就给你打电话，好吗？",
+        "chinese": "我回家后，就给你打电话，好吗？",
+        "pinyin": "Wǒ huí jiā hòu, jiù gěi nǐ dǎ diànhuà, hǎo ma?",
+        "vietnamese": "Sau khi về nhà mình sẽ gọi điện cho bạn ngay, được không?",
+        "meaning": "Sau khi về nhà mình sẽ gọi điện cho bạn ngay, được không?",
+        "hint": "Phó từ 就 nối tiếp"
+      },
+      {
+        "id": "sb16_6",
+        "hanzi": "我们学校有一万多名学生。",
+        "chinese": "我们学校有一万多名学生。",
+        "pinyin": "Wǒmen xuéxiào yǒu yí wàn duō míng xuésheng.",
+        "vietnamese": "Trường chúng tôi có hơn một vạn sinh viên.",
+        "meaning": "Trường chúng tôi có hơn một vạn sinh viên.",
+        "hint": "Số tròn chục + 多 + 名"
+      },
+      {
+        "id": "sb16_7",
+        "hanzi": "网上还说我们学校有三百多名外国学生呢。",
+        "chinese": "网上还说我们学校有三百多名外国学生呢。",
+        "pinyin": "Wǎngshang hái shuō wǒmen xuéxiào yǒu sānbǎi duō míng wàiguó xuésheng ne.",
+        "vietnamese": "Trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+        "meaning": "Trên mạng còn nói trường mình có hơn 300 sinh viên nước ngoài cơ.",
+        "hint": "网上 / 三百多名"
+      },
+      {
+        "id": "sb16_8",
+        "hanzi": "那边就有一间新教室，我们去看一下吧。",
+        "chinese": "那边就有一间新教室，我们去看一下吧。",
+        "pinyin": "Nàbian jiù yǒu yì jiān xīn jiàoshì, wǒmen qù kàn yíxià ba.",
+        "vietnamese": "Bên kia có ngay một phòng học mới, chúng ta qua xem một chút đi.",
+        "meaning": "Bên kia có ngay một phòng học mới, chúng ta qua xem một chút đi.",
+        "hint": "一间教室"
+      },
+      {
+        "id": "sb16_9",
+        "hanzi": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+        "chinese": "小林的姐姐去接他们，还请他们吃了北京烤鸭。",
+        "pinyin": "Xiǎolín de jiějie qù jiē tāmen, hái qǐng tāmen chī le Běijīng kǎoyā.",
+        "vietnamese": "Chị gái Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+        "meaning": "Chị gái Tiểu Lâm ra đón họ, còn mời họ ăn vịt quay Bắc Kinh.",
+        "hint": "北京烤鸭"
+      },
+      {
+        "id": "sb16_10",
+        "hanzi": "姐姐给他们介绍了很多北京的地方。",
+        "chinese": "姐姐给他们介绍了很多北京的地方。",
+        "pinyin": "Jiějie gěi tāmen jièshào le hěn duō Běijīng de dìfang.",
+        "vietnamese": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+        "meaning": "Chị gái đã giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh.",
+        "hint": "给 + Ai + 介绍"
+      },
+      {
+        "id": "sb16_11",
+        "hanzi": "他们的中文不太好，有时不太懂姐姐的意思。",
+        "chinese": "他们的中文不太好，有时不太懂姐姐的意思。",
+        "pinyin": "Tāmen de Zhōngwén bú tài hǎo, yǒushí bú tài dǒng jiějie de yìsi.",
+        "vietnamese": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+        "meaning": "Tiếng Trung của họ không tốt lắm, có lúc không hiểu rõ ý của chị gái.",
+        "hint": "有时 / 懂 / 意思"
+      },
+      {
+        "id": "sb16_12",
+        "hanzi": "我们不是坐飞机来的。",
+        "chinese": "我们不是坐飞机来的。",
+        "pinyin": "Wǒmen bú shì zuò fēijī lái de.",
+        "vietnamese": "Chúng tôi không phải đi bằng máy bay đến đây.",
+        "meaning": "Chúng tôi không phải đi bằng máy bay đến đây.",
+        "hint": "Phủ định 不是……的"
+      },
+      {
+        "id": "sb16_13",
+        "hanzi": "老师让我写汉字，妈妈不让我去玩儿。",
+        "chinese": "老师让我写汉字，妈妈不让我去玩儿。",
+        "pinyin": "Lǎoshī ràng wǒ xiě Hànzì, māma bú ràng wǒ qù wánr.",
+        "vietnamese": "Thầy giáo bảo tôi viết chữ Hán, mẹ không cho tôi đi chơi.",
+        "meaning": "Thầy giáo bảo tôi viết chữ Hán, mẹ không cho tôi đi chơi.",
+        "hint": "Câu kiêm ngữ với 让"
+      },
+      {
+        "id": "sb16_14",
+        "hanzi": "我买了两斤多水果，骑车二十分钟就到了。",
+        "chinese": "我买了两斤多水果，骑车二十分钟就到了。",
+        "pinyin": "Wǒ mǎi le liǎng jīn duō shuǐguǒ, qíchē èrshí fēnzhōng jiù dào le.",
+        "vietnamese": "Tôi mua hơn 2 cân tàu hoa quả, đạp xe 20 phút là tới rồi.",
+        "meaning": "Tôi mua hơn 2 cân tàu hoa quả, đạp xe 20 phút là tới rồi.",
+        "hint": "两斤多 + 就"
+      },
+      {
+        "id": "sb16_15",
+        "hanzi": "我马上就来，再等一会儿就好了。",
+        "chinese": "我马上就来，再等一会儿就好了。",
+        "pinyin": "Wǒ mǎshàng jiù lái, zài děng yíhuìr jiù hǎo le.",
+        "vietnamese": "Tôi đến ngay lập tức đây, đợi thêm một lát nữa là xong ngay.",
+        "meaning": "Tôi đến ngay lập tức đây, đợi thêm một lát nữa là xong ngay.",
+        "hint": "马上就..."
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Dùng cấu trúc “是……的” để nói \"Chúng tôi KHÔNG PHẢI đi bằng máy bay đến đây\":",
+        "options": [
+          "我们不坐飞机来的。",
+          "我们不是坐飞机来的。",
+          "我们没是坐飞机来的。",
+          "我们是坐飞机不来的。"
+        ],
+        "answerIndex": 1,
+        "explanation": "Trong câu phủ định với cấu trúc nhấn mạnh 是……的, KHÔNG ĐƯỢC lược bỏ 是: 我们不是坐飞机来的。"
+      },
+      {
+        "question": "Chọn vị trí ĐÚNG của chữ 多 để nói \"hơn 3 tiếng đồng hồ\" (số không tròn chục):",
+        "options": [
+          "三多个小时",
+          "三个多小时",
+          "多三个小时",
+          "三个小时多"
+        ],
+        "answerIndex": 1,
+        "explanation": "Khi số lượng KHÔNG tròn chục (như 3), 多 đứng SAU lượng từ: 三个多小时."
+      },
+      {
+        "question": "Chọn vị trí ĐÚNG của chữ 多 để nói \"hơn 20 học sinh\" (số tròn chục):",
+        "options": [
+          "二十个多学生",
+          "二十多个学生",
+          "多二十个学生",
+          "二十学生多个"
+        ],
+        "answerIndex": 1,
+        "explanation": "Khi số lượng TRÒN CHỤC (10, 20, 100...), 多 đứng TRƯỚC lượng từ: 二十多个学生."
+      },
+      {
+        "question": "Câu kiêm ngữ nào diễn đạt ĐÚNG nghĩa \"Mẹ không cho tôi đi chơi\"?",
+        "options": [
+          "妈妈不让我去玩儿。",
+          "妈妈让我不去玩儿。",
+          "妈妈不使我去玩儿。",
+          "妈妈没请我去玩儿。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Câu kiêm ngữ phủ định đặt 不 trước động từ sai khiến thứ nhất: 妈妈不让我去玩儿。"
+      },
+      {
+        "question": "Trong các câu sau, câu nào dùng ĐÚNG động từ ly hợp 帮忙?",
+        "options": [
+          "你能帮忙我吗？",
+          "我想请你帮个忙。",
+          "他帮忙了我很多。",
+          "你可以帮忙我看一下吗？"
+        ],
+        "answerIndex": 1,
+        "explanation": "帮忙 là động từ ly hợp không mang tân ngữ trực tiếp phía sau; muốn nói \"giúp một việc\" tách thành 帮个忙 (hoặc dùng 帮我)."
+      },
+      {
+        "question": "Phó từ 就 trong câu \"骑车20分钟就到了。\" biểu thị sắc thái gì?",
+        "options": [
+          "Thời gian rất dài",
+          "Thời gian ngắn / đến rất nhanh (\"là đã tới\")",
+          "Sự thỏa hiệp miễn cưỡng",
+          "Phủ định hành động"
+        ],
+        "answerIndex": 1,
+        "explanation": "就 đặt sau cụm thời gian/số lượng biểu thị thời gian ngắn hoặc số lượng ít (\"chỉ mất 20 phút là tới rồi\")."
+      },
+      {
+        "question": "Động từ sai khiến nào thiên về văn viết, thường đi với cảm xúc/khái niệm trừu tượng (VD: \"Chuyện này khiến tôi rất vui\")?",
+        "options": [
+          "叫",
+          "请",
+          "使",
+          "问"
+        ],
+        "answerIndex": 2,
+        "explanation": "使 (shǐ) thường dùng trong văn viết đi với tính từ/cảm xúc trừu tượng: 这件事使我很高兴。"
+      },
+      {
+        "question": "Cụm \"不好意思，我已经出门了。\" có nghĩa là gì?",
+        "options": [
+          "Không có ý nghĩa gì, tôi đã ra ngoài rồi.",
+          "Thật ngại quá, tôi đã ra ngoài rồi.",
+          "Đừng khách sáo, tôi sắp ra ngoài rồi.",
+          "Xin hỏi, bạn đã ra ngoài chưa?"
+        ],
+        "answerIndex": 1,
+        "explanation": "不好意思 (bù hǎoyìsi) = thật ngại quá, xin lỗi (khi từ chối hoặc làm phiền ai)."
+      },
+      {
+        "question": "Để nói \"Chị gái giới thiệu cho họ rất nhiều địa điểm ở Bắc Kinh\", dùng cấu trúc nào?",
+        "options": [
+          "姐姐介绍给他们很多北京的地方。",
+          "姐姐给他们介绍了很多北京的地方。",
+          "姐姐在他们介绍了北京的地方。",
+          "姐姐让介绍他们北京的地方。"
+        ],
+        "answerIndex": 1,
+        "explanation": "Cấu trúc chuẩn trong slide: [S + 给 + Ai + 介绍 + Cái gì] -> 姐姐给他们介绍了很多北京的地方。"
+      },
+      {
+        "question": "Lượng từ nào dùng trang trọng cho người trong câu \"我们学校有一万___学生\"?",
+        "options": [
+          "间 (jiān)",
+          "次 (cì)",
+          "名 (míng)",
+          "本 (běn)"
+        ],
+        "answerIndex": 2,
+        "explanation": "名 (míng) là lượng từ trang trọng chuyên dùng đếm người (一名学生, 一万名学生)."
       }
     ]
   }
